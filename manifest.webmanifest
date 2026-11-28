@@ -1,0 +1,9 @@
+{
+  "name": "音声テスト",
+  "short_name": "音声テスト",
+  "start_url": "./voice-test.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff"
+}
