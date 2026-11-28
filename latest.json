@@ -6,21 +6,44 @@
       {
         "title": "Central bank holds rates steady, signals cautious path ahead",
         "link": "https://example.com/sample/central-bank",
-        "source": "Sample Wire",
+        "source": "Sample Wire(架空のサンプル)",
         "published": "Sat, 28 Nov 2026 06:00:00 GMT",
         "headline_ja": "中央銀行が政策金利を据え置き、慎重な姿勢を示した",
         "en_summary": [
           "The central bank kept its main interest rate unchanged at its latest meeting.",
           "Officials said recent data pointed to slower price growth, but that they wanted more evidence before making any move.",
+          "The decision was widely expected, and markets reacted calmly after the announcement.",
+          "The bank's chief said that wages and service prices are still rising faster than it would like.",
+          "She added that the bank will keep watching household spending and the job market closely in the coming months.",
           "Markets will now watch upcoming economic reports for clues about the timing of future decisions."
         ],
-        "ja_summary": "中央銀行は直近の会合で政策金利を据え置いた。当局者は、物価上昇の鈍化を示すデータが出ているものの、動く前にさらなる裏付けが必要だと述べた。市場は今後の経済指標から、次の判断の時期を探ることになる。",
+        "ja_summary": "中央銀行は直近の会合で政策金利を据え置いた。当局者は、物価上昇の鈍化を示すデータが出ているものの、動く前にさらなる裏付けが必要だと述べた。今回の判断は広く予想されており、発表後の市場の反応は落ち着いていた。総裁は、賃金やサービス価格の上昇が、望ましい水準よりまだ速いと指摘した。また、今後数か月は家計の支出や雇用の動きを注意深く見ていく考えを示した。市場は今後の経済指標から、次の判断の時期を探ることになる。",
         "vocab": [
-          {"word": "hold steady", "meaning_ja": "据え置く、変えない", "example_en": "The company held steady on its prices this quarter."},
-          {"word": "signal", "meaning_ja": "示唆する", "example_en": "The CEO signaled a more careful approach to hiring."},
-          {"word": "cautious", "meaning_ja": "慎重な", "example_en": "She takes a cautious view of the forecast."},
-          {"word": "evidence", "meaning_ja": "裏付け、証拠", "example_en": "We need more evidence before we decide."},
-          {"word": "clue", "meaning_ja": "手がかり", "example_en": "The report offers a clue about customer demand."}
+          {
+            "word": "hold steady",
+            "meaning_ja": "据え置く、変えない",
+            "example_en": "The company held steady on its prices this quarter."
+          },
+          {
+            "word": "signal",
+            "meaning_ja": "示唆する",
+            "example_en": "The CEO signaled a more careful approach to hiring."
+          },
+          {
+            "word": "cautious",
+            "meaning_ja": "慎重な",
+            "example_en": "She takes a cautious view of the forecast."
+          },
+          {
+            "word": "evidence",
+            "meaning_ja": "裏付け、証拠",
+            "example_en": "We need more evidence before we decide."
+          },
+          {
+            "word": "clue",
+            "meaning_ja": "手がかり",
+            "example_en": "The report offers a clue about customer demand."
+          }
         ],
         "level": "B2",
         "discussion_starter": "How might a pause in rate changes affect people's everyday spending decisions?"
@@ -28,21 +51,44 @@
       {
         "title": "Retailers prepare for a busy online shopping weekend",
         "link": "https://example.com/sample/retailers",
-        "source": "Sample Wire",
+        "source": "Sample Wire(架空のサンプル)",
         "published": "Sat, 28 Nov 2026 05:30:00 GMT",
         "headline_ja": "小売各社がオンライン商戦の週末に向けて準備を進める",
         "en_summary": [
           "Many retailers are adding staff and extra delivery slots for a busy online shopping weekend.",
           "Some stores have started their discounts early to spread out the demand.",
-          "Analysts say shoppers are comparing prices more carefully than in past years."
+          "Warehouses are hiring temporary workers, and several companies have asked delivery partners to plan for record order volumes.",
+          "Analysts say shoppers are comparing prices more carefully than in past years.",
+          "Many people are also choosing free delivery and easy returns over the deepest discounts.",
+          "Retailers hope that early offers will keep websites running smoothly and reduce the rush on the busiest day."
         ],
-        "ja_summary": "多くの小売業者が、オンライン商戦の週末に向けて人員と配送枠を増やしている。需要を分散させるため、早めに割引を始める店もある。アナリストは、買い物客が例年より慎重に価格を比べていると見ている。",
+        "ja_summary": "多くの小売業者が、オンライン商戦の週末に向けて人員と配送枠を増やしている。需要を分散させるため、早めに割引を始める店もある。倉庫では臨時スタッフを雇い、複数の企業が配送会社に過去最高の注文量に備えるよう求めている。アナリストは、買い物客が例年より慎重に価格を比べていると見ている。また、割引率の大きさよりも、送料無料や返品のしやすさを重視する人も多い。小売各社は、早めのセールによってサイトの動作を安定させ、最も忙しい日の集中を和らげたい考えだ。",
         "vocab": [
-          {"word": "retailer", "meaning_ja": "小売業者", "example_en": "Retailers expect strong sales this weekend."},
-          {"word": "demand", "meaning_ja": "需要", "example_en": "Demand for winter coats rose in November."},
-          {"word": "delivery slot", "meaning_ja": "配送の時間枠", "example_en": "I booked a delivery slot for Sunday morning."},
-          {"word": "spread out", "meaning_ja": "分散させる", "example_en": "They spread out the sale over three days."},
-          {"word": "compare", "meaning_ja": "比べる", "example_en": "I always compare prices before I buy."}
+          {
+            "word": "retailer",
+            "meaning_ja": "小売業者",
+            "example_en": "Retailers expect strong sales this weekend."
+          },
+          {
+            "word": "demand",
+            "meaning_ja": "需要",
+            "example_en": "Demand for winter coats rose in November."
+          },
+          {
+            "word": "delivery slot",
+            "meaning_ja": "配送の時間枠",
+            "example_en": "I booked a delivery slot for Sunday morning."
+          },
+          {
+            "word": "spread out",
+            "meaning_ja": "分散させる",
+            "example_en": "They spread out the sale over three days."
+          },
+          {
+            "word": "compare",
+            "meaning_ja": "比べる",
+            "example_en": "I always compare prices before I buy."
+          }
         ],
         "level": "B1",
         "discussion_starter": "Do you plan big purchases around sales events, or do you buy when you need something?"
@@ -52,21 +98,44 @@
       {
         "title": "Why more people are choosing shorter, simpler morning routines",
         "link": "https://example.com/sample/morning-routines",
-        "source": "Sample Wire",
+        "source": "Sample Wire(架空のサンプル)",
         "published": "Sat, 28 Nov 2026 05:00:00 GMT",
         "headline_ja": "朝の習慣を短く簡単にする人が増えている理由",
         "en_summary": [
           "More people are dropping long morning routines in favor of a few simple habits.",
           "Experts say a shorter routine is easier to keep, even on busy days.",
-          "Many people start with just one small habit, such as a glass of water or a short walk."
+          "Many people start with just one small habit, such as a glass of water or a short walk.",
+          "Some say that long routines felt like another list of tasks and left them more stressed than before.",
+          "Researchers note that habits tend to last longer when they are small and linked to something you already do every day.",
+          "The advice is to begin with one step, keep it for a few weeks, and add another only if it still feels easy."
         ],
-        "ja_summary": "長い朝の習慣をやめ、いくつかの簡単な習慣に絞る人が増えている。専門家は、短い習慣のほうが忙しい日でも続けやすいと話す。水を1杯飲む、短く歩くなど、小さな習慣1つから始める人が多い。",
+        "ja_summary": "長い朝の習慣をやめ、いくつかの簡単な習慣に絞る人が増えている。専門家は、短い習慣のほうが忙しい日でも続けやすいと話す。水を1杯飲む、短く歩くなど、小さな習慣1つから始める人が多い。長い習慣は「やることがもう1つ増えた」ように感じられ、かえってストレスになったという声もある。研究者は、習慣は小さく、すでに毎日していることと結びつけると長続きしやすいと指摘する。助言は、まず1つだけ始めて数週間続け、それでも楽に感じられる場合にだけ次を足すことだ。",
         "vocab": [
-          {"word": "routine", "meaning_ja": "習慣、日課", "example_en": "He keeps a simple morning routine."},
-          {"word": "habit", "meaning_ja": "習慣、癖", "example_en": "Reading before bed is a good habit."},
-          {"word": "in favor of", "meaning_ja": "〜を選んで、〜のほうを", "example_en": "She dropped the idea in favor of a simpler plan."},
-          {"word": "keep up", "meaning_ja": "続ける", "example_en": "It is hard to keep up a long routine."},
-          {"word": "start with", "meaning_ja": "〜から始める", "example_en": "Start with five minutes a day."}
+          {
+            "word": "routine",
+            "meaning_ja": "習慣、日課",
+            "example_en": "He keeps a simple morning routine."
+          },
+          {
+            "word": "habit",
+            "meaning_ja": "習慣、癖",
+            "example_en": "Reading before bed is a good habit."
+          },
+          {
+            "word": "in favor of",
+            "meaning_ja": "〜を選んで、〜のほうを",
+            "example_en": "She dropped the idea in favor of a simpler plan."
+          },
+          {
+            "word": "keep up",
+            "meaning_ja": "続ける",
+            "example_en": "It is hard to keep up a long routine."
+          },
+          {
+            "word": "start with",
+            "meaning_ja": "〜から始める",
+            "example_en": "Start with five minutes a day."
+          }
         ],
         "level": "B1",
         "discussion_starter": "What is one small habit that has made your mornings easier?"
@@ -74,21 +143,44 @@
       {
         "title": "Small-space cooking: how to make a tiny kitchen work harder",
         "link": "https://example.com/sample/small-kitchen",
-        "source": "Sample Wire",
+        "source": "Sample Wire(架空のサンプル)",
         "published": "Sat, 28 Nov 2026 04:30:00 GMT",
         "headline_ja": "狭いキッチンを使いこなすための工夫",
         "en_summary": [
-          "Cooks with small kitchens are finding ways to get more out of the space they have.",
-          "Tips include using wall storage, choosing tools that do more than one job, and cleaning as you go.",
-          "Many say planning meals ahead matters more than owning more equipment."
+          "Cooks in small kitchens are finding new ways to save space without giving up good meals.",
+          "One common tip is to keep only a few well-chosen tools, such as one sharp knife and one large pan.",
+          "Vertical storage, like wall rails and shelves above the stove, frees up valuable counter space.",
+          "Chefs also suggest preparing ingredients in batches, so that cooking on a busy evening takes only a few steps.",
+          "Tools that do more than one job, such as a pot that can also steam, are popular with people who live in small apartments.",
+          "The main message is that a small kitchen can work well if it is organized around the meals you cook most often."
         ],
-        "ja_summary": "狭いキッチンの料理人たちが、限られた空間を最大限に生かす方法を見つけている。壁面収納の活用、1つで複数の役割を果たす道具の選択、作りながら片付けることなどが挙げられる。道具を増やすより、献立を先に考えることが大切だという声も多い。",
+        "ja_summary": "狭いキッチンの料理人たちが、おいしい食事をあきらめずにスペースを節約する新しい工夫を見つけている。よくあるコツは、切れ味のよい包丁1本と大きなフライパン1つなど、厳選した少数の道具だけを持つことだ。壁のレールやコンロ上の棚などの縦の収納は、貴重な作業台のスペースを空けてくれる。シェフは、材料をまとめて下ごしらえしておき、忙しい夜でも数ステップで調理できるようにすることも勧めている。蒸し調理もできる鍋のような、1つで複数の役割をこなす道具は、小さな部屋に住む人に人気だ。要は、よく作る料理を中心に整理すれば、狭いキッチンでも十分使いやすいということだ。",
         "vocab": [
-          {"word": "get more out of", "meaning_ja": "〜からもっと引き出す", "example_en": "You can get more out of a small space."},
-          {"word": "storage", "meaning_ja": "収納", "example_en": "We added storage above the sink."},
-          {"word": "multi-purpose", "meaning_ja": "多目的の", "example_en": "A multi-purpose knife saves space."},
-          {"word": "clean as you go", "meaning_ja": "作りながら片付ける", "example_en": "I clean as I go, so there is less to do later."},
-          {"word": "equipment", "meaning_ja": "道具、設備", "example_en": "You do not need much equipment to cook well."}
+          {
+            "word": "get more out of",
+            "meaning_ja": "〜からもっと引き出す",
+            "example_en": "You can get more out of a small space."
+          },
+          {
+            "word": "storage",
+            "meaning_ja": "収納",
+            "example_en": "We added storage above the sink."
+          },
+          {
+            "word": "multi-purpose",
+            "meaning_ja": "多目的の",
+            "example_en": "A multi-purpose knife saves space."
+          },
+          {
+            "word": "clean as you go",
+            "meaning_ja": "作りながら片付ける",
+            "example_en": "I clean as I go, so there is less to do later."
+          },
+          {
+            "word": "equipment",
+            "meaning_ja": "道具、設備",
+            "example_en": "You do not need much equipment to cook well."
+          }
         ],
         "level": "B2",
         "discussion_starter": "If you could change one thing about your kitchen, what would it be and why?"
@@ -98,21 +190,44 @@
       {
         "title": "A new exhibition looks at how everyday objects tell stories",
         "link": "https://example.com/sample/exhibition",
-        "source": "Sample Wire",
+        "source": "Sample Wire(架空のサンプル)",
         "published": "Sat, 28 Nov 2026 04:00:00 GMT",
         "headline_ja": "身近な物が語る物語に光を当てる、新しい展覧会",
         "en_summary": [
-          "A new exhibition shows how ordinary objects can reveal stories about the people who used them.",
-          "Visitors can see items such as old keys, kitchen tools and worn notebooks.",
-          "The organizers say the aim is to make people look at familiar things in a new way."
+          "A new museum exhibition shows how ordinary objects can tell the story of the people who used them.",
+          "Visitors will see items such as a worn kitchen spoon, a repaired radio and a child's school bag.",
+          "Each object is displayed with a short note from the person or family who donated it.",
+          "The curators say they wanted to move away from famous treasures and focus on daily life instead.",
+          "Early visitors have said that the small details, like scratches and repairs, made the objects feel personal.",
+          "The exhibition will run for several months, and the museum plans to add new objects from visitors over time."
         ],
-        "ja_summary": "新しい展覧会は、ふだん使う物が、それを使った人々の物語をどのように伝えるかを紹介している。古い鍵、台所道具、使い込まれたノートなどが並ぶ。主催者は、見慣れた物を新しい目で見てもらうことが狙いだと話す。",
+        "ja_summary": "新しい博物館の展覧会は、ありふれた物が、それを使った人々の物語を語れることを示している。来場者は、使い込まれた台所のスプーン、修理されたラジオ、子どもの通学かばんなどを目にする。それぞれの展示品には、寄贈した本人や家族からの短いメモが添えられている。学芸員は、有名な名品ではなく日常の暮らしに焦点を当てたかったと話す。初期の来場者からは、傷や修理の跡といった細部が、物をより身近に感じさせたという感想が出ている。展覧会は数か月間続く予定で、博物館は来場者から新しい品を集めて、少しずつ展示に加える計画だ。",
         "vocab": [
-          {"word": "exhibition", "meaning_ja": "展覧会", "example_en": "The exhibition opens next month."},
-          {"word": "ordinary", "meaning_ja": "ふつうの、ありふれた", "example_en": "It looks like an ordinary notebook."},
-          {"word": "reveal", "meaning_ja": "明らかにする", "example_en": "The letter reveals a lot about her life."},
-          {"word": "worn", "meaning_ja": "使い古された", "example_en": "He carried a worn leather bag."},
-          {"word": "familiar", "meaning_ja": "見慣れた、よく知っている", "example_en": "The song sounded familiar."}
+          {
+            "word": "exhibition",
+            "meaning_ja": "展覧会",
+            "example_en": "The exhibition opens next month."
+          },
+          {
+            "word": "ordinary",
+            "meaning_ja": "ふつうの、ありふれた",
+            "example_en": "It looks like an ordinary notebook."
+          },
+          {
+            "word": "reveal",
+            "meaning_ja": "明らかにする",
+            "example_en": "The letter reveals a lot about her life."
+          },
+          {
+            "word": "worn",
+            "meaning_ja": "使い古された",
+            "example_en": "He carried a worn leather bag."
+          },
+          {
+            "word": "familiar",
+            "meaning_ja": "見慣れた、よく知っている",
+            "example_en": "The song sounded familiar."
+          }
         ],
         "level": "B2",
         "discussion_starter": "Is there an everyday object in your life that has a story behind it?"
@@ -120,21 +235,44 @@
       {
         "title": "Streaming platforms bet on shorter series for busy viewers",
         "link": "https://example.com/sample/streaming",
-        "source": "Sample Wire",
+        "source": "Sample Wire(架空のサンプル)",
         "published": "Sat, 28 Nov 2026 03:30:00 GMT",
         "headline_ja": "忙しい視聴者に向けて、配信各社が短いシリーズを増やす",
         "en_summary": [
-          "Streaming platforms are releasing more series with fewer, shorter episodes.",
-          "Executives say busy viewers prefer stories they can finish in a few evenings.",
-          "Some critics worry that shorter shows leave less room for character development."
+          "Streaming platforms are ordering more short series, with fewer and shorter episodes.",
+          "Executives say many viewers like stories that they can finish in a few evenings.",
+          "Shorter series are also cheaper and faster to produce, which lowers the risk for the platforms.",
+          "Writers say the format forces them to cut extra scenes and keep the story moving.",
+          "Some fans, however, miss long stories that gave characters time to grow over many seasons.",
+          "Industry observers expect platforms to keep a mix of both, using short series to attract new viewers."
         ],
-        "ja_summary": "配信各社は、話数が少なく1話も短いシリーズを増やしている。幹部は、忙しい視聴者は数晩で見終えられる物語を好むと説明する。一方、短いと人物を描く余地が減ると心配する批評家もいる。",
+        "ja_summary": "配信各社は、話数もエピソードの長さも短いシリーズの発注を増やしている。幹部は、数晩で見終えられる物語を好む視聴者が多いと話す。短いシリーズは制作費も安く期間も短くて済むため、配信側のリスクも下がる。脚本家は、この形式だと余計な場面を削り、物語を前に進め続けざるを得ないと言う。一方で、何シーズンにもわたり登場人物をじっくり成長させる長い物語を恋しがるファンもいる。業界の観測筋は、各社が両方を取りそろえ、短いシリーズで新しい視聴者を呼び込むと見ている。",
         "vocab": [
-          {"word": "platform", "meaning_ja": "プラットフォーム", "example_en": "The platform added ten new shows."},
-          {"word": "episode", "meaning_ja": "(番組の)1話", "example_en": "I watched two episodes last night."},
-          {"word": "executive", "meaning_ja": "幹部、役員", "example_en": "A senior executive announced the plan."},
-          {"word": "critic", "meaning_ja": "批評家", "example_en": "The critic gave the film four stars."},
-          {"word": "leave room for", "meaning_ja": "〜の余地を残す", "example_en": "The plan leaves room for change."}
+          {
+            "word": "platform",
+            "meaning_ja": "プラットフォーム",
+            "example_en": "The platform added ten new shows."
+          },
+          {
+            "word": "episode",
+            "meaning_ja": "(番組の)1話",
+            "example_en": "I watched two episodes last night."
+          },
+          {
+            "word": "executive",
+            "meaning_ja": "幹部、役員",
+            "example_en": "A senior executive announced the plan."
+          },
+          {
+            "word": "critic",
+            "meaning_ja": "批評家",
+            "example_en": "The critic gave the film four stars."
+          },
+          {
+            "word": "leave room for",
+            "meaning_ja": "〜の余地を残す",
+            "example_en": "The plan leaves room for change."
+          }
         ],
         "level": "B2",
         "discussion_starter": "Do you prefer short series or long ones, and what makes the difference for you?"

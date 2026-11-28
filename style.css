@@ -228,3 +228,9 @@ ul { padding: 0; list-style: none; }
   .title { font-size: 34px; }
   .page { padding-top: 36px; }
 }
+
+/* 出典 */
+.source-box { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 14px 16px; display: grid; gap: 6px; }
+.source-box .src-name { font-size: 16px; font-weight: 600; }
+.source-box .ext { justify-content: flex-start; min-height: 40px; }
+.foot { margin-top: 8px; line-height: 1.6; }

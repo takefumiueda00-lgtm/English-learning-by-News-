@@ -270,6 +270,13 @@
   const wide = () => window.matchMedia('(min-width: 1000px)').matches;
   const page = (...kids) => h('div', { class: 'page' }, kids);
 
+  function pubLabel(s) {
+    if (!s) return '';
+    const d = new Date(s);
+    if (isNaN(d)) return '';
+    return (d.getMonth() + 1) + '月' + d.getDate() + '日';
+  }
+
   function tag(cat) { const c = CATS.find((x) => x[0] === cat); return h('span', { class: 'tag ' + cat, text: c ? c[1] : cat }); }
 
   // ------------------------------------------------------------------ views: Today / Article
@@ -302,7 +309,8 @@
           h('div', { class: 'row' }, tag(a.cat), h('span', { class: 'meta', text: a.level })),
           h('h2', { text: a.title }),
           a.headline_ja ? h('p', { class: 'ja', text: a.headline_ja }) : null,
-          h('p', { class: 'src', text: a.source })))));
+          h('p', { class: 'src', text: a.source })))),
+      data && data.model !== 'sample' ? h('p', { class: 'note foot', text: 'ニュースの出どころ: BBC News、NPR、The Guardian のRSS。要約はAIが元記事から作成しています。' }) : null);
   }
 
   function articleDetail(art, showBack) {
@@ -338,7 +346,13 @@
               speakBtn(v.word + '. ' + v.example_en, 'v:' + art.id + ':' + v.word, 'Play pronunciation'),
               h('button', { type: 'button', class: 'iconbtn' + (on ? ' saved' : ''), 'aria-pressed': String(on), 'aria-label': on ? 'Remove from words' : 'Save word', onclick: () => saveWord(v, art) }, icon(on ? 'check' : 'bookmark', 20))));
         })) : null,
-      art.link ? h('a', { class: 'ext', href: art.link, target: '_blank', rel: 'noopener noreferrer' }, h('span', { text: 'Read the original at the source' }), icon('external', 16)) : null);
+      h('section', { class: 'source-box' },
+        h('h2', { class: 'label', text: '出典' }),
+        h('p', { class: 'src-name', text: art.source || '不明' }),
+        h('p', { class: 'note', text: (pubLabel(art.published) ? pubLabel(art.published) + ' 公開。' : '') + (data && data.model === 'sample' ? 'これは架空のサンプルです。実在の記事ではありません。' : '要約は、元記事をもとにAIが作成しています。正確な内容は元記事で確認してください。') }),
+        art.link && data && data.model !== 'sample'
+          ? h('a', { class: 'ext', href: art.link, target: '_blank', rel: 'noopener noreferrer' }, h('span', { text: '元記事を開く(' + (art.source || 'source') + ')' }), icon('external', 16))
+          : null));
   }
 
   function renderToday() { return todayList(false); }
