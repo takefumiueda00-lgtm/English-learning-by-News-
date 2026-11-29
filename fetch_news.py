@@ -229,6 +229,33 @@ def select(category, items, n, llm):
     return picks or list(range(min(n, len(items))))
 
 
+def _find_sentence(word, sentences):
+    pat = re.compile(r"(?<![A-Za-z])" + re.escape(word.lower()) + r"[a-z]*", re.I)
+    for sent in sentences:
+        if pat.search(sent):
+            return sent
+    return None
+
+
+def align_vocab(article):
+    """語彙は、必ず英語要約の中に出てくる語だけにする。例文は、その語を含む要約の文にそろえる。"""
+    sentences = [x for x in article.get("en_summary", []) if isinstance(x, str)]
+    out, used = [], set()
+    for v in article.get("vocab", []):
+        w = (v.get("word") or "").strip()
+        key = w.lower()
+        if not w or key in used:
+            continue
+        sent = _find_sentence(w, sentences)
+        if sent is None:
+            print(f"[warn] 要約に出てこない語を外しました: {w}", file=sys.stderr)
+            continue
+        used.add(key)
+        out.append({"word": w, "meaning_ja": v.get("meaning_ja", ""), "example_en": sent})
+    article["vocab"] = out
+    return article
+
+
 def summarize(picked, llm):
     blocks = "\n".join(
         f"### {i + 1}\nTitle: {it['title']}\nSource: {it['source']}\n"
@@ -247,10 +274,12 @@ def summarize(picked, llm):
         "en_summary: about 6 short sentences in your own words (B1-B2 level), covering what happened, "
         "the key numbers or facts, who is involved, the reason or background, and what may come next. "
         "Do not copy sentences from the text. If the text is too thin for 6 sentences, write fewer rather than guess.\n"
-        "Give exactly 5 vocab items per article, useful in business or everyday English."
+        "vocab: exactly 5 useful words or short phrases (business or everyday English). EVERY vocab word must "
+        "appear in that article's en_summary, as written there or in a simple inflected form. Never pick a word "
+        "that is not in the summary. example_en must be the en_summary sentence that contains the word."
     )
     data = extract_json(llm("summarize", SUMMARY_SYSTEM, prompt, max_tokens=6000))
-    return data.get("articles", [])
+    return [align_vocab(a) for a in data.get("articles", []) if isinstance(a, dict)]
 
 
 # ---------------------------------------------------------------- モック(オフライン確認用)

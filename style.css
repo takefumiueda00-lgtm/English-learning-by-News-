@@ -234,3 +234,6 @@ ul { padding: 0; list-style: none; }
 .source-box .src-name { font-size: 16px; font-weight: 600; }
 .source-box .ext { justify-content: flex-start; min-height: 40px; }
 .foot { margin-top: 8px; line-height: 1.6; }
+
+/* 英語要約の中のKey words */
+mark.kw { background: var(--info-bg); color: var(--info-fg); font-weight: 600; border-radius: 4px; padding: 0 3px; }

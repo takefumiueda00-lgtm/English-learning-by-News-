@@ -277,6 +277,25 @@
     return (d.getMonth() + 1) + '月' + d.getDate() + '日';
   }
 
+  // 英語要約の中で、Key wordsの語に印をつける(語形が変わっていても拾う)
+  function highlight(text, vocab) {
+    const ws = (vocab || []).map((v) => v.word).filter(Boolean).sort((a, b) => b.length - a.length)
+      .map((w) => w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'));
+    if (!ws.length) return text;
+    const re = new RegExp('\\b(?:' + ws.join('|') + ')[A-Za-z]*', 'gi');
+    const out = [];
+    let last = 0;
+    let m;
+    while ((m = re.exec(text)) !== null) {
+      if (m.index > last) out.push(text.slice(last, m.index));
+      out.push(h('mark', { class: 'kw', text: m[0] }));
+      last = m.index + m[0].length;
+      if (m[0].length === 0) re.lastIndex++;
+    }
+    if (last < text.length) out.push(text.slice(last));
+    return out;
+  }
+
   function tag(cat) { const c = CATS.find((x) => x[0] === cat); return h('span', { class: 'tag ' + cat, text: c ? c[1] : cat }); }
 
   // ------------------------------------------------------------------ views: Today / Article
@@ -326,7 +345,7 @@
         langs.map((l) => h('button', { type: 'button', 'aria-pressed': String(lang === l[0]), text: l[1], onclick: () => { prefs.lang = l[0]; persistPrefs(); render(true); } }))),
       lang !== 'ja' && art.en_summary.length ? h('section', { class: 'section' },
         h('div', { class: 'head-row' }, h('h2', { class: 'label', text: 'Summary' }), speakBtn(art.en_summary.join(' '), 'sum:' + art.id, 'Read the summary aloud')),
-        h('ul', { class: 'en-list' }, art.en_summary.map((s) => h('li', { text: s })))) : null,
+        h('ul', { class: 'en-list' }, art.en_summary.map((s) => h('li', null, highlight(s, art.vocab))))) : null,
       lang !== 'en' && art.ja_summary ? h('section', { class: 'section' },
         h('h2', { class: 'label', text: '日本語の要約' }), h('p', { class: 'ja-text', text: art.ja_summary })) : null,
       h('section', { class: 'hero' },
