@@ -1,281 +1,278 @@
 {
-  "date": "2026-11-29",
-  "model": "gemini-3.6-flash",
+  "date": "2026-11-30",
+  "model": "gemini-3.5-flash-lite",
   "categories": {
     "business": [
       {
-        "title": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
-        "link": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Business",
-        "published": "Sun, 29 Nov 2026 08:54:20 GMT",
-        "headline_ja": "厳しい冬で欧州のエネルギー価格が「さらに高騰」する恐れ、IEA事務局長が警告",
+        "title": "Credit card perks are fueling airline profitability",
+        "link": "https://www.npr.org/2026/11/25/nx-s1-5860846/credit-card-perks-are-fueling-airline-profitability",
+        "source": "NPR Business",
+        "published": "Wed, 25 Nov 2026 16:29:57 -0500",
+        "headline_ja": "クレジットカード特典が航空会社の収益を押し上げ",
         "en_summary": [
-          "The head of the International Energy Agency warned that European energy prices could surge further during a cold winter.",
-          "Escalating wholesale gas costs driven by the Iran conflict have already heavily impacted household energy bills in the United Kingdom.",
-          "British regulators expect domestic energy bills to jump by 26 percent in January 2027.",
-          "Global prices for oil, gas, and fertilizers have risen substantially, creating major energy security concerns.",
-          "To assist struggling families, the UK government plans to provide a payment of 100 pounds to millions of households.",
-          "Future price caps will depend heavily on gas price movements and whether critical shipping routes remain open."
+          "Flying can be expensive for passengers during holiday seasons.",
+          "Airlines pitch specialty credit cards on flights to boost their overall profitability.",
+          "These branded card offers provide extra perks to travelers."
         ],
-        "ja_summary": "国際エネルギー機関（IEA）のファティ・ビロル事務局長は、欧州で厳しい冬を迎えた場合、エネルギー価格がさらに高騰する可能性があると警告しました。イラン戦争の影響で卸売ガス価格が上昇しており、英国では2027年1月に家庭向け光熱費が26%引き上げられる見通しです。標準的な家庭の年間負担額は大幅に増加する計算となり、国民の生活防衛が緊急の課題となっています。これに対し英国政府は、支援策として数百万世帯に100ポンドを給付することを発表しました。今後の価格推移は、天候やホルムズ海峡などの重要輸送ルートの開放状況に大きく依存するとみられます。",
+        "ja_summary": "休暇シーズンの飛行機移動は費用が高くなりがちです。そのため、航空会社は機内で特定ブランドのクレジットカードへの入会勧誘を強化しています。旅行者に特別な特典を提供することでカード利用を促し、自社の収益性を向上させるねらいがあります。",
         "vocab": [
           {
-            "word": "surge",
-            "meaning_ja": "急増する、高騰する",
-            "example_en": "The head of the International Energy Agency warned that European energy prices could surge further during a cold winter."
+            "word": "expensive",
+            "meaning_ja": "高価な、費用がかかる",
+            "example_en": "Flying can be expensive for passengers during holiday seasons."
           },
           {
-            "word": "conflict",
-            "meaning_ja": "紛争、衝突",
-            "example_en": "Escalating wholesale gas costs driven by the Iran conflict have already heavily impacted household energy bills in the United Kingdom."
+            "word": "specialty",
+            "meaning_ja": "専門の、特化した",
+            "example_en": "Airlines pitch specialty credit cards on flights to boost their overall profitability."
           },
           {
-            "word": "substantially",
-            "meaning_ja": "大幅に、かなり",
-            "example_en": "Global prices for oil, gas, and fertilizers have risen substantially, creating major energy security concerns."
+            "word": "boost",
+            "meaning_ja": "高める、向上させる",
+            "example_en": "Airlines pitch specialty credit cards on flights to boost their overall profitability."
           },
           {
-            "word": "assist",
-            "meaning_ja": "支援する、助ける",
-            "example_en": "To assist struggling families, the UK government plans to provide a payment of 100 pounds to millions of households."
+            "word": "profitability",
+            "meaning_ja": "収益性",
+            "example_en": "Airlines pitch specialty credit cards on flights to boost their overall profitability."
           },
           {
-            "word": "depend",
-            "meaning_ja": "～次第である、依存する",
-            "example_en": "Future price caps will depend heavily on gas price movements and whether critical shipping routes remain open."
+            "word": "perks",
+            "meaning_ja": "特典、優遇措置",
+            "example_en": "These branded card offers provide extra perks to travelers."
           }
         ],
-        "level": "B2",
-        "discussion_starter": "How can governments effectively balance long-term green energy goals with immediate crisis support during sudden price spikes?"
+        "level": "B1",
+        "discussion_starter": "Have you ever applied for a specialty credit card to get travel perks or airline miles?"
       },
       {
-        "title": "Federal regulators close United Fidelity in biggest U.S. bank closure since 2024",
-        "link": "https://www.npr.org/2026/11/28/nx-s1-6056410/united-fidelity-bank-failure-first-citizens",
-        "source": "NPR Business",
-        "published": "Sat, 28 Nov 2026 21:03:19 -0500",
-        "headline_ja": "米当局がユナイテッド・フィデリティ銀行を閉鎖、2024年以来で最大の銀行破綻",
+        "title": "Thames Water creditors to offer UK government ‘golden share’ in rescue proposal",
+        "link": "https://www.theguardian.com/business/2026/nov/29/thames-water-creditors-offer-uk-government-golden-share-in-rescue-proposal",
+        "source": "Guardian Business",
+        "published": "Sun, 29 Nov 2026 17:18:09 GMT",
+        "headline_ja": "テムズ・ウォーター債権者団、英政府に「黄金株」譲渡を含む救済案を提示へ",
         "en_summary": [
-          "US federal regulators recently closed United Fidelity Bank after determining it could no longer fulfill its financial obligations.",
-          "This event marks the largest bank failure in the United States since April 2024.",
-          "First Citizens Bank agreed to acquire substantially all of the failed institution's nearly six billion dollars in assets.",
-          "The transaction includes acquiring twenty branches across four states and two in the Virgin Islands.",
-          "The collapse will cost the Deposit Insurance Fund an estimated 1.83 billion dollars to protect depositors.",
-          "Customers were advised to keep using existing branches while system changes are completed."
+          "Creditors of Thames Water are offering the UK government a special golden share in a new rescue proposal.",
+          "A consortium called London & Valley Water plans to inject ten billion pounds of new capital into the troubled utility.",
+          "The proposed package includes writing off thirty-five percent of the main debt without raising customer bills.",
+          "Creditors also promise not to pay any dividends for ten years while increasing funds for pollution control.",
+          "The government is currently weighing this option against full nationalization or special administration.",
+          "If accepted, the golden share would give ministers direct influence over the company's future decisions."
         ],
-        "ja_summary": "米国の連邦規制当局は、インディアナ州に拠点を置くユナイテッド・フィデリティ銀行を閉鎖し、破綻処理を実施しました。同行は資金繰りが悪化し債務支払いが困難と判断されたためで、2024年4月以来で最大規模の銀行破綻となります。同行の総資産約60億ドルのほぼすべては、ファースト・シティズンズ銀行が引き継ぐことで合意しました。この買収には4州とバージン諸島にある20箇所の支店が含まれます。預金者保護を行う預金保険基金への影響額は約18億3000万ドルと試算されています。利用者はシステム移行が完了するまで、従来の店舗を引き続き利用できます。",
+        "ja_summary": "巨額の債務を抱える英水道大手テムズ・ウォーターの債権者団は、経営破綻を回避するため英政府に黄金株を付与する救済案を提示する見込みです。提案には100億ポンドの新規資本注入や債務の35%免除が含まれ、国民負担や水道料金の引き上げを行わないとされています。また、10年間の配当見送増や汚染対策基金の拡充も約束されています。英政府は完全国有化や特別管理手続きと比較検討しながら対応を判断します。",
         "vocab": [
           {
-            "word": "fulfill",
-            "meaning_ja": "（義務や約定を）果たす、履行する",
-            "example_en": "US federal regulators recently closed United Fidelity Bank after determining it could no longer fulfill its financial obligations."
+            "word": "proposal",
+            "meaning_ja": "提案、企案",
+            "example_en": "Creditors of Thames Water are offering the UK government a special golden share in a new rescue proposal."
           },
           {
-            "word": "acquire",
-            "meaning_ja": "買収する、取得する",
-            "example_en": "First Citizens Bank agreed to acquire substantially all of the failed institution's nearly six billion dollars in assets."
+            "word": "inject",
+            "meaning_ja": "（資金などを）注入する",
+            "example_en": "A consortium called London & Valley Water plans to inject ten billion pounds of new capital into the troubled utility."
           },
           {
-            "word": "transaction",
-            "meaning_ja": "取引、買収（契約）",
-            "example_en": "The transaction includes acquiring twenty branches across four states and two in the Virgin Islands."
+            "word": "utility",
+            "meaning_ja": "公共事業体（水道・電気・ガス会社など）",
+            "example_en": "A consortium called London & Valley Water plans to inject ten billion pounds of new capital into the troubled utility."
           },
           {
-            "word": "estimated",
-            "meaning_ja": "見積もられた、推定の",
-            "example_en": "The collapse will cost the Deposit Insurance Fund an estimated 1.83 billion dollars to protect depositors."
+            "word": "dividends",
+            "meaning_ja": "配当金",
+            "example_en": "Creditors also promise not to pay any dividends for ten years while increasing funds for pollution control."
           },
           {
-            "word": "existing",
-            "meaning_ja": "既存の、従来の",
-            "example_en": "Customers were advised to keep using existing branches while system changes are completed."
+            "word": "influence",
+            "meaning_ja": "影響力、主導権",
+            "example_en": "If accepted, the golden share would give ministers direct influence over the company's future decisions."
           }
         ],
         "level": "B2",
-        "discussion_starter": "What measures can regional banks take to protect themselves against systemic risks and liquidity shortages in an unpredictable economy?"
+        "discussion_starter": "Do you think essential public services like water utilities should be privately owned or state-controlled?"
       }
     ],
     "lifestyle": [
       {
-        "title": "Bargain hunting at 4.30am and hiding post from my family: am I addicted to Vinted?",
-        "link": "https://www.theguardian.com/money/2026/nov/29/vinted-shopping-am-i-addicted",
+        "title": "The Maga-lib meet-cute: the DC singles choosing to date across the political aisle",
+        "link": "https://www.theguardian.com/us-news/2026/nov/29/washington-dc-dating-politics-desert-5",
         "source": "Guardian Life & Style",
-        "published": "Sun, 29 Nov 2026 06:00:03 GMT",
-        "headline_ja": "4時半の買い物と隠し荷物：フリマアプリ依存症の実態とは",
+        "published": "Sun, 29 Nov 2026 14:00:13 GMT",
+        "headline_ja": "政治的立場を超えた交際：ワシントンDCで党派を超えてデートする独身者たち",
         "en_summary": [
-          "A former fashion editor shared her personal story about becoming addicted to buying secondhand clothes online.",
-          "She often browses shopping apps late at night or early in the morning, such as at 4:30 AM before her wedding.",
-          "Over six months, she purchased dozens of items on platforms like Vinted and spent £714 in total.",
-          "While she believes reused clothing helps keep garments in circulation, she realized her habit was becoming problematic.",
-          "She had to confront the reality of her shopping habits after seeing how many unnecessary items she owned.",
-          "Experts note that online shopping can cause serious problems, even if buyers think they mitigate environmental damage."
+          "In Washington DC, some young singles are willing to date across political lines despite strong ideological differences.",
+          "A recent local survey shows that forty percent of single people in the city are open to inter-political dating.",
+          "However, men and women view cross-party dating differently, with men being far more willing to cross party lines than women.",
+          "Many women prioritize shared values and social stances, making a partner's political affiliation a key indicator of compatibility.",
+          "The city's transient population constantly brings in new conservative and Democratic workers after major elections.",
+          "Matchmakers note that inter-political relationships remain challenging for people whose careers revolve around political causes."
         ],
-        "ja_summary": "元ファッションエディターの女性が、フリマアプリなどの古着通販に依存している自身の体験を語っています。彼女は結婚式の直前、早朝4時半にアプリで靴を購入するなど、日常的に買い物を続けていました。6か月間で服や本、化粧品など多数の品物を購入し、支出は合計714ポンドに達しました。環境負荷を減らすために古着の循環利用を支持してきた彼女ですが、不要な所有物が増え続ける現状に直面し、自身の行動を見直す必要性を感じています。専門家によれば、ギャンブル依存と同様にオンラインショッピング依存に悩む人が増加しています。",
+        "ja_summary": "政治的対立の激しいワシントンDCで、党派を超えた交際を試みる若者が存在します。調査によると、市内の独身者の約40％が異党派との交際に前向きです。しかし男女で意識差があり、男性の62％が容認姿勢を示す一方で、女性の容認割合は20％強にとどまります。女性は相手の価値観や社会的立場を重視するため、政党が相性の指標となりやすいのが理由です。また、選挙ごとに若手労働者が入れ替わる流動的な街であることも影響しています。専門家は、政治問題に直結する仕事に就く人々にとって、超党派の交際維持は依然として難しいと指摘しています。",
         "vocab": [
           {
-            "word": "addicted",
-            "meaning_ja": "依存している、病みつきになっている",
-            "example_en": "A former fashion editor shared her personal story about becoming addicted to buying secondhand clothes online."
+            "word": "ideological",
+            "meaning_ja": "思想上の、イデオロギーに関する",
+            "example_en": "In Washington DC, some young singles are willing to date across political lines despite strong ideological differences."
           },
           {
-            "word": "secondhand",
-            "meaning_ja": "中古の、古着の",
-            "example_en": "A former fashion editor shared her personal story about becoming addicted to buying secondhand clothes online."
+            "word": "inter-political",
+            "meaning_ja": "異党派間の、政治的立場を超えた",
+            "example_en": "A recent local survey shows that forty percent of single people in the city are open to inter-political dating."
           },
           {
-            "word": "circulation",
-            "meaning_ja": "循環、流通",
-            "example_en": "While she believes reused clothing helps keep garments in circulation, she realized her habit was becoming problematic."
+            "word": "cross-party",
+            "meaning_ja": "超党派の、異政党間の",
+            "example_en": "However, men and women view cross-party dating differently, with men being far more willing to cross party lines than women."
           },
           {
-            "word": "confront",
-            "meaning_ja": "～に向き合う、直面する",
-            "example_en": "She had to confront the reality of her shopping habits after seeing how many unnecessary items she owned."
+            "word": "compatibility",
+            "meaning_ja": "相性、適合性",
+            "example_en": "Many women prioritize shared values and social stances, making a partner's political affiliation a key indicator of compatibility."
           },
           {
-            "word": "mitigate",
-            "meaning_ja": "～を和らげる、軽減する",
-            "example_en": "Experts note that online shopping can cause serious problems, even if buyers think they mitigate environmental damage."
+            "word": "transient",
+            "meaning_ja": "一時滞在の、移り変わりの早い",
+            "example_en": "The city's transient population constantly brings in new conservative and Democratic workers after major elections."
           }
         ],
         "level": "B2",
-        "discussion_starter": "Do you think shopping on mobile apps makes it easier to develop impulsive buying habits, and how do you manage your own online purchases?"
+        "discussion_starter": "Would you be willing to date someone with opposing political views, or are shared values essential for you?"
       },
       {
-        "title": "From mispronunciation to malapropism, this podcast looks at common language mess-ups",
-        "link": "https://www.npr.org/2026/11/28/nx-s1-6053348/from-mispronunciation-to-malapropism-this-podcast-looks-at-common-language-mess-ups",
-        "source": "NPR Arts & Life",
-        "published": "Sat, 28 Nov 2026 18:58:27 -0500",
-        "headline_ja": "発音ミスから誤用まで、言葉の「間違い」を楽しむポッドキャスト",
+        "title": "Less sex, less clubbing, less entertaining – what happened to guilt-free pleasure? | Emma Beddington",
+        "link": "https://www.theguardian.com/commentisfree/2026/nov/29/less-sex-clubbing-entertaining-what-happened-to-guilt-free-pleasure",
+        "source": "Guardian Life & Style",
+        "published": "Sun, 29 Nov 2026 14:00:11 GMT",
+        "headline_ja": "性生活や夜遊びの減少：罪悪感のない純粋な楽しみはどこへ消えたのか",
         "en_summary": [
-          "Journalist Felix Contreras interviewed podcast host Fletcher Powell about common language mistakes in English.",
-          "Powell hosts the show \"You're Saying It Wrong,\" which explores how people misuse words and mispronounce terms.",
-          "He works with siblings Kathryn and Ross Petras, whose book inspired the show's provocative title.",
-          "Powell finds language errors fascinating because he grew up in a home full of books and reading.",
-          "The co-hosts often engage in good-natured squabbling while discussing terms that enter official dictionaries.",
-          "Although some listeners act as a stickler for rules, the podcast aims to celebrate language in a humorous way."
+          "Recent surveys show that young adults in the UK are having significantly less sex than previous generations.",
+          "Nightlife is also declining, with many towns losing clubs while social gatherings at home become less common.",
+          "At the same time, health trends and diet medications encourage a more functional approach to daily living.",
+          "Critics argue that modern life focuses excessively on self-optimization, strict restriction, and constant productivity.",
+          "Despite enjoying abundant depictions of pleasure on social media, many individuals struggle to experience joy without feeling guilty.",
+          "Experts suggest that societal pressure to remain healthy and productive has made pure relaxation surprisingly difficult to access."
         ],
-        "ja_summary": "NPRのフェリックス・コントレラス氏が、ポッドキャスト番組「You're Saying It Wrong」のホストであるフレッチャー・パウエル氏にインタビューしました。この番組は、英語の誤用や発音の間違いをテーマに、面白おかしく言葉の面白さを探求する内容です。パウエル氏は同名の書籍の著者であるペトラス姉弟とともに番組を進行しており、辞書に新しく登録された単語などをめぐって仲良く議論を交わします。正しい言葉遣いに厳しいリスナーから批判を受けることもありますが、番組は間違いを恥じるのではなく、言語の多様性と変化を楽しむ姿勢を提示しています。",
+        "ja_summary": "英国では若年層の性交渉が激減し、クラブの減少や自宅での交流減少など、人々の娯楽機会が減っています。同時に、ダイエット薬の普及や健康意識の高まりにより、食生活すら機能的に捉えられるようになりました。SNS上には歓喜や娯楽の投稿があふれていますが、現実は自己最適化や過度な自己管理に追われ、純粋な楽しみを享受できない人が増えています。筆者が娯楽だけに浸る一日を試みた際も、すぐに罪悪感を抱き健康的な行動に戻ってしまいました。健康や生産性を過剰に追求する現代社会において、後ろめたさのない息抜きは困難になっています。",
         "vocab": [
           {
-            "word": "misuse",
-            "meaning_ja": "～を誤用する、誤って使う",
-            "example_en": "Powell hosts the show \"You're Saying It Wrong,\" which explores how people misuse words and mispronounce terms."
+            "word": "generation",
+            "meaning_ja": "世代",
+            "example_en": "Recent surveys show that young adults in the UK are having significantly less sex than previous generations."
           },
           {
-            "word": "provocative",
-            "meaning_ja": "挑発的な、感情を刺激する",
-            "example_en": "He works with siblings Kathryn and Ross Petras, whose book inspired the show's provocative title."
+            "word": "functional",
+            "meaning_ja": "機能的な、実用重視の",
+            "example_en": "At the same time, health trends and diet medications encourage a more functional approach to daily living."
           },
           {
-            "word": "fascinating",
-            "meaning_ja": "非常に魅力的な、興味深い",
-            "example_en": "Powell finds language errors fascinating because he grew up in a home full of books and reading."
+            "word": "optimization",
+            "meaning_ja": "最適化",
+            "example_en": "Critics argue that modern life focuses excessively on self-optimization, strict restriction, and constant productivity."
           },
           {
-            "word": "squabbling",
-            "meaning_ja": "くだらない口喧嘩、言い争い",
-            "example_en": "The co-hosts often engage in good-natured squabbling while discussing terms that enter official dictionaries."
+            "word": "depiction",
+            "meaning_ja": "描写、表現",
+            "example_en": "Despite enjoying abundant depictions of pleasure on social media, many individuals struggle to experience joy without feeling guilty."
           },
           {
-            "word": "stickler",
-            "meaning_ja": "（ルールやマナーに）厳しい人、こだわりを持つ人",
-            "example_en": "Although some listeners act as a stickler for rules, the podcast aims to celebrate language in a humorous way."
+            "word": "productive",
+            "meaning_ja": "生産的な",
+            "example_en": "Experts suggest that societal pressure to remain healthy and productive has made pure relaxation surprisingly difficult to access."
           }
         ],
         "level": "B2",
-        "discussion_starter": "How do you react when someone mispronounces a word or misuses language in business settings?"
+        "discussion_starter": "Do you think modern obsession with self-optimization and productivity prevents people from enjoying simple pleasures?"
       }
     ],
     "culture": [
       {
-        "title": "‘I was very aggressive. They threw me out of every school’ … Julie Delpy on acting, anger and predatory directors",
-        "link": "https://www.theguardian.com/film/2026/nov/26/julie-delpy-acting-anger-predatory-directors",
-        "source": "Guardian Culture",
-        "published": "Thu, 26 Nov 2026 10:00:52 GMT",
-        "headline_ja": "ジュリー・デルピーが語る最新監督作、難民問題、そして映画業界での葛藤",
+        "title": "The Beach Boys co-founder Mike Love dies aged 85",
+        "link": "https://www.bbc.co.uk/news/articles/cw0k6n23453jo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Entertainment & Arts",
+        "published": "Sun, 29 Nov 2026 10:50:34 GMT",
+        "headline_ja": "ザ・ビーチ・ボーイズの共同創設者、マイク・ラヴさんが85歳で死去",
         "en_summary": [
-          "Actor and director Julie Delpy is currently working on six new screenplays.",
-          "She recently directed a comedy film about a French village receiving Syrian refugees instead of expected Ukrainians.",
-          "The film was inspired by her interviews during the 2015 European refugee crisis.",
-          "Delpy observed a major contrast in how Europe welcomes Ukrainian refugees compared to Middle Eastern ones.",
-          "As a French immigrant in the United States, she expressed concern over political fearmongering and xenophobia.",
-          "Despite her long career, she feels that many people in the film industry still try to keep her down."
+          "Mike Love, co-founder and singer of The Beach Boys, passed away at the age of 85.",
+          "His publicist confirmed that he died on Saturday evening while surrounded by his family.",
+          "He helped form the legendary band in California in 1961 and remained its only constant member.",
+          "The group achieved massive global success by selling over 100 million records worldwide.",
+          "Despite facing health issues and internal disputes, he never wanted to retire from performing.",
+          "His final stage appearance took place in Tennessee in October before his death."
         ],
-        "ja_summary": "映画『ビフォア』シリーズなどで知られるジュリー・デルピーは、現在6本の脚本を執筆するなど多忙を極めています。彼女の最新監督作『Meet the Barbarians』は、ウクライナ難民を迎えるはずがシリア難民が到着したフランスの村を描くコメディです。この作品は2015年の欧州難民危機での取材に基づいています。彼女はシリア難民とウクライナ難民に対する欧州の受入体制の大きな違いに驚きを表明しました。1990年にアメリカへ移住した彼女は、政治家による恐怖政治や排外主義の広がりについても懸念を抱いています。",
+        "ja_summary": "ザ・ビーチ・ボーイズの共同創設者で歌手のマイク・ラヴさんが85歳で死去した。広報担当者によると、彼は家族に囲まれながら土曜日の夕方に息を引き取ったという。1961年にバンドを結成して以来、彼は唯一の常任メンバーとして活動し続けた。世界中で1億枚以上のレコードを売り上げたバンドの中心人物として、数々の名曲の歌詞を共作した。健康上の問題やメンバー間の確執もあったが、彼は生涯パフォーマンスを続けることを望んでいた。音楽界に多大な貢献をした彼は、10月にテネシー州で最後尾のステージに立った。",
         "vocab": [
           {
-            "word": "screenplay",
-            "meaning_ja": "映画の脚本",
-            "example_en": "Actor and director Julie Delpy is currently working on six new screenplays."
+            "word": "co-founder",
+            "meaning_ja": "共同創設者",
+            "example_en": "Mike Love, co-founder and singer of The Beach Boys, passed away at the age of 85."
           },
           {
-            "word": "refugee",
-            "meaning_ja": "難民",
-            "example_en": "She recently directed a comedy film about a French village receiving Syrian refugees instead of expected Ukrainians."
+            "word": "publicist",
+            "meaning_ja": "広報担当者",
+            "example_en": "His publicist confirmed that he died on Saturday evening while surrounded by his family."
           },
           {
-            "word": "inspire",
-            "meaning_ja": "〜に着想を与える、刺激を与える",
-            "example_en": "The film was inspired by her interviews during the 2015 European refugee crisis."
+            "word": "constant",
+            "meaning_ja": "絶え間ない、常に所属している",
+            "example_en": "He helped form the legendary band in California in 1961 and remained its only constant member."
           },
           {
-            "word": "contrast",
-            "meaning_ja": "対照、大きな違い",
-            "example_en": "Delpy observed a major contrast in how Europe welcomes Ukrainian refugees compared to Middle Eastern ones."
+            "word": "disputes",
+            "meaning_ja": "紛争、確執",
+            "example_en": "Despite facing health issues and internal disputes, he never wanted to retire from performing."
           },
           {
-            "word": "xenophobia",
-            "meaning_ja": "外国人嫌悪、排外主義",
-            "example_en": "As a French immigrant in the United States, she expressed concern over political fearmongering and xenophobia."
+            "word": "appearance",
+            "meaning_ja": "出演、登場",
+            "example_en": "His final stage appearance took place in Tennessee in October before his death."
           }
         ],
         "level": "B2",
-        "discussion_starter": "Why do you think public attitudes toward refugees can vary depending on where they come from?"
+        "discussion_starter": "How do you think long-standing music bands can manage internal disputes and maintain their legacy over decades?"
       },
       {
-        "title": "Grand Theft Auto VI: The Album review – even GTA sceptics will warm to this zeitgeisty, star-packed soundtrack",
-        "link": "https://www.theguardian.com/music/2026/nov/25/grand-theft-auto-vi-the-album-review",
-        "source": "Guardian Culture",
-        "published": "Wed, 25 Nov 2026 17:50:18 GMT",
-        "headline_ja": "『GTA VI』サントラ評：豪華アーティストが集結した時代を象徴する名盤",
+        "title": "'No present quite like a book,' says Queen Camilla in open letter to nation",
+        "link": "https://www.bbc.co.uk/news/articles/cqm25dee40zxo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Entertainment & Arts",
+        "published": "Sat, 28 Nov 2026 22:03:14 GMT",
+        "headline_ja": "「本に勝る贈り物はない」、カミラ王妃が国民へ向けた公開書簡で語る",
         "en_summary": [
-          "A new soundtrack album for the video game Grand Theft Auto VI features many major global music stars.",
-          "The album includes original tracks from top artists such as Dua Lipa, Travis Scott, and Cardi B.",
-          "Set in a fictional version of Florida, the game also incorporates diverse Latin and nightclub dance music.",
-          "While the game itself contains 700 licensed songs across 22 radio stations, this album collects select new material.",
-          "The game developer appears to focus heavily on dance-pop to reflect modern listeners seeking escapism.",
-          "Critics note that the game takes its music selection very seriously despite its satirical nature toward American culture."
+          "Queen Camilla published her first open letter to the nation regarding children's reading habits.",
+          "New research indicates that nearly one in eleven children in the UK does not own a book.",
+          "The National Literacy Trust survey showed that the proportion rises for students receiving free school meals.",
+          "The Queen launched an initiative to give a novel to every child turning 11 this academic year.",
+          "More than 800,000 children will receive a book featuring a personal message from the Queen.",
+          "She encourages adults to set aside time for children to read for pleasure."
         ],
-        "ja_summary": "人気ゲーム『グランド・セフト・オートVI』の公式サウンドトラック・アルバムが注目を集めています。デュア・リパやトラヴィス・スコットなど超豪華なアーティストが参加し、新曲を提供しています。架空のフロリダを舞台とする本作は、ダンスポップやラテン音楽に焦点を当てています。ゲーム内では22のラジオ局で全700曲のライセンス曲が流れますが、アルバムは新曲を中心に厳選されています。現代の混沌とした社会における逃避行としてダンスミュージックが重視されています。アメリカ文化を皮肉るゲーム内容とは対照的に、音楽制作には真剣に取り組まれています。",
+        "ja_summary": "カミラ王妃が、子どもの読書習慣に関する国民への初の公開書簡を発表した。新たな調査によると、英国の子供の約11人に1人が自分の本を所有していないことが明らかになった。無料の学校給食を受けている生徒の間では、その割合がさらに高くなるという。この状況を受けて王妃は、今年度11歳になるすべての子供に小説を贈るイニシアチブを開始した。80万人の子どもたちに王妃からの個人的なメッセージが添えられた本が届けられる予定である。彼女は大人たちに対し、子どもたちが楽しんで読書をするための時間を確保するよう呼びかけている。",
         "vocab": [
           {
-            "word": "soundtrack",
-            "meaning_ja": "サウンドトラック、劇中音楽アルバム",
-            "example_en": "A new soundtrack album for the video game Grand Theft Auto VI features many major global music stars."
+            "word": "published",
+            "meaning_ja": "公表した、発表した",
+            "example_en": "Queen Camilla published her first open letter to the nation regarding children's reading habits."
           },
           {
-            "word": "incorporate",
-            "meaning_ja": "〜を取り入れる、組み込む",
-            "example_en": "Set in a fictional version of Florida, the game also incorporates diverse Latin and nightclub dance music."
+            "word": "research",
+            "meaning_ja": "調査、研究",
+            "example_en": "New research indicates that nearly one in eleven children in the UK does not own a book."
           },
           {
-            "word": "licensed",
-            "meaning_ja": "ライセンスされた、利用許諾を得た",
-            "example_en": "While the game itself contains 700 licensed songs across 22 radio stations, this album collects select new material."
+            "word": "initiative",
+            "meaning_ja": "主導権、新構想",
+            "example_en": "The Queen launched an initiative to give a novel to every child turning 11 this academic year."
           },
           {
-            "word": "escapism",
-            "meaning_ja": "現実逃避",
-            "example_en": "The game developer appears to focus heavily on dance-pop to reflect modern listeners seeking escapism."
+            "word": "receive",
+            "meaning_ja": "受け取る",
+            "example_en": "More than 800,000 children will receive a book featuring a personal message from the Queen."
           },
           {
-            "word": "satirical",
-            "meaning_ja": "風刺的な、皮肉な",
-            "example_en": "Critics note that the game takes its music selection very seriously despite its satirical nature toward American culture."
+            "word": "pleasure",
+            "meaning_ja": "楽しみ、喜び",
+            "example_en": "She encourages adults to set aside time for children to read for pleasure."
           }
         ],
-        "level": "B2",
-        "discussion_starter": "How important is a high-quality soundtrack to the success of modern video games?"
+        "level": "B1",
+        "discussion_starter": "What strategies can schools and families use to encourage children to read more books in the digital age?"
       }
     ]
   }
