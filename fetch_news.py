@@ -22,7 +22,7 @@ from datetime import date, datetime
 # ---------------------------------------------------------------- 設定
 # 無料枠のあるFlash系モデル。先頭から順に試し、使えなければ次へ(同じGoogle内での切り替え)。
 # 環境変数 GEMINI_MODELS にカンマ区切りで指定すれば差し替えできます。
-MODELS = [m.strip() for m in os.environ.get("GEMINI_MODELS", "gemini-3.8-flash,gemini-3.6-flash").split(",") if m.strip()]
+MODELS = [m.strip() for m in os.environ.get("GEMINI_MODELS", "gemini-3.8-flash,gemini-3.6-flash,gemini-3.5-flash-lite").split(",") if m.strip()]
 MODEL = MODELS[0]
 PICKS_PER_CATEGORY = 2          # 1カテゴリあたりの採用数(3カテゴリで計6本)
 CANDIDATES_PER_FEED = 10        # 1フィードから見る最大件数
@@ -125,6 +125,13 @@ def collect(category, seen, mock):
 # ---------------------------------------------------------------- Gemini
 GEMINI_URL = "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
 _used_model = [None]
+_dead = set()                  # この実行で使えなかったモデル(以後は飛ばす)
+START = time.time()
+DEADLINE_SEC = 11 * 60         # 全体の持ち時間。超えたら諦めて、取れた分だけ保存する
+
+
+class GeminiError(Exception):
+    pass
 
 
 def _gemini_once(model, key, system, user, max_tokens):
@@ -142,7 +149,7 @@ def _gemini_once(model, key, system, user, max_tokens):
         data=body,
         headers={"content-type": "application/json", "x-goog-api-key": key},
     )
-    with urllib.request.urlopen(req, timeout=120) as r:
+    with urllib.request.urlopen(req, timeout=75) as r:
         data = json.load(r)
     cands = data.get("candidates") or []
     if not cands:
@@ -160,28 +167,33 @@ def call_gemini(kind, system, user, max_tokens=3000):
         sys.exit("GEMINI_API_KEY が未設定です(動作確認だけなら --mock)")
     last = None
     for model in MODELS:
-        for attempt in range(4):
+        if model in _dead:
+            continue
+        for attempt in range(2):
+            if time.time() - START > DEADLINE_SEC:
+                raise GeminiError("持ち時間を超えました: " + str(last))
             try:
                 text = _gemini_once(model, key, system, user, max_tokens)
                 _used_model[0] = model
                 time.sleep(5)          # 無料枠の「1分あたりの回数」に当たらないよう間隔をあける
                 return text
             except urllib.error.HTTPError as e:
-                detail = e.read().decode("utf-8", errors="ignore")[:300]
+                detail = e.read().decode("utf-8", errors="ignore")[:200].replace("\n", " ")
                 last = f"{model}: HTTP {e.code} {detail}"
                 print(f"[warn] {last}", file=sys.stderr)
-                if e.code in (429, 500, 503) and attempt < 3:
-                    time.sleep(20 * (attempt + 1))
+                if e.code in (429, 500, 503) and attempt == 0:
+                    time.sleep(15)
                     continue
-                break                  # 404など: 次のモデルへ
             except Exception as e:
                 last = f"{model}: {e}"
                 print(f"[warn] {last}", file=sys.stderr)
-                if attempt < 3:
+                if attempt == 0:
                     time.sleep(10)
                     continue
-                break
-    sys.exit("Geminiの呼び出しに失敗しました: " + str(last))
+            _dead.add(model)           # 2回続けて失敗したモデルは、この実行では使わない
+            print(f"[warn] {model} は今回は使わず、次のモデルに切り替えます", file=sys.stderr)
+            break
+    raise GeminiError("Geminiの呼び出しに失敗しました: " + str(last))
 
 
 def extract_json(text):
@@ -317,11 +329,16 @@ def main():
             print(f"[warn] {category}: 候補なし", file=sys.stderr)
             result["categories"][category] = []
             continue
-        picks = select(category, items, args.per_category, llm)
-        picked = [items[i] for i in picks]
-        for it in picked:
-            it["body"] = fetch_body(it["link"], args.mock)
-        summaries = summarize(picked, llm)
+        try:
+            picks = select(category, items, args.per_category, llm)
+            picked = [items[i] for i in picks]
+            for it in picked:
+                it["body"] = fetch_body(it["link"], args.mock)
+            summaries = summarize(picked, llm)
+        except GeminiError as e:       # 1カテゴリが失敗しても、他のカテゴリは続ける
+            print(f"[warn] {category}: 作れませんでした ({e})", file=sys.stderr)
+            result["categories"][category] = []
+            continue
         articles = []
         for it, s in zip(picked, summaries):
             articles.append({
