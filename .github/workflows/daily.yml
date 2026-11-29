@@ -19,9 +19,15 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      - name: Check key
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          if [ -z "$GEMINI_API_KEY" ]; then echo "KEY: EMPTY"; else echo "KEY: set (${#GEMINI_API_KEY} chars)"; fi
+
       - name: Generate articles
         env:
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: python3 fetch_news.py --out-dir . --latest-only
 
       - name: Commit result
