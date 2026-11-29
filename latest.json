@@ -1,281 +1,281 @@
 {
   "date": "2026-11-29",
-  "model": "sample",
+  "model": "gemini-3.6-flash",
   "categories": {
     "business": [
       {
-        "title": "Central bank holds rates steady, signals cautious path ahead",
-        "link": "https://example.com/sample/central-bank",
-        "source": "Sample Wire(架空のサンプル)",
-        "published": "Sat, 28 Nov 2026 06:00:00 GMT",
-        "headline_ja": "中央銀行が政策金利を据え置き、慎重な姿勢を示した",
+        "title": "Faisal Islam: Why Trump's new tariffs are less of a threat",
+        "link": "https://www.bbc.co.uk/news/articles/c6r7g4e3yep1o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business",
+        "published": "Thu, 26 Nov 2026 19:55:58 GMT",
+        "headline_ja": "トランプ氏の追加関税が脅威とならない理由",
         "en_summary": [
-          "The central bank kept its main interest rate unchanged at its latest meeting.",
-          "Officials said recent data pointed to slower price growth, but that they wanted more evidence before making any move.",
-          "The decision was widely expected, and markets reacted calmly after the announcement.",
-          "The bank's chief said that wages and service prices are still rising faster than it would like.",
-          "She added that the bank will keep watching household spending and the job market closely in the coming months.",
-          "Markets will now watch upcoming economic reports for clues about the timing of future decisions."
+          "President Trump announced new tariffs with a more tentative approach compared to his previous aggressive policy.",
+          "The implementation is delayed until early next year to allow time for consultations and negotiations.",
+          "The US government claims that foreign industrial subsidies are damaging its domestic goods trade.",
+          "Major trade partners like China and the UK faced limited immediate impact under the updated terms.",
+          "In addition, US lawmakers are attempting to challenge or repeal some of the proposed tariff measures.",
+          "Global trade flows have already adapted, making the international economy more resilient against US trade barriers."
         ],
-        "ja_summary": "中央銀行は直近の会合で政策金利を据え置いた。当局者は、物価上昇の鈍化を示すデータが出ているものの、動く前にさらなる裏付けが必要だと述べた。今回の判断は広く予想されており、発表後の市場の反応は落ち着いていた。総裁は、賃金やサービス価格の上昇が、望ましい水準よりまだ速いと指摘した。また、今後数か月は家計の支出や雇用の動きを注意深く見ていく考えを示した。市場は今後の経済指標から、次の判断の時期を探ることになる。",
+        "ja_summary": "トランプ前大統領による新たな関税措置の発表は、以前のような急進的なトーンが薄れ、協議の余地を残す慎重な姿勢となっています。実施時期は来年1月か2月に延期され、引き上げ率は交渉可能な上限として設定されています。米国は他国の産業補助金が自国の貿易に打撃を与えていると主張していますが、中国や英国への直接的な影響は限定的です。また、米議会内では一部の関税を撤廃しようとする動きも出ています。世界貿易はすでに米国の関税壁を回避する構造を整えており、予想以上の打撃を回避しています。",
         "vocab": [
           {
-            "word": "hold steady",
-            "meaning_ja": "据え置く、変えない",
-            "example_en": "The company held steady on its prices this quarter."
+            "word": "tentative",
+            "meaning_ja": "試行的な、確定的でない",
+            "example_en": "The two countries reached a tentative agreement after long negotiations."
           },
           {
-            "word": "signal",
-            "meaning_ja": "示唆する",
-            "example_en": "The CEO signaled a more careful approach to hiring."
+            "word": "capacity",
+            "meaning_ja": "生産能力、容量",
+            "example_en": "The factory is currently operating at full capacity."
           },
           {
-            "word": "cautious",
-            "meaning_ja": "慎重な",
-            "example_en": "She takes a cautious view of the forecast."
+            "word": "repeal",
+            "meaning_ja": "（法律などを）撤廃する、無効にする",
+            "example_en": "Lawmakers are pushing to repeal the controversial law."
           },
           {
-            "word": "evidence",
-            "meaning_ja": "裏付け、証拠",
-            "example_en": "We need more evidence before we decide."
+            "word": "interim",
+            "meaning_ja": "暫定的な、中間的な",
+            "example_en": "The board appointed an interim CEO while searching for a permanent replacement."
           },
           {
-            "word": "clue",
-            "meaning_ja": "手がかり",
-            "example_en": "The report offers a clue about customer demand."
+            "word": "resilient",
+            "meaning_ja": "回復力がある、しなやかな",
+            "example_en": "The local market proved to be resilient despite global economic challenges."
           }
         ],
         "level": "B2",
-        "discussion_starter": "How might a pause in rate changes affect people's everyday spending decisions?"
+        "discussion_starter": "Do you think global trade will continue to shift away from reliance on the US market in the long term?"
       },
       {
-        "title": "Retailers prepare for a busy online shopping weekend",
-        "link": "https://example.com/sample/retailers",
-        "source": "Sample Wire(架空のサンプル)",
-        "published": "Sat, 28 Nov 2026 05:30:00 GMT",
-        "headline_ja": "小売各社がオンライン商戦の週末に向けて準備を進める",
+        "title": "Asia made a big AI bet on Nvidia. What happens now?",
+        "link": "https://www.bbc.co.uk/news/articles/cqevr4lnd1nxo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business",
+        "published": "Thu, 26 Nov 2026 23:08:12 GMT",
+        "headline_ja": "アジアのAI産業が直面するNvidiaへの高い依存度",
         "en_summary": [
-          "Many retailers are adding staff and extra delivery slots for a busy online shopping weekend.",
-          "Some stores have started their discounts early to spread out the demand.",
-          "Warehouses are hiring temporary workers, and several companies have asked delivery partners to plan for record order volumes.",
-          "Analysts say shoppers are comparing prices more carefully than in past years.",
-          "Many people are also choosing free delivery and easy returns over the deepest discounts.",
-          "Retailers hope that early offers will keep websites running smoothly and reduce the rush on the busiest day."
+          "Sharp stock swings at Nvidia have created instability across Asian technology markets.",
+          "Asian economies like Taiwan, South Korea, and Japan have become heavily dependent on the AI boom.",
+          "Taiwan's TSMC manufactures most of Nvidia's chips, making the island vulnerable to shifts in AI demand.",
+          "Japanese and South Korean suppliers also provide essential memory components and testing equipment.",
+          "Data center investments in the Asia-Pacific region reached a record $11.6 billion in 2025.",
+          "As global tech giants expand their regional spending, Asia's economic future remains closely tied to Nvidia."
         ],
-        "ja_summary": "多くの小売業者が、オンライン商戦の週末に向けて人員と配送枠を増やしている。需要を分散させるため、早めに割引を始める店もある。倉庫では臨時スタッフを雇い、複数の企業が配送会社に過去最高の注文量に備えるよう求めている。アナリストは、買い物客が例年より慎重に価格を比べていると見ている。また、割引率の大きさよりも、送料無料や返品のしやすさを重視する人も多い。小売各社は、早めのセールによってサイトの動作を安定させ、最も忙しい日の集中を和らげたい考えだ。",
+        "ja_summary": "Nvidiaの株価乱高下は、アジアの主要テクノロジー市場に大きな影響を与えています。台湾や韓国、日本などの地域は、AIブームに強く依存する経済構造となっています。特に台湾のTSMCはNvidia製チップの大部分を生産しており、AI需要の変動に対して非常に脆弱です。また、韓国や日本の企業もメモリや検査装置を供給し、Nvidiaを支えています。2025年にアジア太平洋地域のデータセンター投資額は116億ドルの過去最高を記録しました。巨大IT企業による投資拡大が続く中、アジア経済は今後もNvidiaの動向に大きく左右されるとみられます。",
         "vocab": [
           {
-            "word": "retailer",
-            "meaning_ja": "小売業者",
-            "example_en": "Retailers expect strong sales this weekend."
+            "word": "exposure",
+            "meaning_ja": "（リスクや影響に）さらされること、露出",
+            "example_en": "Financial institutions are assessing their exposure to foreign market risks."
           },
           {
-            "word": "demand",
-            "meaning_ja": "需要",
-            "example_en": "Demand for winter coats rose in November."
+            "word": "scrutiny",
+            "meaning_ja": "厳密な調査、監視",
+            "example_en": "The transaction came under intense regulatory scrutiny."
           },
           {
-            "word": "delivery slot",
-            "meaning_ja": "配送の時間枠",
-            "example_en": "I booked a delivery slot for Sunday morning."
+            "word": "outsource",
+            "meaning_ja": "外部委託する",
+            "example_en": "Many tech firms choose to outsource hardware manufacturing to specialist companies."
           },
           {
-            "word": "spread out",
-            "meaning_ja": "分散させる",
-            "example_en": "They spread out the sale over three days."
+            "word": "component",
+            "meaning_ja": "部品、構成要素",
+            "example_en": "The supplier delivers essential memory components for smartphones."
           },
           {
-            "word": "compare",
-            "meaning_ja": "比べる",
-            "example_en": "I always compare prices before I buy."
+            "word": "unprecedented",
+            "meaning_ja": "前例のない、未曽有の",
+            "example_en": "The company experienced an unprecedented rise in product demand this year."
           }
         ],
-        "level": "B1",
-        "discussion_starter": "Do you plan big purchases around sales events, or do you buy when you need something?"
+        "level": "B2",
+        "discussion_starter": "How can Asian tech economies balance their growth opportunities in AI with the risks of depending heavily on one dominant company?"
       }
     ],
     "lifestyle": [
       {
-        "title": "Why more people are choosing shorter, simpler morning routines",
-        "link": "https://example.com/sample/morning-routines",
-        "source": "Sample Wire(架空のサンプル)",
-        "published": "Sat, 28 Nov 2026 05:00:00 GMT",
-        "headline_ja": "朝の習慣を短く簡単にする人が増えている理由",
+        "title": "Contrary to popular belief, foot traffic and spending at malls is up",
+        "link": "https://www.npr.org/2026/11/27/nx-s1-6026490/contrary-to-popular-belief-foot-traffic-and-spending-at-malls-is-up",
+        "source": "NPR Arts & Life",
+        "published": "Fri, 27 Nov 2026 17:08:13 -0500",
+        "headline_ja": "モールの客数と消費額が増加傾向に：若年層の再評価が後押し",
         "en_summary": [
-          "More people are dropping long morning routines in favor of a few simple habits.",
-          "Experts say a shorter routine is easier to keep, even on busy days.",
-          "Many people start with just one small habit, such as a glass of water or a short walk.",
-          "Some say that long routines felt like another list of tasks and left them more stressed than before.",
-          "Researchers note that habits tend to last longer when they are small and linked to something you already do every day.",
-          "The advice is to begin with one step, keep it for a few weeks, and add another only if it still feels easy."
+          "American shopping malls are experiencing a resurgence despite the widespread belief that they are dying.",
+          "Recent data shows that visits to indoor malls grew by four percent, while outdoor mall visits rose almost six percent year-over-year.",
+          "Retail analysts and shoppers note that young teenagers and tweens are driving much of this recent foot traffic.",
+          "Malls previously suffered severe setbacks due to online competition, economic recessions, and the pandemic.",
+          "Many legendary department stores closed down during this prolonged industry shake-up.",
+          "Today, shopping centers are adapting their offerings to attract younger generations looking for fun social spaces."
         ],
-        "ja_summary": "長い朝の習慣をやめ、いくつかの簡単な習慣に絞る人が増えている。専門家は、短い習慣のほうが忙しい日でも続けやすいと話す。水を1杯飲む、短く歩くなど、小さな習慣1つから始める人が多い。長い習慣は「やることがもう1つ増えた」ように感じられ、かえってストレスになったという声もある。研究者は、習慣は小さく、すでに毎日していることと結びつけると長続きしやすいと指摘する。助言は、まず1つだけ始めて数週間続け、それでも楽に感じられる場合にだけ次を足すことだ。",
+        "ja_summary": "アメリカのショッピングモールは消滅しつつあるという一般的な認識に反し、客数と支出額が増加しています。最新のデータによると、屋内のモール訪問数は前年比4％増、屋外モールはほぼ6％増加しました。ネット通販の普及やパンデミックによって多くの老舗店舗が閉鎖されましたが、現在は10代前半の若年層が社交場としてモールを再発見しています。新世代の顧客を呼び戻すため、モール側も魅力的で体験型の店舗構成へと進化を遂げています。",
         "vocab": [
           {
-            "word": "routine",
-            "meaning_ja": "習慣、日課",
-            "example_en": "He keeps a simple morning routine."
+            "word": "foot traffic",
+            "meaning_ja": "訪問客数、人出",
+            "example_en": "The new marketing campaign led to a noticeable increase in foot traffic at the store."
           },
           {
-            "word": "habit",
-            "meaning_ja": "習慣、癖",
-            "example_en": "Reading before bed is a good habit."
+            "word": "conventional wisdom",
+            "meaning_ja": "世間の常識、通念",
+            "example_en": "Contrary to conventional wisdom, working remotely has increased productivity for many firms."
           },
           {
-            "word": "in favor of",
-            "meaning_ja": "〜を選んで、〜のほうを",
-            "example_en": "She dropped the idea in favor of a simpler plan."
+            "word": "fallout",
+            "meaning_ja": "悪影響、余波",
+            "example_en": "Businesses are still dealing with the fallout from recent supply chain disruptions."
           },
           {
-            "word": "keep up",
-            "meaning_ja": "続ける",
-            "example_en": "It is hard to keep up a long routine."
+            "word": "shake-up",
+            "meaning_ja": "大刷新、組織再編",
+            "example_en": "The corporate shake-up resulted in new management and streamlined operations."
           },
           {
-            "word": "start with",
-            "meaning_ja": "〜から始める",
-            "example_en": "Start with five minutes a day."
-          }
-        ],
-        "level": "B1",
-        "discussion_starter": "What is one small habit that has made your mornings easier?"
-      },
-      {
-        "title": "Small-space cooking: how to make a tiny kitchen work harder",
-        "link": "https://example.com/sample/small-kitchen",
-        "source": "Sample Wire(架空のサンプル)",
-        "published": "Sat, 28 Nov 2026 04:30:00 GMT",
-        "headline_ja": "狭いキッチンを使いこなすための工夫",
-        "en_summary": [
-          "Cooks in small kitchens are finding new ways to save space without giving up good meals.",
-          "One common tip is to keep only a few well-chosen tools, such as one sharp knife and one large pan.",
-          "Vertical storage, like wall rails and shelves above the stove, frees up valuable counter space.",
-          "Chefs also suggest preparing ingredients in batches, so that cooking on a busy evening takes only a few steps.",
-          "Tools that do more than one job, such as a pot that can also steam, are popular with people who live in small apartments.",
-          "The main message is that a small kitchen can work well if it is organized around the meals you cook most often."
-        ],
-        "ja_summary": "狭いキッチンの料理人たちが、おいしい食事をあきらめずにスペースを節約する新しい工夫を見つけている。よくあるコツは、切れ味のよい包丁1本と大きなフライパン1つなど、厳選した少数の道具だけを持つことだ。壁のレールやコンロ上の棚などの縦の収納は、貴重な作業台のスペースを空けてくれる。シェフは、材料をまとめて下ごしらえしておき、忙しい夜でも数ステップで調理できるようにすることも勧めている。蒸し調理もできる鍋のような、1つで複数の役割をこなす道具は、小さな部屋に住む人に人気だ。要は、よく作る料理を中心に整理すれば、狭いキッチンでも十分使いやすいということだ。",
-        "vocab": [
-          {
-            "word": "get more out of",
-            "meaning_ja": "〜からもっと引き出す",
-            "example_en": "You can get more out of a small space."
-          },
-          {
-            "word": "storage",
-            "meaning_ja": "収納",
-            "example_en": "We added storage above the sink."
-          },
-          {
-            "word": "multi-purpose",
-            "meaning_ja": "多目的の",
-            "example_en": "A multi-purpose knife saves space."
-          },
-          {
-            "word": "clean as you go",
-            "meaning_ja": "作りながら片付ける",
-            "example_en": "I clean as I go, so there is less to do later."
-          },
-          {
-            "word": "equipment",
-            "meaning_ja": "道具、設備",
-            "example_en": "You do not need much equipment to cook well."
+            "word": "rejuvenate",
+            "meaning_ja": "活性化させる、若返らせる",
+            "example_en": "The company introduced modern product lines to rejuvenate its aging brand image."
           }
         ],
         "level": "B2",
-        "discussion_starter": "If you could change one thing about your kitchen, what would it be and why?"
+        "discussion_starter": "Do you think shopping malls in your country are successfully attracting younger generations, or are they losing ground to e-commerce?"
+      },
+      {
+        "title": "Can luxury save Macy's?",
+        "link": "https://www.npr.org/2026/11/27/nx-s1-6026486/macys-tries-to-reinvent-with-luxury",
+        "source": "NPR Arts & Life",
+        "published": "Fri, 27 Nov 2026 05:01:00 -0500",
+        "headline_ja": "米百貨店メイシーズの生存戦略：高級化路線への転換で再起を目指す",
+        "en_summary": [
+          "Macy's is taking steps to transform itself into a higher-end shopping destination after years of weak performance.",
+          "The traditional department store has struggled as middle-class shoppers shifted to discount retailers or luxury brands.",
+          "In 2023, sales at Macy's fell nearly seven percent following severe financial strains caused by the pandemic.",
+          "The retailer was trapped in the middle tier, failing to appeal strongly to either budget-conscious or wealthy consumers.",
+          "Macy's is executing a major turnaround plan that includes closing 150 underperforming stores and renovating over 300 locations.",
+          "By offering premium brands and cleaner store environments, the company hopes to attract higher-spending customers."
+        ],
+        "ja_summary": "老舗百貨店メイシーズは、長年の売上低迷からの脱却を目指し、高級路線への転換を進めています。中間層の減少に伴い、低価格志向の顧客はウォルマートなどへ流出し、富裕層はラグジュアリー店へ向かったため、中価格帯に位置する同社は苦境に立たされました。2023年の売上高は前年比で約7％減少しました。これを受け、不採算の150店舗を閉鎖し、300店舗以上を改装する再建計画を推進しています。店舗環境の改善や高品質な商品の投入により、客単価の高い顧客の獲得を図っています。",
+        "vocab": [
+          {
+            "word": "turning point",
+            "meaning_ja": "転換期、分岐点",
+            "example_en": "The adoption of digital technology marked a critical turning point for the business."
+          },
+          {
+            "word": "reinvent",
+            "meaning_ja": "再構築する、再定義する",
+            "example_en": "To remain competitive, traditional retailers must reinvent their store formats."
+          },
+          {
+            "word": "grapple with",
+            "meaning_ja": "（問題などに）取り組む、頭を悩ませる",
+            "example_en": "Executives are grappling with rising operational costs and changing consumer habits."
+          },
+          {
+            "word": "middle tier",
+            "meaning_ja": "中価格帯、中間層",
+            "example_en": "Companies operating in the middle tier often face intense pressure from both budget and premium rivals."
+          },
+          {
+            "word": "clutter",
+            "meaning_ja": "雑然としたもの、散らかり",
+            "example_en": "Removing clutter from the sales floor helped create a more elegant shopping experience."
+          }
+        ],
+        "level": "B2",
+        "discussion_starter": "What challenges do traditional department stores face in your market, and do you think moving upscale is an effective strategy for them?"
       }
     ],
     "culture": [
       {
-        "title": "A new exhibition looks at how everyday objects tell stories",
-        "link": "https://example.com/sample/exhibition",
-        "source": "Sample Wire(架空のサンプル)",
-        "published": "Sat, 28 Nov 2026 04:00:00 GMT",
-        "headline_ja": "身近な物が語る物語に光を当てる、新しい展覧会",
+        "title": "Cozy escapism or festive trash? How Netflix holiday movies took over Christmas",
+        "link": "https://www.theguardian.com/film/2026/nov/27/netflix-christmas-holiday-movies",
+        "source": "Guardian Culture",
+        "published": "Fri, 27 Nov 2026 10:00:00 GMT",
+        "headline_ja": "Netflixのクリスマス映画が人気の理由：「心地よい現実逃避」か「季節ものの駄作」か",
         "en_summary": [
-          "A new museum exhibition shows how ordinary objects can tell the story of the people who used them.",
-          "Visitors will see items such as a worn kitchen spoon, a repaired radio and a child's school bag.",
-          "Each object is displayed with a short note from the person or family who donated it.",
-          "The curators say they wanted to move away from famous treasures and focus on daily life instead.",
-          "Early visitors have said that the small details, like scratches and repairs, made the objects feel personal.",
-          "The exhibition will run for several months, and the museum plans to add new objects from visitors over time."
+          "Netflix holiday movies have become a popular Christmas tradition for many viewers.",
+          "Actor Maddie Ziegler stars in the new film In a Holidaze, playing a woman trapped in a holiday time loop.",
+          "While Hallmark produces over 30 new festive titles each year, Netflix offers a smaller lineup of around six films.",
+          "The streaming service's holiday success began in 2017 with the hit movie A Christmas Prince.",
+          "These films often feature simple romantic plots, fictional royalty, and time-travel themes.",
+          "Although critics often dismiss them as light trash, audiences enjoy them as comforting escapism."
         ],
-        "ja_summary": "新しい博物館の展覧会は、ありふれた物が、それを使った人々の物語を語れることを示している。来場者は、使い込まれた台所のスプーン、修理されたラジオ、子どもの通学かばんなどを目にする。それぞれの展示品には、寄贈した本人や家族からの短いメモが添えられている。学芸員は、有名な名品ではなく日常の暮らしに焦点を当てたかったと話す。初期の来場者からは、傷や修理の跡といった細部が、物をより身近に感じさせたという感想が出ている。展覧会は数か月間続く予定で、博物館は来場者から新しい品を集めて、少しずつ展示に加える計画だ。",
+        "ja_summary": "Netflixのオリジナルクリスマス映画が、年末の新たな定番として人気を集めています。新作『In a Holidaze』に主演するマディ・ジーグラーをはじめ、多くのキャストが作品の魅力を語っています。大量の作品を制作するホールマーク社に対し、Netflixは年間約6〜7本の厳選した作品を展開しています。このトレンドは2017年のヒット作から始まり、王道ロマンスやタイムトラベルなどの分かりやすい要素が特徴です。批評家からは時に厳しい評価を受けますが、視聴者にとっては安心して楽しめる最高の現実逃避となっています。",
         "vocab": [
           {
-            "word": "exhibition",
-            "meaning_ja": "展覧会",
-            "example_en": "The exhibition opens next month."
+            "word": "escapism",
+            "meaning_ja": "現実逃避",
+            "example_en": "Many people watch feel-good movies as a form of lighthearted escapism."
           },
           {
-            "word": "ordinary",
-            "meaning_ja": "ふつうの、ありふれた",
-            "example_en": "It looks like an ordinary notebook."
+            "word": "twentysomething",
+            "meaning_ja": "20代の人",
+            "example_en": "The main character is a restless twentysomething searching for career success."
           },
           {
-            "word": "reveal",
-            "meaning_ja": "明らかにする",
-            "example_en": "The letter reveals a lot about her life."
+            "word": "cliche",
+            "meaning_ja": "決まり文句、お決まりのパターン",
+            "example_en": "The romance movie was full of familiar festive cliches."
           },
           {
-            "word": "worn",
-            "meaning_ja": "使い古された",
-            "example_en": "He carried a worn leather bag."
+            "word": "output",
+            "meaning_ja": "生産量、出力",
+            "example_en": "The studio increased its yearly output of holiday programming."
           },
           {
-            "word": "familiar",
-            "meaning_ja": "見慣れた、よく知っている",
-            "example_en": "The song sounded familiar."
+            "word": "motif",
+            "meaning_ja": "テーマ、モチーフ",
+            "example_en": "Unlikely romance is a common motif in holiday cinema."
           }
         ],
         "level": "B2",
-        "discussion_starter": "Is there an everyday object in your life that has a story behind it?"
+        "discussion_starter": "Do you enjoy watching lighthearted holiday movies, or do you prefer more serious films during the festive season?"
       },
       {
-        "title": "Streaming platforms bet on shorter series for busy viewers",
-        "link": "https://example.com/sample/streaming",
-        "source": "Sample Wire(架空のサンプル)",
-        "published": "Sat, 28 Nov 2026 03:30:00 GMT",
-        "headline_ja": "忙しい視聴者に向けて、配信各社が短いシリーズを増やす",
+        "title": "Reeling in the years: how Hollywood fell for its own vanishing glories",
+        "link": "https://www.theguardian.com/film/2026/nov/25/hollywood-nostalgia-further-mis-adventures-of-cliff-booth-quentin-tarantino",
+        "source": "Guardian Culture",
+        "published": "Wed, 25 Nov 2026 11:53:30 GMT",
+        "headline_ja": "ハリウッドが過去の栄光に頼る理由：衰退する映画業界とノスタルジー作品の増加",
         "en_summary": [
-          "Streaming platforms are ordering more short series, with fewer and shorter episodes.",
-          "Executives say many viewers like stories that they can finish in a few evenings.",
-          "Shorter series are also cheaper and faster to produce, which lowers the risk for the platforms.",
-          "Writers say the format forces them to cut extra scenes and keep the story moving.",
-          "Some fans, however, miss long stories that gave characters time to grow over many seasons.",
-          "Industry observers expect platforms to keep a mix of both, using short series to attract new viewers."
+          "Hollywood is experiencing a wave of nostalgic movies set in its past golden eras.",
+          "Films like The Further Mis-Adventures of Cliff Booth highlight the atmosphere of Los Angeles in the 1970s.",
+          "This trend comes as the modern California film industry faces serious financial and operational troubles.",
+          "Feature film production in Los Angeles has dropped significantly, leading to over 42,000 job losses in recent years.",
+          "Industry workers now worry about further job cuts caused by rising artificial intelligence technology.",
+          "Directors who started in the 1990s are using these historical stories to reflect on cinema's changing identity."
         ],
-        "ja_summary": "配信各社は、話数もエピソードの長さも短いシリーズの発注を増やしている。幹部は、数晩で見終えられる物語を好む視聴者が多いと話す。短いシリーズは制作費も安く期間も短くて済むため、配信側のリスクも下がる。脚本家は、この形式だと余計な場面を削り、物語を前に進め続けざるを得ないと言う。一方で、何シーズンにもわたり登場人物をじっくり成長させる長い物語を恋しがるファンもいる。業界の観測筋は、各社が両方を取りそろえ、短いシリーズで新しい視聴者を呼び込むと見ている。",
+        "ja_summary": "ハリウッドでは、過去の黄金期を舞台にしたノスタルジックな映画の制作が相次いでいます。ブラッド・ピット主演作の続編など、1960〜70年代のロサンゼルスを描いた作品が注目を集めています。背景には、ロサンゼルスの映画制作活動が激減し、過去2年間で4万2,000件以上の雇用が失われたという現実的な業界の衰退があります。さらにAIの台頭による今後の雇用不安も広がっています。かつての輝かしい時代を振り返る作品群は、過渡期にある映画界の危機感と映画本来の価値を再確認する試みを反映しています。",
         "vocab": [
           {
-            "word": "platform",
-            "meaning_ja": "プラットフォーム",
-            "example_en": "The platform added ten new shows."
+            "word": "nostalgia",
+            "meaning_ja": "ノスタルジー、郷愁",
+            "example_en": "The new film captures a sense of nostalgia for cinema's early days."
           },
           {
-            "word": "episode",
-            "meaning_ja": "(番組の)1話",
-            "example_en": "I watched two episodes last night."
+            "word": "peak",
+            "meaning_ja": "絶頂、ピーク",
+            "example_en": "Film production in the city has dropped significantly since its peak in 1996."
           },
           {
-            "word": "executive",
-            "meaning_ja": "幹部、役員",
-            "example_en": "A senior executive announced the plan."
+            "word": "landmark",
+            "meaning_ja": "目印、歴史的建造物・名所",
+            "example_en": "Several landmark venues in Los Angeles have closed down recently."
           },
           {
-            "word": "critic",
-            "meaning_ja": "批評家",
-            "example_en": "The critic gave the film four stars."
+            "word": "transition",
+            "meaning_ja": "移行、過渡期",
+            "example_en": "The movie industry is undergoing a difficult transition due to new technologies."
           },
           {
-            "word": "leave room for",
-            "meaning_ja": "〜の余地を残す",
-            "example_en": "The plan leaves room for change."
+            "word": "authenticity",
+            "meaning_ja": "本物であること、確実性",
+            "example_en": "Filmmakers are searching for artistic authenticity in an era dominated by digital tech."
           }
         ],
-        "level": "B2",
-        "discussion_starter": "Do you prefer short series or long ones, and what makes the difference for you?"
+        "level": "C1",
+        "discussion_starter": "Why do you think modern audiences and filmmakers are so drawn to stories set in past decades?"
       }
     ]
   }
