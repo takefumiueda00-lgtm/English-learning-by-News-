@@ -1,281 +1,281 @@
 {
   "date": "2026-11-29",
-  "model": "sample",
+  "model": "gemini-3.6-flash",
   "categories": {
     "business": [
       {
-        "title": "Central bank holds rates steady, signals cautious path ahead",
-        "link": "https://example.com/sample/central-bank",
-        "source": "Sample Wire(架空のサンプル)",
-        "published": "Sat, 28 Nov 2026 06:00:00 GMT",
-        "headline_ja": "中央銀行が政策金利を据え置き、慎重な姿勢を示した",
+        "title": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
+        "link": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business",
+        "published": "Sun, 29 Nov 2026 08:54:20 GMT",
+        "headline_ja": "厳しい冬で欧州のエネルギー価格が「さらに高騰」する恐れ、IEA事務局長が警告",
         "en_summary": [
-          "The central bank kept its main interest rate unchanged at its latest meeting.",
-          "Officials said recent data pointed to slower price growth, but that they wanted more evidence before making any move.",
-          "The decision was widely expected, and markets reacted calmly after the announcement.",
-          "The bank's chief said that wages and service prices are still rising faster than it would like.",
-          "She added that the bank will keep watching household spending and the job market closely in the coming months.",
-          "Markets will now watch upcoming economic reports for clues about the timing of future decisions."
+          "The head of the International Energy Agency warned that European energy prices could surge further during a cold winter.",
+          "Escalating wholesale gas costs driven by the Iran conflict have already heavily impacted household energy bills in the United Kingdom.",
+          "British regulators expect domestic energy bills to jump by 26 percent in January 2027.",
+          "Global prices for oil, gas, and fertilizers have risen substantially, creating major energy security concerns.",
+          "To assist struggling families, the UK government plans to provide a payment of 100 pounds to millions of households.",
+          "Future price caps will depend heavily on gas price movements and whether critical shipping routes remain open."
         ],
-        "ja_summary": "中央銀行は直近の会合で政策金利を据え置いた。当局者は、物価上昇の鈍化を示すデータが出ているものの、動く前にさらなる裏付けが必要だと述べた。今回の判断は広く予想されており、発表後の市場の反応は落ち着いていた。総裁は、賃金やサービス価格の上昇が、望ましい水準よりまだ速いと指摘した。また、今後数か月は家計の支出や雇用の動きを注意深く見ていく考えを示した。市場は今後の経済指標から、次の判断の時期を探ることになる。",
+        "ja_summary": "国際エネルギー機関（IEA）のファティ・ビロル事務局長は、欧州で厳しい冬を迎えた場合、エネルギー価格がさらに高騰する可能性があると警告しました。イラン戦争の影響で卸売ガス価格が上昇しており、英国では2027年1月に家庭向け光熱費が26%引き上げられる見通しです。標準的な家庭の年間負担額は大幅に増加する計算となり、国民の生活防衛が緊急の課題となっています。これに対し英国政府は、支援策として数百万世帯に100ポンドを給付することを発表しました。今後の価格推移は、天候やホルムズ海峡などの重要輸送ルートの開放状況に大きく依存するとみられます。",
         "vocab": [
           {
-            "word": "unchanged",
-            "meaning_ja": "変更されない・据え置かれた",
-            "example_en": "The central bank kept its main interest rate unchanged at its latest meeting."
+            "word": "surge",
+            "meaning_ja": "急増する、高騰する",
+            "example_en": "The head of the International Energy Agency warned that European energy prices could surge further during a cold winter."
           },
           {
-            "word": "evidence",
-            "meaning_ja": "根拠・裏付け",
-            "example_en": "Officials said recent data pointed to slower price growth, but that they wanted more evidence before making any move."
+            "word": "conflict",
+            "meaning_ja": "紛争、衝突",
+            "example_en": "Escalating wholesale gas costs driven by the Iran conflict have already heavily impacted household energy bills in the United Kingdom."
           },
           {
-            "word": "calmly",
-            "meaning_ja": "落ち着いて",
-            "example_en": "The decision was widely expected, and markets reacted calmly after the announcement."
+            "word": "substantially",
+            "meaning_ja": "大幅に、かなり",
+            "example_en": "Global prices for oil, gas, and fertilizers have risen substantially, creating major energy security concerns."
           },
           {
-            "word": "closely",
-            "meaning_ja": "注意深く",
-            "example_en": "She added that the bank will keep watching household spending and the job market closely in the coming months."
+            "word": "assist",
+            "meaning_ja": "支援する、助ける",
+            "example_en": "To assist struggling families, the UK government plans to provide a payment of 100 pounds to millions of households."
           },
           {
-            "word": "clues",
-            "meaning_ja": "手がかり",
-            "example_en": "Markets will now watch upcoming economic reports for clues about the timing of future decisions."
+            "word": "depend",
+            "meaning_ja": "～次第である、依存する",
+            "example_en": "Future price caps will depend heavily on gas price movements and whether critical shipping routes remain open."
           }
         ],
         "level": "B2",
-        "discussion_starter": "How might a pause in rate changes affect people's everyday spending decisions?"
+        "discussion_starter": "How can governments effectively balance long-term green energy goals with immediate crisis support during sudden price spikes?"
       },
       {
-        "title": "Retailers prepare for a busy online shopping weekend",
-        "link": "https://example.com/sample/retailers",
-        "source": "Sample Wire(架空のサンプル)",
-        "published": "Sat, 28 Nov 2026 05:30:00 GMT",
-        "headline_ja": "小売各社がオンライン商戦の週末に向けて準備を進める",
+        "title": "Federal regulators close United Fidelity in biggest U.S. bank closure since 2024",
+        "link": "https://www.npr.org/2026/11/28/nx-s1-6056410/united-fidelity-bank-failure-first-citizens",
+        "source": "NPR Business",
+        "published": "Sat, 28 Nov 2026 21:03:19 -0500",
+        "headline_ja": "米当局がユナイテッド・フィデリティ銀行を閉鎖、2024年以来で最大の銀行破綻",
         "en_summary": [
-          "Many retailers are adding staff and extra delivery slots for a busy online shopping weekend.",
-          "Some stores have started their discounts early to spread out the demand.",
-          "Warehouses are hiring temporary workers, and several companies have asked delivery partners to plan for record order volumes.",
-          "Analysts say shoppers are comparing prices more carefully than in past years.",
-          "Many people are also choosing free delivery and easy returns over the deepest discounts.",
-          "Retailers hope that early offers will keep websites running smoothly and reduce the rush on the busiest day."
+          "US federal regulators recently closed United Fidelity Bank after determining it could no longer fulfill its financial obligations.",
+          "This event marks the largest bank failure in the United States since April 2024.",
+          "First Citizens Bank agreed to acquire substantially all of the failed institution's nearly six billion dollars in assets.",
+          "The transaction includes acquiring twenty branches across four states and two in the Virgin Islands.",
+          "The collapse will cost the Deposit Insurance Fund an estimated 1.83 billion dollars to protect depositors.",
+          "Customers were advised to keep using existing branches while system changes are completed."
         ],
-        "ja_summary": "多くの小売業者が、オンライン商戦の週末に向けて人員と配送枠を増やしている。需要を分散させるため、早めに割引を始める店もある。倉庫では臨時スタッフを雇い、複数の企業が配送会社に過去最高の注文量に備えるよう求めている。アナリストは、買い物客が例年より慎重に価格を比べていると見ている。また、割引率の大きさよりも、送料無料や返品のしやすさを重視する人も多い。小売各社は、早めのセールによってサイトの動作を安定させ、最も忙しい日の集中を和らげたい考えだ。",
+        "ja_summary": "米国の連邦規制当局は、インディアナ州に拠点を置くユナイテッド・フィデリティ銀行を閉鎖し、破綻処理を実施しました。同行は資金繰りが悪化し債務支払いが困難と判断されたためで、2024年4月以来で最大規模の銀行破綻となります。同行の総資産約60億ドルのほぼすべては、ファースト・シティズンズ銀行が引き継ぐことで合意しました。この買収には4州とバージン諸島にある20箇所の支店が含まれます。預金者保護を行う預金保険基金への影響額は約18億3000万ドルと試算されています。利用者はシステム移行が完了するまで、従来の店舗を引き続き利用できます。",
         "vocab": [
           {
-            "word": "retailers",
-            "meaning_ja": "小売業者",
-            "example_en": "Many retailers are adding staff and extra delivery slots for a busy online shopping weekend."
+            "word": "fulfill",
+            "meaning_ja": "（義務や約定を）果たす、履行する",
+            "example_en": "US federal regulators recently closed United Fidelity Bank after determining it could no longer fulfill its financial obligations."
           },
           {
-            "word": "demand",
-            "meaning_ja": "需要",
-            "example_en": "Some stores have started their discounts early to spread out the demand."
+            "word": "acquire",
+            "meaning_ja": "買収する、取得する",
+            "example_en": "First Citizens Bank agreed to acquire substantially all of the failed institution's nearly six billion dollars in assets."
           },
           {
-            "word": "temporary",
-            "meaning_ja": "臨時の",
-            "example_en": "Warehouses are hiring temporary workers, and several companies have asked delivery partners to plan for record order volumes."
+            "word": "transaction",
+            "meaning_ja": "取引、買収（契約）",
+            "example_en": "The transaction includes acquiring twenty branches across four states and two in the Virgin Islands."
           },
           {
-            "word": "comparing",
-            "meaning_ja": "比較している",
-            "example_en": "Analysts say shoppers are comparing prices more carefully than in past years."
+            "word": "estimated",
+            "meaning_ja": "見積もられた、推定の",
+            "example_en": "The collapse will cost the Deposit Insurance Fund an estimated 1.83 billion dollars to protect depositors."
           },
           {
-            "word": "rush",
-            "meaning_ja": "殺到・混雑",
-            "example_en": "Retailers hope that early offers will keep websites running smoothly and reduce the rush on the busiest day."
+            "word": "existing",
+            "meaning_ja": "既存の、従来の",
+            "example_en": "Customers were advised to keep using existing branches while system changes are completed."
           }
         ],
-        "level": "B1",
-        "discussion_starter": "Do you plan big purchases around sales events, or do you buy when you need something?"
+        "level": "B2",
+        "discussion_starter": "What measures can regional banks take to protect themselves against systemic risks and liquidity shortages in an unpredictable economy?"
       }
     ],
     "lifestyle": [
       {
-        "title": "Why more people are choosing shorter, simpler morning routines",
-        "link": "https://example.com/sample/morning-routines",
-        "source": "Sample Wire(架空のサンプル)",
-        "published": "Sat, 28 Nov 2026 05:00:00 GMT",
-        "headline_ja": "朝の習慣を短く簡単にする人が増えている理由",
+        "title": "Bargain hunting at 4.30am and hiding post from my family: am I addicted to Vinted?",
+        "link": "https://www.theguardian.com/money/2026/nov/29/vinted-shopping-am-i-addicted",
+        "source": "Guardian Life & Style",
+        "published": "Sun, 29 Nov 2026 06:00:03 GMT",
+        "headline_ja": "4時半の買い物と隠し荷物：フリマアプリ依存症の実態とは",
         "en_summary": [
-          "More people are dropping long morning routines in favor of a few simple habits.",
-          "Experts say a shorter routine is easier to keep, even on busy days.",
-          "Many people start with just one small habit, such as a glass of water or a short walk.",
-          "Some say that long routines felt like another list of tasks and left them more stressed than before.",
-          "Researchers note that habits tend to last longer when they are small and linked to something you already do every day.",
-          "The advice is to begin with one step, keep it for a few weeks, and add another only if it still feels easy."
+          "A former fashion editor shared her personal story about becoming addicted to buying secondhand clothes online.",
+          "She often browses shopping apps late at night or early in the morning, such as at 4:30 AM before her wedding.",
+          "Over six months, she purchased dozens of items on platforms like Vinted and spent £714 in total.",
+          "While she believes reused clothing helps keep garments in circulation, she realized her habit was becoming problematic.",
+          "She had to confront the reality of her shopping habits after seeing how many unnecessary items she owned.",
+          "Experts note that online shopping can cause serious problems, even if buyers think they mitigate environmental damage."
         ],
-        "ja_summary": "長い朝の習慣をやめ、いくつかの簡単な習慣に絞る人が増えている。専門家は、短い習慣のほうが忙しい日でも続けやすいと話す。水を1杯飲む、短く歩くなど、小さな習慣1つから始める人が多い。長い習慣は「やることがもう1つ増えた」ように感じられ、かえってストレスになったという声もある。研究者は、習慣は小さく、すでに毎日していることと結びつけると長続きしやすいと指摘する。助言は、まず1つだけ始めて数週間続け、それでも楽に感じられる場合にだけ次を足すことだ。",
+        "ja_summary": "元ファッションエディターの女性が、フリマアプリなどの古着通販に依存している自身の体験を語っています。彼女は結婚式の直前、早朝4時半にアプリで靴を購入するなど、日常的に買い物を続けていました。6か月間で服や本、化粧品など多数の品物を購入し、支出は合計714ポンドに達しました。環境負荷を減らすために古着の循環利用を支持してきた彼女ですが、不要な所有物が増え続ける現状に直面し、自身の行動を見直す必要性を感じています。専門家によれば、ギャンブル依存と同様にオンラインショッピング依存に悩む人が増加しています。",
         "vocab": [
           {
-            "word": "routines",
-            "meaning_ja": "習慣・決まった手順",
-            "example_en": "More people are dropping long morning routines in favor of a few simple habits."
+            "word": "addicted",
+            "meaning_ja": "依存している、病みつきになっている",
+            "example_en": "A former fashion editor shared her personal story about becoming addicted to buying secondhand clothes online."
           },
           {
-            "word": "habits",
-            "meaning_ja": "習慣",
-            "example_en": "More people are dropping long morning routines in favor of a few simple habits."
+            "word": "secondhand",
+            "meaning_ja": "中古の、古着の",
+            "example_en": "A former fashion editor shared her personal story about becoming addicted to buying secondhand clothes online."
           },
           {
-            "word": "in favor of",
-            "meaning_ja": "〜を選んで",
-            "example_en": "More people are dropping long morning routines in favor of a few simple habits."
+            "word": "circulation",
+            "meaning_ja": "循環、流通",
+            "example_en": "While she believes reused clothing helps keep garments in circulation, she realized her habit was becoming problematic."
           },
           {
-            "word": "stressed",
-            "meaning_ja": "ストレスを感じた",
-            "example_en": "Some say that long routines felt like another list of tasks and left them more stressed than before."
+            "word": "confront",
+            "meaning_ja": "～に向き合う、直面する",
+            "example_en": "She had to confront the reality of her shopping habits after seeing how many unnecessary items she owned."
           },
           {
-            "word": "linked to",
-            "meaning_ja": "〜と結びついた",
-            "example_en": "Researchers note that habits tend to last longer when they are small and linked to something you already do every day."
-          }
-        ],
-        "level": "B1",
-        "discussion_starter": "What is one small habit that has made your mornings easier?"
-      },
-      {
-        "title": "Small-space cooking: how to make a tiny kitchen work harder",
-        "link": "https://example.com/sample/small-kitchen",
-        "source": "Sample Wire(架空のサンプル)",
-        "published": "Sat, 28 Nov 2026 04:30:00 GMT",
-        "headline_ja": "狭いキッチンを使いこなすための工夫",
-        "en_summary": [
-          "Cooks in small kitchens are finding new ways to save space without giving up good meals.",
-          "One common tip is to keep only a few well-chosen tools, such as one sharp knife and one large pan.",
-          "Vertical storage, like wall rails and shelves above the stove, frees up valuable counter space.",
-          "Chefs also suggest preparing ingredients in batches, so that cooking on a busy evening takes only a few steps.",
-          "Tools that do more than one job, such as a pot that can also steam, are popular with people who live in small apartments.",
-          "The main message is that a small kitchen can work well if it is organized around the meals you cook most often."
-        ],
-        "ja_summary": "狭いキッチンの料理人たちが、おいしい食事をあきらめずにスペースを節約する新しい工夫を見つけている。よくあるコツは、切れ味のよい包丁1本と大きなフライパン1つなど、厳選した少数の道具だけを持つことだ。壁のレールやコンロ上の棚などの縦の収納は、貴重な作業台のスペースを空けてくれる。シェフは、材料をまとめて下ごしらえしておき、忙しい夜でも数ステップで調理できるようにすることも勧めている。蒸し調理もできる鍋のような、1つで複数の役割をこなす道具は、小さな部屋に住む人に人気だ。要は、よく作る料理を中心に整理すれば、狭いキッチンでも十分使いやすいということだ。",
-        "vocab": [
-          {
-            "word": "save space",
-            "meaning_ja": "スペースを節約する",
-            "example_en": "Cooks in small kitchens are finding new ways to save space without giving up good meals."
-          },
-          {
-            "word": "storage",
-            "meaning_ja": "収納",
-            "example_en": "Vertical storage, like wall rails and shelves above the stove, frees up valuable counter space."
-          },
-          {
-            "word": "counter space",
-            "meaning_ja": "作業台のスペース",
-            "example_en": "Vertical storage, like wall rails and shelves above the stove, frees up valuable counter space."
-          },
-          {
-            "word": "in batches",
-            "meaning_ja": "まとめて",
-            "example_en": "Chefs also suggest preparing ingredients in batches, so that cooking on a busy evening takes only a few steps."
-          },
-          {
-            "word": "organized",
-            "meaning_ja": "整理された",
-            "example_en": "The main message is that a small kitchen can work well if it is organized around the meals you cook most often."
+            "word": "mitigate",
+            "meaning_ja": "～を和らげる、軽減する",
+            "example_en": "Experts note that online shopping can cause serious problems, even if buyers think they mitigate environmental damage."
           }
         ],
         "level": "B2",
-        "discussion_starter": "If you could change one thing about your kitchen, what would it be and why?"
+        "discussion_starter": "Do you think shopping on mobile apps makes it easier to develop impulsive buying habits, and how do you manage your own online purchases?"
+      },
+      {
+        "title": "From mispronunciation to malapropism, this podcast looks at common language mess-ups",
+        "link": "https://www.npr.org/2026/11/28/nx-s1-6053348/from-mispronunciation-to-malapropism-this-podcast-looks-at-common-language-mess-ups",
+        "source": "NPR Arts & Life",
+        "published": "Sat, 28 Nov 2026 18:58:27 -0500",
+        "headline_ja": "発音ミスから誤用まで、言葉の「間違い」を楽しむポッドキャスト",
+        "en_summary": [
+          "Journalist Felix Contreras interviewed podcast host Fletcher Powell about common language mistakes in English.",
+          "Powell hosts the show \"You're Saying It Wrong,\" which explores how people misuse words and mispronounce terms.",
+          "He works with siblings Kathryn and Ross Petras, whose book inspired the show's provocative title.",
+          "Powell finds language errors fascinating because he grew up in a home full of books and reading.",
+          "The co-hosts often engage in good-natured squabbling while discussing terms that enter official dictionaries.",
+          "Although some listeners act as a stickler for rules, the podcast aims to celebrate language in a humorous way."
+        ],
+        "ja_summary": "NPRのフェリックス・コントレラス氏が、ポッドキャスト番組「You're Saying It Wrong」のホストであるフレッチャー・パウエル氏にインタビューしました。この番組は、英語の誤用や発音の間違いをテーマに、面白おかしく言葉の面白さを探求する内容です。パウエル氏は同名の書籍の著者であるペトラス姉弟とともに番組を進行しており、辞書に新しく登録された単語などをめぐって仲良く議論を交わします。正しい言葉遣いに厳しいリスナーから批判を受けることもありますが、番組は間違いを恥じるのではなく、言語の多様性と変化を楽しむ姿勢を提示しています。",
+        "vocab": [
+          {
+            "word": "misuse",
+            "meaning_ja": "～を誤用する、誤って使う",
+            "example_en": "Powell hosts the show \"You're Saying It Wrong,\" which explores how people misuse words and mispronounce terms."
+          },
+          {
+            "word": "provocative",
+            "meaning_ja": "挑発的な、感情を刺激する",
+            "example_en": "He works with siblings Kathryn and Ross Petras, whose book inspired the show's provocative title."
+          },
+          {
+            "word": "fascinating",
+            "meaning_ja": "非常に魅力的な、興味深い",
+            "example_en": "Powell finds language errors fascinating because he grew up in a home full of books and reading."
+          },
+          {
+            "word": "squabbling",
+            "meaning_ja": "くだらない口喧嘩、言い争い",
+            "example_en": "The co-hosts often engage in good-natured squabbling while discussing terms that enter official dictionaries."
+          },
+          {
+            "word": "stickler",
+            "meaning_ja": "（ルールやマナーに）厳しい人、こだわりを持つ人",
+            "example_en": "Although some listeners act as a stickler for rules, the podcast aims to celebrate language in a humorous way."
+          }
+        ],
+        "level": "B2",
+        "discussion_starter": "How do you react when someone mispronounces a word or misuses language in business settings?"
       }
     ],
     "culture": [
       {
-        "title": "A new exhibition looks at how everyday objects tell stories",
-        "link": "https://example.com/sample/exhibition",
-        "source": "Sample Wire(架空のサンプル)",
-        "published": "Sat, 28 Nov 2026 04:00:00 GMT",
-        "headline_ja": "身近な物が語る物語に光を当てる、新しい展覧会",
+        "title": "‘I was very aggressive. They threw me out of every school’ … Julie Delpy on acting, anger and predatory directors",
+        "link": "https://www.theguardian.com/film/2026/nov/26/julie-delpy-acting-anger-predatory-directors",
+        "source": "Guardian Culture",
+        "published": "Thu, 26 Nov 2026 10:00:52 GMT",
+        "headline_ja": "ジュリー・デルピーが語る最新監督作、難民問題、そして映画業界での葛藤",
         "en_summary": [
-          "A new museum exhibition shows how ordinary objects can tell the story of the people who used them.",
-          "Visitors will see items such as a worn kitchen spoon, a repaired radio and a child's school bag.",
-          "Each object is displayed with a short note from the person or family who donated it.",
-          "The curators say they wanted to move away from famous treasures and focus on daily life instead.",
-          "Early visitors have said that the small details, like scratches and repairs, made the objects feel personal.",
-          "The exhibition will run for several months, and the museum plans to add new objects from visitors over time."
+          "Actor and director Julie Delpy is currently working on six new screenplays.",
+          "She recently directed a comedy film about a French village receiving Syrian refugees instead of expected Ukrainians.",
+          "The film was inspired by her interviews during the 2015 European refugee crisis.",
+          "Delpy observed a major contrast in how Europe welcomes Ukrainian refugees compared to Middle Eastern ones.",
+          "As a French immigrant in the United States, she expressed concern over political fearmongering and xenophobia.",
+          "Despite her long career, she feels that many people in the film industry still try to keep her down."
         ],
-        "ja_summary": "新しい博物館の展覧会は、ありふれた物が、それを使った人々の物語を語れることを示している。来場者は、使い込まれた台所のスプーン、修理されたラジオ、子どもの通学かばんなどを目にする。それぞれの展示品には、寄贈した本人や家族からの短いメモが添えられている。学芸員は、有名な名品ではなく日常の暮らしに焦点を当てたかったと話す。初期の来場者からは、傷や修理の跡といった細部が、物をより身近に感じさせたという感想が出ている。展覧会は数か月間続く予定で、博物館は来場者から新しい品を集めて、少しずつ展示に加える計画だ。",
+        "ja_summary": "映画『ビフォア』シリーズなどで知られるジュリー・デルピーは、現在6本の脚本を執筆するなど多忙を極めています。彼女の最新監督作『Meet the Barbarians』は、ウクライナ難民を迎えるはずがシリア難民が到着したフランスの村を描くコメディです。この作品は2015年の欧州難民危機での取材に基づいています。彼女はシリア難民とウクライナ難民に対する欧州の受入体制の大きな違いに驚きを表明しました。1990年にアメリカへ移住した彼女は、政治家による恐怖政治や排外主義の広がりについても懸念を抱いています。",
         "vocab": [
           {
-            "word": "exhibition",
-            "meaning_ja": "展覧会",
-            "example_en": "A new museum exhibition shows how ordinary objects can tell the story of the people who used them."
+            "word": "screenplay",
+            "meaning_ja": "映画の脚本",
+            "example_en": "Actor and director Julie Delpy is currently working on six new screenplays."
           },
           {
-            "word": "ordinary",
-            "meaning_ja": "ありふれた",
-            "example_en": "A new museum exhibition shows how ordinary objects can tell the story of the people who used them."
+            "word": "refugee",
+            "meaning_ja": "難民",
+            "example_en": "She recently directed a comedy film about a French village receiving Syrian refugees instead of expected Ukrainians."
           },
           {
-            "word": "donated",
-            "meaning_ja": "寄贈した",
-            "example_en": "Each object is displayed with a short note from the person or family who donated it."
+            "word": "inspire",
+            "meaning_ja": "〜に着想を与える、刺激を与える",
+            "example_en": "The film was inspired by her interviews during the 2015 European refugee crisis."
           },
           {
-            "word": "curators",
-            "meaning_ja": "学芸員",
-            "example_en": "The curators say they wanted to move away from famous treasures and focus on daily life instead."
+            "word": "contrast",
+            "meaning_ja": "対照、大きな違い",
+            "example_en": "Delpy observed a major contrast in how Europe welcomes Ukrainian refugees compared to Middle Eastern ones."
           },
           {
-            "word": "personal",
-            "meaning_ja": "身近な・個人的な",
-            "example_en": "Early visitors have said that the small details, like scratches and repairs, made the objects feel personal."
+            "word": "xenophobia",
+            "meaning_ja": "外国人嫌悪、排外主義",
+            "example_en": "As a French immigrant in the United States, she expressed concern over political fearmongering and xenophobia."
           }
         ],
         "level": "B2",
-        "discussion_starter": "Is there an everyday object in your life that has a story behind it?"
+        "discussion_starter": "Why do you think public attitudes toward refugees can vary depending on where they come from?"
       },
       {
-        "title": "Streaming platforms bet on shorter series for busy viewers",
-        "link": "https://example.com/sample/streaming",
-        "source": "Sample Wire(架空のサンプル)",
-        "published": "Sat, 28 Nov 2026 03:30:00 GMT",
-        "headline_ja": "忙しい視聴者に向けて、配信各社が短いシリーズを増やす",
+        "title": "Grand Theft Auto VI: The Album review – even GTA sceptics will warm to this zeitgeisty, star-packed soundtrack",
+        "link": "https://www.theguardian.com/music/2026/nov/25/grand-theft-auto-vi-the-album-review",
+        "source": "Guardian Culture",
+        "published": "Wed, 25 Nov 2026 17:50:18 GMT",
+        "headline_ja": "『GTA VI』サントラ評：豪華アーティストが集結した時代を象徴する名盤",
         "en_summary": [
-          "Streaming platforms are ordering more short series, with fewer and shorter episodes.",
-          "Executives say many viewers like stories that they can finish in a few evenings.",
-          "Shorter series are also cheaper and faster to produce, which lowers the risk for the platforms.",
-          "Writers say the format forces them to cut extra scenes and keep the story moving.",
-          "Some fans, however, miss long stories that gave characters time to grow over many seasons.",
-          "Industry observers expect platforms to keep a mix of both, using short series to attract new viewers."
+          "A new soundtrack album for the video game Grand Theft Auto VI features many major global music stars.",
+          "The album includes original tracks from top artists such as Dua Lipa, Travis Scott, and Cardi B.",
+          "Set in a fictional version of Florida, the game also incorporates diverse Latin and nightclub dance music.",
+          "While the game itself contains 700 licensed songs across 22 radio stations, this album collects select new material.",
+          "The game developer appears to focus heavily on dance-pop to reflect modern listeners seeking escapism.",
+          "Critics note that the game takes its music selection very seriously despite its satirical nature toward American culture."
         ],
-        "ja_summary": "配信各社は、話数もエピソードの長さも短いシリーズの発注を増やしている。幹部は、数晩で見終えられる物語を好む視聴者が多いと話す。短いシリーズは制作費も安く期間も短くて済むため、配信側のリスクも下がる。脚本家は、この形式だと余計な場面を削り、物語を前に進め続けざるを得ないと言う。一方で、何シーズンにもわたり登場人物をじっくり成長させる長い物語を恋しがるファンもいる。業界の観測筋は、各社が両方を取りそろえ、短いシリーズで新しい視聴者を呼び込むと見ている。",
+        "ja_summary": "人気ゲーム『グランド・セフト・オートVI』の公式サウンドトラック・アルバムが注目を集めています。デュア・リパやトラヴィス・スコットなど超豪華なアーティストが参加し、新曲を提供しています。架空のフロリダを舞台とする本作は、ダンスポップやラテン音楽に焦点を当てています。ゲーム内では22のラジオ局で全700曲のライセンス曲が流れますが、アルバムは新曲を中心に厳選されています。現代の混沌とした社会における逃避行としてダンスミュージックが重視されています。アメリカ文化を皮肉るゲーム内容とは対照的に、音楽制作には真剣に取り組まれています。",
         "vocab": [
           {
-            "word": "platforms",
-            "meaning_ja": "配信サービス",
-            "example_en": "Streaming platforms are ordering more short series, with fewer and shorter episodes."
+            "word": "soundtrack",
+            "meaning_ja": "サウンドトラック、劇中音楽アルバム",
+            "example_en": "A new soundtrack album for the video game Grand Theft Auto VI features many major global music stars."
           },
           {
-            "word": "episodes",
-            "meaning_ja": "エピソード・話数",
-            "example_en": "Streaming platforms are ordering more short series, with fewer and shorter episodes."
+            "word": "incorporate",
+            "meaning_ja": "〜を取り入れる、組み込む",
+            "example_en": "Set in a fictional version of Florida, the game also incorporates diverse Latin and nightclub dance music."
           },
           {
-            "word": "executives",
-            "meaning_ja": "幹部",
-            "example_en": "Executives say many viewers like stories that they can finish in a few evenings."
+            "word": "licensed",
+            "meaning_ja": "ライセンスされた、利用許諾を得た",
+            "example_en": "While the game itself contains 700 licensed songs across 22 radio stations, this album collects select new material."
           },
           {
-            "word": "risk",
-            "meaning_ja": "リスク",
-            "example_en": "Shorter series are also cheaper and faster to produce, which lowers the risk for the platforms."
+            "word": "escapism",
+            "meaning_ja": "現実逃避",
+            "example_en": "The game developer appears to focus heavily on dance-pop to reflect modern listeners seeking escapism."
           },
           {
-            "word": "format",
-            "meaning_ja": "形式",
-            "example_en": "Writers say the format forces them to cut extra scenes and keep the story moving."
+            "word": "satirical",
+            "meaning_ja": "風刺的な、皮肉な",
+            "example_en": "Critics note that the game takes its music selection very seriously despite its satirical nature toward American culture."
           }
         ],
         "level": "B2",
-        "discussion_starter": "Do you prefer short series or long ones, and what makes the difference for you?"
+        "discussion_starter": "How important is a high-quality soundtrack to the success of modern video games?"
       }
     ]
   }
