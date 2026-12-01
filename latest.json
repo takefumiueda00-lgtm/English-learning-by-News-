@@ -1,281 +1,276 @@
 {
-  "date": "2026-12-01",
-  "model": "gemini-3.6-flash",
+  "date": "2026-12-02",
+  "model": "gemini-3.5-flash-lite",
   "categories": {
     "business": [
       {
-        "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
-        "link": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
+        "title": "Ford to end car production in Germany after more than 100 years",
+        "link": "https://www.bbc.co.uk/news/articles/crly5z4ppvjko?at_medium=RSS&at_campaign=rss",
         "source": "BBC Business",
-        "published": "Mon, 30 Nov 2026 10:17:10 GMT",
-        "headline_ja": "Nvidia最高経営責任者のジェンスン・フアン氏、安全保障と企業倫理の懸念で米議会公聴会へ",
+        "published": "Tue, 01 Dec 2026 13:54:09 GMT",
+        "headline_ja": "フォード、ドイツでの自動車生産を100年以上の歴史を経て終了へ",
         "en_summary": [
-          "Nvidia CEO Jensen Huang is appearing before the US Congress to answer questions about national security and corporate ethics.",
-          "He recently returned to his role after resigning over extra-marital affairs, including one with a former business partner alleged to be a Chinese spy.",
-          "US lawmakers are concerned that advanced AI chips were illegally sent to China through a Singaporean customer company.",
-          "The US government has restricted chip exports to Beijing since 2022 to protect its national security interests.",
-          "In addition, Huang faced criticism for having a relationship with a direct subordinate at his company.",
-          "Three separate official investigations into the matter are currently ongoing."
+          "Ford has announced plans to stop manufacturing cars at its historic factory in Cologne by 2028.",
+          "The major US automaker stated that high operational costs and heavy market pressure made the site unprofitable.",
+          "This difficult choice impacts about 2,300 workers and concludes over a century of production in Germany.",
+          "The plant previously underwent a massive upgrade to build electric vehicles after the Ford Fiesta was cancelled.",
+          "However, intense competition from affordable Chinese brands and strict regulations severely hurt the business.",
+          "The company intends to maintain other operations like engineering and parts at nearby facilities in Cologne."
         ],
-        "ja_summary": "エヌビディア（Nvidia）のジェンスン・フアンCEOは、不倫問題による辞任から復帰した後、米議会の非公開公聴会に出席します。主な懸念は、中国の軍事や技術発展を防ぐ2022年以降の米国の輸出規制を潜り抜け、同社の先端AIチップがスパイ疑惑のある人物を通じて中国へ流出した可能性です。また、直属の女性幹部との不適切な関係も指摘されており、企業文化への不信感も高まっています。トランプ前大統領や同社取締役会は安全保障上のリスクを否定していますが、FBIを含む3つの調査機関が現在も調査を続けています。",
+        "ja_summary": "フォードは、ドイツ・ケルンにある歴史的な工場での自動車生産を2028年までに終了すると発表した。高額な運営コストや厳しい市場環境により、同拠点の収益化が不可能になったことが理由である。この決定により約2,300人の従業員が影響を受け、ドイツにおける1世紀以上の車両製造の歴史に幕が下ろされることになる。かつてはフィエスタの生産終了に伴い電気自動車向けの大規模な改修を行ったが、安価な中国製ブランドとの激しい競争が大きな痛手となった。同社は今後も近隣の施設でエンジニアリングや部品事業などの活動を継続する方針である。",
         "vocab": [
           {
-            "word": "ethics",
-            "meaning_ja": "倫理、道徳規範",
-            "example_en": "Nvidia CEO Jensen Huang is appearing before the US Congress to answer questions about national security and corporate ethics."
+            "word": "manufacturing",
+            "meaning_ja": "製造、生産",
+            "example_en": "Ford has announced plans to stop manufacturing cars at its historic factory in Cologne by 2028."
           },
           {
-            "word": "alleged",
-            "meaning_ja": "（証拠なしに）主張された、容疑のある",
-            "example_en": "He recently returned to his role after resigning over extra-marital affairs, including one with a former business partner alleged to be a Chinese spy."
+            "word": "automaker",
+            "meaning_ja": "自動車メーカー",
+            "example_en": "The major US automaker stated that high operational costs and heavy market pressure made the site unprofitable."
           },
           {
-            "word": "restricted",
-            "meaning_ja": "制限した、規制した",
-            "example_en": "The US government has restricted chip exports to Beijing since 2022 to protect its national security interests."
+            "word": "impacts",
+            "meaning_ja": "影響を与える",
+            "example_en": "This difficult choice impacts about 2,300 workers and concludes over a century of production in Germany."
           },
           {
-            "word": "subordinate",
-            "meaning_ja": "部下",
-            "example_en": "In addition, Huang faced criticism for having a relationship with a direct subordinate at his company."
+            "word": "competition",
+            "meaning_ja": "競争",
+            "example_en": "However, intense competition from affordable Chinese brands and strict regulations severely hurt the business."
           },
           {
-            "word": "ongoing",
-            "meaning_ja": "進行中の",
-            "example_en": "Three separate official investigations into the matter are currently ongoing."
+            "word": "operations",
+            "meaning_ja": "事業、活動",
+            "example_en": "The company intends to maintain other operations like engineering and parts at nearby facilities in Cologne."
           }
         ],
         "level": "B2",
-        "discussion_starter": "Do you think a chief executive should be forced to resign over personal relationships that affect company reputation?"
+        "discussion_starter": "How should traditional Western automakers respond to the rapid rise of low-cost Chinese electric vehicle brands?"
       },
       {
-        "title": "Anthropic to announce it has cracked advanced data protection encryption",
-        "link": "https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers",
-        "source": "Guardian Business",
-        "published": "Mon, 30 Nov 2026 18:30:45 GMT",
-        "headline_ja": "AI企業アンソロピックが耐量子暗号の破綻方法を発見、次世代モデルの開発を一時延期",
+        "title": "Thames Water's lenders submit last ditch rescue plan",
+        "link": "https://www.bbc.co.uk/news/articles/cqy4jpx8l1g3o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business",
+        "published": "Tue, 01 Dec 2026 10:46:08 GMT",
+        "headline_ja": "テムズ・ウォーターの債権者、土壇場の救済案を提出",
         "en_summary": [
-          "AI startup Anthropic discovered a theoretical method to break a major data encryption standard designed to resist quantum computers.",
-          "The finding reportedly emerged when researchers prompted the company's Claude chatbot to solve complex mathematical problems.",
-          "While the breakthrough raises concerns, experts say it will not cause immediate chaos because it requires a powerful quantum computer.",
-          "Major organizations like Signal, Amazon, and the NSA may eventually need to update their security systems.",
-          "Meanwhile, Anthropic announced a six-week delay in training its next artificial intelligence model.",
-          "CEO Dario Amodei stated that the company needs extra time to improve safety standards and alignment before proceeding."
+          "A consortium of lenders has submitted a final rescue proposal to restructure the finances of Thames Water.",
+          "The group plans to write off a large portion of debt and inject significant new funds into the company.",
+          "Lenders also agreed to grant the government a golden share with veto power over major corporate decisions.",
+          "Thames Water serves millions of customers in London and southern England while facing severe criticism over pollution.",
+          "Regulators and government officials are currently reviewing the proposal to ensure it truly benefits consumers.",
+          "If this private deal fails, the utility might face temporary nationalization or state-supervised administration."
         ],
-        "ja_summary": "AI開発企業のアンソロピックは、将来の量子コンピューターに対抗するために設計された主要な暗号規格（ML-KEM）を解読する手法を発見しました。この発見はClaudeへのプロンプト入力によってもたらされたとされ、実際に実行するには強力な量子計算機が必要なため直ちに混乱が生じるわけではありません。しかし、SignalやAmazonなどの企業は将来的なセキュリティの変更を余儀なくされる可能性があります。同社は安全性の強化と人間の価値観に合わせたAI調整（アライメント）を最優先するため、次世代モデルの事前学習を少なくとも6週間延期すると発表しました。",
+        "ja_summary": "テムズ・ウォーターの債権者グループが、経営難に陥った同社の財務を立て直すための最終的な救済案を提出した。提案では、巨額の負債の一部免除や新たな資金の注入などが盛り込まれている。また、主要な決定事項に対して拒否権を持つゴールデン・シェアを政府に付与することにも合意した。同社はこれまで環境汚染問題などで強い批判を受けてきたため、規制当局や政府は顧客や環境の利益になるか慎重に審査を行っている。今回の私的な合意がまとまらない場合、一時的な国有化や管理体制への移行に直面する可能性がある。",
         "vocab": [
           {
-            "word": "encryption",
-            "meaning_ja": "暗号化",
-            "example_en": "AI startup Anthropic discovered a theoretical method to break a major data encryption standard designed to resist quantum computers."
+            "word": "proposal",
+            "meaning_ja": "提案",
+            "example_en": "A consortium of lenders has submitted a final rescue proposal to restructure the finances of Thames Water."
           },
           {
-            "word": "prompted",
-            "meaning_ja": "指示を出した、プロンプトを入力した",
-            "example_en": "The finding reportedly emerged when researchers prompted the company's Claude chatbot to solve complex mathematical problems."
+            "word": "debt",
+            "meaning_ja": "負債、借金",
+            "example_en": "The group plans to write off a large portion of debt and inject significant new funds into the company."
           },
           {
-            "word": "breakthrough",
-            "meaning_ja": "飛躍的進歩、画期的な発見",
-            "example_en": "While the breakthrough raises concerns, experts say it will not cause immediate chaos because it requires a powerful quantum computer."
+            "word": "government",
+            "meaning_ja": "政府",
+            "example_en": "Lenders also agreed to grant the government a golden share with veto power over major corporate decisions."
           },
           {
-            "word": "delay",
-            "meaning_ja": "延期、遅れ",
-            "example_en": "Meanwhile, Anthropic announced a six-week delay in training its next artificial intelligence model."
+            "word": "pollution",
+            "meaning_ja": "汚染",
+            "example_en": "Thames Water serves millions of customers in London and southern England while facing severe criticism over pollution."
           },
           {
-            "word": "alignment",
-            "meaning_ja": "調整、人間規範への適合（アライメント）",
-            "example_en": "CEO Dario Amodei stated that the company needs extra time to improve safety standards and alignment before proceeding."
+            "word": "nationalization",
+            "meaning_ja": "国有化",
+            "example_en": "If this private deal fails, the utility might face temporary nationalization or state-supervised administration."
           }
         ],
         "level": "B2",
-        "discussion_starter": "How concerned are you about AI systems discovering unexpected vulnerabilities in global cybersecurity?"
+        "discussion_starter": "Should vital public utilities like water supply be strictly managed or temporarily nationalized by the government when private operators fail?"
       }
     ],
     "lifestyle": [
       {
-        "title": "Too good to be true? Five tips for spotting bogus wellness claims",
-        "link": "https://www.theguardian.com/wellness/2026/nov/30/bogus-viral-wellness-claims",
+        "title": "‘Ghastly eyesore’: São Paulo’s Christmas decorations spark public outcry",
+        "link": "https://www.theguardian.com/world/2026/dec/01/ghastly-eyesore-sao-paulo-christmas-decorations-spark-public-outcry",
         "source": "Guardian Life & Style",
-        "published": "Mon, 30 Nov 2026 17:00:03 GMT",
-        "headline_ja": "根拠のない「ウェルネス効果」の誇大広告を見抜くためのヒント",
+        "published": "Tue, 01 Dec 2026 17:18:09 GMT",
+        "headline_ja": "サンパウロのクリスマス装飾が住民の猛反発を買い撤去へ",
         "en_summary": [
-          "The global wellness market is growing rapidly and is expected to reach $9.8 trillion by 2029.",
-          "Many retailers use scientific-sounding language to promote products without solid scientific evidence.",
-          "Regulators usually focus on medical devices or drugs, leaving vague health claims largely unchecked.",
-          "For instance, apparel brand Tommie Copper paid $1.35 million in 2015 to settle deceptive advertising charges.",
-          "Experts warn consumers to be cautious of dramatic promises that claim to change their lives overnight.",
-          "They suggest evaluating whether a product really beats basic healthy habits like good diet and exercise."
+          "São Paulo recently decorated its main boulevard with low-quality Christmas ornaments.",
+          "Local residents and lawmakers strongly criticized the displays for looking like cheap cardboard drawings.",
+          "The decorations reportedly cost the public millions of reals, sparking severe anger.",
+          "Mayor Ricardo Nunes admitted he disliked the ornaments and ordered their immediate removal.",
+          "Public prosecutors launched an official investigation into potential overpricing and bid-rigging.",
+          "The inquiry will inspect the decorations to determine the reason for the high costs."
         ],
-        "ja_summary": "ウェルネス産業は急速に拡大しており、2029年までに9.8兆ドル規模に達すると予測されています。多くの企業が「科学的」に見える言葉を使い、十分な証拠がないまま健康効果を謳った商品を販売しています。米国では、薬としての主張は規制されますが、曖昧な健康増進の訴求は取り締まりを免れやすいのが現状です。過去には、トミー・カッパー社が誤解を招く痛みの宣伝で135万ドルの和解金を支払いました。専門家は、一夜にして人生が変わるとうたう過剰な宣伝に警戒し、バランスの取れた食事や運動といった基本的な習慣に勝るものかを考えるよう助言しています。",
+        "ja_summary": "サンパウロ市は目抜き通り等に低品質なクリスマスの装飾を施し、住民や議員から猛烈な批判を受けた。段ボールの落書きのような装飾には多額の公金が投じられており、スキャンダルへと発展した。批判を受けたヌネス市長は、自身も気に入らなかったとして装飾の撤去を命じた。検察当局は、装飾の見た目と高額な費用の不自然さを受け、過大請求や入札不正の疑いで捜査を開始した。当局は検査のために装飾を保管するよう求めている。",
         "vocab": [
           {
-            "word": "rapidly",
-            "meaning_ja": "急速に",
-            "example_en": "The global wellness market is growing rapidly and is expected to reach $9.8 trillion by 2029."
+            "word": "decorations",
+            "meaning_ja": "装飾、飾り",
+            "example_en": "The decorations reportedly cost the public millions of reals, sparking severe anger."
           },
           {
-            "word": "evidence",
-            "meaning_ja": "証拠、根拠",
-            "example_en": "Many retailers use scientific-sounding language to promote products without solid scientific evidence."
+            "word": "residents",
+            "meaning_ja": "住民",
+            "example_en": "Local residents and lawmakers strongly criticized the displays for looking like cheap cardboard drawings."
           },
           {
-            "word": "deceptive",
-            "meaning_ja": "人を惑わす、誤解を招く",
-            "example_en": "For instance, apparel brand Tommie Copper paid $1.35 million in 2015 to settle deceptive advertising charges."
+            "word": "cost",
+            "meaning_ja": "費用がかかる、費用",
+            "example_en": "The decorations reportedly cost the public millions of reals, sparking severe anger."
           },
           {
-            "word": "cautious",
-            "meaning_ja": "慎重な、警戒している",
-            "example_en": "Experts warn consumers to be cautious of dramatic promises that claim to change their lives overnight."
+            "word": "removal",
+            "meaning_ja": "撤去",
+            "example_en": "Mayor Ricardo Nunes admitted he disliked the ornaments and ordered their immediate removal."
           },
           {
-            "word": "evaluating",
-            "meaning_ja": "評価すること、見極めること",
-            "example_en": "They suggest evaluating whether a product really beats basic healthy habits like good diet and exercise."
+            "word": "investigation",
+            "meaning_ja": "調査、捜査",
+            "example_en": "Public prosecutors launched an official investigation into potential overpricing and bid-rigging."
           }
         ],
         "level": "B2",
-        "discussion_starter": "What steps do you take to verify health claims before purchasing wellness products?"
+        "discussion_starter": "How should cities handle public spending on festive events to avoid public scandals?"
       },
       {
-        "title": "Unpacking BAAJA, the permitting reform bill that both sides say will reshape the U.S.",
-        "link": "https://www.npr.org/2026/11/30/nx-s1-6054091/baaja-permitting-reform-bill-controversy",
+        "title": "'Minotaur' is a bitter thriller — and a searing portrait of life under Putin",
+        "link": "https://www.npr.org/2026/12/01/nx-s1-6059394/minotaur-andrey-zvyagintsev-review",
         "source": "NPR Arts & Life",
-        "published": "Mon, 30 Nov 2026 07:29:59 -0500",
-        "headline_ja": "米上院がインフラ許可刷新法案「BAAJA」を可決、賛否両論の中で下院審議へ",
+        "published": "Tue, 01 Dec 2026 13:34:34 -0500",
+        "headline_ja": "プーチン政権下のロシアを描く苦渋のスリラー映画「ミノタウロス」",
         "en_summary": [
-          "The U.S. Senate recently passed a major energy and infrastructure bill called BAAJA in a 62-33 vote.",
-          "The proposed law aims to accelerate federal approval processes for energy and development projects.",
-          "Supporters including President Trump and major tech firms argue it will lower electricity bills and create jobs.",
-          "However, various critics fear the legislation will weaken environmental protections and public health standards.",
-          "Opponents also complain that the 500-page bill moved through the Senate without proper hearings or debate.",
-          "The House of Representatives is expected to vote on the controversial bill after the Thanksgiving recess."
+          "The dramatic thriller Minotaur is directed by the acclaimed Russian filmmaker Andrey Zvyagintsev.",
+          "Set in 2022, the film follows a corporate executive named Gleb dealing with marital betrayal.",
+          "At the same time, Gleb is ordered by the mayor to select employees to fight in Ukraine.",
+          "The story mirrors the Greek myth of the Minotaur by sending fourteen individuals to war.",
+          "Director Zvyagintsev created this bitter social portrait while living in exile due to his opposition to the war.",
+          "The film expands on a classic French adultery story to reflect the harsh reality of modern Russia."
         ],
-        "ja_summary": "米上院は、エネルギーやインフラ事業の許認可手続きを迅速化する超党派法案「BAAJA」を賛成62、反対33で可決しました。トランプ大統領や大手IT企業などの推進派は、この法案が電力コストを下げ、雇用を創出すると主張しています。一方で、環境団体や先住民族などの反対派は、環境保護法や公衆衛生の基準が弱められると懸念しています。また、十分な公聴会や討論がないまま急速に可決されたことに対する不満の声も上がっています。下院は感謝祭の休暇明けに、この物議を醸している法案の審議を行う予定です。",
+        "ja_summary": "映画『ミノタウロス』は、高名なロシア人監督アンドレイ・ズビャギンスェフによるドラマチックなスリラー作品である。2022年を舞台に、妻の不倫に悩む企業の経営者グレブを描いている。同時に、彼は市長からウクライナ戦争へ派遣する従業員を選ぶよう命じられる。14人の従業員を戦争に送り出すプロットは、神話のミノタウロスを想起させる。戦争に反対して亡命生活を送る監督が、現代ロシアの過酷な現実を鋭く描写した作品である。",
         "vocab": [
           {
-            "word": "accelerate",
-            "meaning_ja": "加速させる、迅速化する",
-            "example_en": "The proposed law aims to accelerate federal approval processes for energy and development projects."
+            "word": "director",
+            "meaning_ja": "監督",
+            "example_en": "Director Zvyagintsev created this bitter social portrait while living in exile due to his opposition to the war."
           },
           {
-            "word": "legislation",
-            "meaning_ja": "法律、法案",
-            "example_en": "However, various critics fear the legislation will weaken environmental protections and public health standards."
+            "word": "executive",
+            "meaning_ja": "役員、幹部",
+            "example_en": "Set in 2022, the film follows a corporate executive named Gleb dealing with marital betrayal."
           },
           {
-            "word": "opponents",
-            "meaning_ja": "反対派、批判者",
-            "example_en": "Opponents also complain that the 500-page bill moved through the Senate without proper hearings or debate."
+            "word": "select",
+            "meaning_ja": "選ぶ",
+            "example_en": "At the same time, Gleb is ordered by the mayor to select employees to fight in Ukraine."
           },
           {
-            "word": "controversial",
-            "meaning_ja": "物議を醸す、論争を呼ぶ",
-            "example_en": "The House of Representatives is expected to vote on the controversial bill after the Thanksgiving recess."
+            "word": "war",
+            "meaning_ja": "戦争",
+            "example_en": "The story mirrors the Greek myth of the Minotaur by sending fourteen individuals to war."
           },
           {
-            "word": "recess",
-            "meaning_ja": "休会、休暇期間",
-            "example_en": "The House of Representatives is expected to vote on the controversial bill after the Thanksgiving recess."
+            "word": "reality",
+            "meaning_ja": "現実",
+            "example_en": "The film expands on a classic French adultery story to reflect the harsh reality of modern Russia."
           }
         ],
         "level": "B2",
-        "discussion_starter": "Do you think governments should prioritize speeding up development projects over environmental review processes?"
+        "discussion_starter": "How can filmmakers effectively use fiction to critique political and social realities?"
       }
     ],
     "culture": [
       {
-        "title": "How real-life misfortune imitated fiction for the man behind the original Meet the Parents",
-        "link": "https://www.theguardian.com/film/2026/nov/30/greg-glienna-original-meet-the-parents-fockers",
+        "title": "Jon Stewart on the AI arms race: ‘Political and societal malpractice’",
+        "link": "https://www.theguardian.com/culture/2026/dec/01/jon-stewart-ai-arms-race",
         "source": "Guardian Culture",
-        "published": "Mon, 30 Nov 2026 07:08:23 GMT",
-        "headline_ja": "大ヒット映画『ミート・ザ・ペアレンツ』原作者の知られざる不運と権利喪失の悲劇",
+        "published": "Tue, 01 Dec 2026 16:49:48 GMT",
+        "headline_ja": "ジョン・スチュワート、AI軍拡競争の不条理とリスクを批判",
         "en_summary": [
-          "Greg Glienna created the original 1992 low-budget film Meet the Parents.",
-          "The core premise came from an acting class where a man meets his girlfriend's father.",
-          "Later, Universal acquired the project to make a remake, which grew into a huge box office franchise.",
-          "However, a legal error caused Glienna to lose the rights to his own movie.",
-          "As a result, Universal refuses to release the original film or permit public screenings.",
-          "This real-life misfortune left the creator unable to benefit fully from his famous story."
+          "Late-night TV host Jon Stewart discussed Nvidia CEO Jensen Huang returning to his post after a turbulent period.",
+          "Huang was previously ousted from Nvidia due to personal scandals and alleged ties to China.",
+          "Public figures argue that Huang is vital for winning the global artificial intelligence race against China.",
+          "Stewart criticized society for ignoring major ethical issues to protect the tech industry leaders.",
+          "He argued that relying heavily on a single chip company based in Taiwan is extremely dangerous.",
+          "Meanwhile, Jimmy Kimmel celebrated a federal court blocking the FCC from penalizing ABC."
         ],
-        "ja_summary": "グレッグ・グリエナ氏は1992年に映画『ミート・ザ・ペアレンツ』の原案となるインディーズ作品を自主制作しました。彼女の父親に初めて会うという普遍的な設定から生まれたこの作品は、ユニバーサル・ピクチャーズによってリメイクされ、興行収入11億5000万ドルを超える大ヒットシリーズへと成長しました。しかし、契約上の不備により、グリエナ氏は自作に関する権利を放棄することになってしまいました。現在、同社はオリジナル版の一般公開や上映を一切許可していません。創作した大ヒット作の陰で、作者自身が権利を失うという皮肉な不運に見舞われたエピソードです。",
+        "ja_summary": "深夜番組の司会者ジョン・スチュワートが、不祥事で一度解任されながらもNvidiaのCEOに復帰したジェンセン・フアンについて番組で取り上げた。政治家や著名人らは、中国とのAI開発競争に勝つためにはフアンの存在が不可欠であると主張している。しかしスチュワートは、AI業界のリーダーを守るために倫理的な問題が軽視されている現状を強く批判した。さらに、台湾という地理的に不安定な場所に依存する現在のAIサプライチェーンの脆弱性を指摘した。番組の後半では、ジミー・キンメルがFCCによる不当な圧力を連邦裁判所が阻止した法的勝訴を祝った。",
         "vocab": [
           {
-            "word": "premise",
-            "meaning_ja": "前提、発想、設定",
-            "example_en": "The core premise came from an acting class where a man meets his girlfriend's father."
+            "word": "turbulent",
+            "meaning_ja": "波乱に満ちた、混乱した",
+            "example_en": "Late-night TV host Jon Stewart discussed Nvidia CEO Jensen Huang returning to his post after a turbulent period."
           },
           {
-            "word": "franchise",
-            "meaning_ja": "フランチャイズ、大ヒットシリーズ作品群",
-            "example_en": "Later, Universal acquired the project to make a remake, which grew into a huge box office franchise."
+            "word": "scandals",
+            "meaning_ja": "スキャンダル、不祥事",
+            "example_en": "Huang was previously ousted from Nvidia due to personal scandals and alleged ties to China."
           },
           {
-            "word": "rights",
-            "meaning_ja": "著作権、所有権",
-            "example_en": "However, a legal error caused Glienna to lose the rights to his own movie."
+            "word": "vital",
+            "meaning_ja": "不可欠な、極めて重要な",
+            "example_en": "Public figures argue that Huang is vital for winning the global artificial intelligence race against China."
           },
           {
-            "word": "release",
-            "meaning_ja": "公開する、売り出す",
-            "example_en": "As a result, Universal refuses to release the original film or permit public screenings."
-          },
-          {
-            "word": "misfortune",
-            "meaning_ja": "不運、災難",
-            "example_en": "This real-life misfortune left the creator unable to benefit fully from his famous story."
+            "word": "ethical",
+            "meaning_ja": "倫理的な、道徳上の",
+            "example_en": "Stewart criticized society for ignoring major ethical issues to protect the tech industry leaders."
           }
         ],
         "level": "B2",
-        "discussion_starter": "How can creative artists best protect their intellectual property rights when working with major entertainment companies?"
+        "discussion_starter": "Do you think the pressure to win the global AI race justifies overlooking personal and ethical controversies in the tech industry?"
       },
       {
-        "title": "Pedro Pascal’s deeply moving interview is going viral. It’s a rare reminder of a forgotten craft",
-        "link": "https://www.theguardian.com/film/2026/nov/30/pedro-pascal-moving-interview-nyt-mother-trauma",
-        "source": "Guardian Culture",
-        "published": "Mon, 30 Nov 2026 05:19:08 GMT",
-        "headline_ja": "ペドロ・パスカルの感動的インタビューが拡散、失われつつある対話の技術を思い出させる",
+        "title": "'Slopaganda' named Oxford word of the year 2026",
+        "link": "https://www.bbc.co.uk/news/articles/c6rrgeevnw8lo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Entertainment & Arts",
+        "published": "Mon, 30 Nov 2026 22:02:59 GMT",
+        "headline_ja": "オックスフォード大学出版局、2026年のワード・オブ・ザ・イヤーに「スロパガンダ」を選出",
         "en_summary": [
-          "Actor Pedro Pascal recently gave a deeply moving interview that quickly went viral online.",
-          "Unlike typical promotional videos where stars eat hot wings, this conversation focused on real journalism.",
-          "Journalist Lulu Garcia-Navarro asked Pascal about generational trauma related to his upcoming film.",
-          "Pascal shared emotional personal memories, including his family's escape from Chile and his mother's death.",
-          "The interviewer demonstrated great skill by guiding the actor into sincere and meaningful reflections.",
-          "This powerful interaction reminds audiences of the forgotten value of true celebrity interviews."
+          "Oxford University Press selected the term slopaganda as the word of the year for 2026.",
+          "The term combines the words slop and propaganda to describe low-quality AI-generated media.",
+          "This type of content is widely distributed on social media to influence public political views.",
+          "Usage of the word has surged significantly over the past twelve months by academic researchers.",
+          "Unlike traditional deepfakes, slopaganda uses absurd images to provoke deep emotional reactions.",
+          "Other organizations also announced their own words of the year, including human and mogging."
         ],
-        "ja_summary": "俳優のペドロ・パスカル氏がニューヨーク・タイムズ誌で行ったインタビューがネット上で大きな話題を呼んでいます。タレントが激辛手羽先を食べたり子犬と遊んだりする昨今の宣伝動画とは異なり、ジャーナリストのルル・ガルシア＝ナバロ氏は深い対話を展開しました。インタビューでは、チリからの家族の脱出劇や母親の自殺といった個人的なトラウマにも触れられ、パスカル氏が涙を流す場面もありました。記者側の優れたスキルと好奇心が、対象者の真摯な言葉を引き出すことに成功しています。エンタメ化が進む現代において、本格的なインタビュー記事の価値を再認識させる例となりました。",
+        "ja_summary": "オックスフォード大学出版局は、2026年のワード・オブ・ザ・イヤーに「スロパガンダ」を選出した。この言葉は、生成AIによって作られた低品質なコンテンツを意味する「スロップ」と「プロパガンダ」を組み合わせた造語である。SNS上で広く拡散されるこの手法は、人々の政治的見解や感情に影響を与えることを目的としている。過去1年間にわたって研究者らの間でこの言葉の使用頻度が急激に増加した。従来のディープフェイクとは異なり、不条理な画像を用いて人々の深層心理や感情に直接働きかけるのが特徴である。なお、他の辞書発行元も、今年の言葉として「ヒューマン」や「モギング」などをそれぞれ発表している。",
         "vocab": [
           {
-            "word": "viral",
-            "meaning_ja": "ネット上で急速に拡散した",
-            "example_en": "Actor Pedro Pascal recently gave a deeply moving interview that quickly went viral online."
+            "word": "selected",
+            "meaning_ja": "選ばれた、選出した",
+            "example_en": "Oxford University Press selected the term slopaganda as the word of the year for 2026."
           },
           {
-            "word": "promotional",
-            "meaning_ja": "宣伝目的の、プロモーションの",
-            "example_en": "Unlike typical promotional videos where stars eat hot wings, this conversation focused on real journalism."
+            "word": "media",
+            "meaning_ja": "メディア、媒体",
+            "example_en": "The term combines the words slop and propaganda to describe low-quality AI-generated media."
           },
           {
-            "word": "trauma",
-            "meaning_ja": "心的外傷、トラウマ",
-            "example_en": "Journalist Lulu Garcia-Navarro asked Pascal about generational trauma related to his upcoming film."
+            "word": "social media",
+            "meaning_ja": "ソーシャルメディア、SNS",
+            "example_en": "This type of content is widely distributed on social media to influence public political views."
           },
           {
-            "word": "personal",
-            "meaning_ja": "個人的な、私的な",
-            "example_en": "Pascal shared emotional personal memories, including his family's escape from Chile and his mother's death."
+            "word": "researchers",
+            "meaning_ja": "研究者",
+            "example_en": "Usage of the word has surged significantly over the past twelve months by academic researchers."
           },
           {
-            "word": "skill",
-            "meaning_ja": "技術、手腕",
-            "example_en": "The interviewer demonstrated great skill by guiding the actor into sincere and meaningful reflections."
+            "word": "emotional",
+            "meaning_ja": "感情的な、情緒の",
+            "example_en": "Unlike traditional deepfakes, slopaganda uses absurd images to provoke deep emotional reactions."
           }
         ],
         "level": "B2",
-        "discussion_starter": "Do you think modern media relies too much on light entertainment instead of deep, serious interviews?"
+        "discussion_starter": "How can social media users effectively protect themselves from being influenced by AI-generated slopaganda?"
       }
     ]
   }
