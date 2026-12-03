@@ -1,276 +1,281 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-04",
   "model": "gemini-3.5-flash-lite",
   "categories": {
     "business": [
       {
-        "title": "Ford to end car production in Germany after more than 100 years",
-        "link": "https://www.bbc.co.uk/news/articles/crly5z4ppvjko?at_medium=RSS&at_campaign=rss",
+        "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+        "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
         "source": "BBC Business",
-        "published": "Tue, 01 Dec 2026 13:54:09 GMT",
-        "headline_ja": "フォード、ドイツでの自動車生産を100年以上の歴史を経て終了へ",
+        "published": "Thu, 03 Dec 2026 21:35:35 GMT",
+        "headline_ja": "ジェンスン・フアン氏、厳しい上院公聴会でAIチップの中国への密輸を認める",
         "en_summary": [
-          "Ford has announced plans to stop manufacturing cars at its historic factory in Cologne by 2028.",
-          "The major US automaker stated that high operational costs and heavy market pressure made the site unprofitable.",
-          "This difficult choice impacts about 2,300 workers and concludes over a century of production in Germany.",
-          "The plant previously underwent a massive upgrade to build electric vehicles after the Ford Fiesta was cancelled.",
-          "However, intense competition from affordable Chinese brands and strict regulations severely hurt the business.",
-          "The company intends to maintain other operations like engineering and parts at nearby facilities in Cologne."
+          "Nvidia CEO Jensen Huang faced a fierce three-hour Senate hearing regarding national security concerns.",
+          "Lawmakers accused him of lying and endangering the country after admitting his company's AI chips were likely smuggled into China.",
+          "The hearing also focused heavily on his past affair with Alice Huang, a woman suspected of having links to Chinese intelligence.",
+          "Huang defended himself by stating that customers, rather than Nvidia directly, were responsible for the unauthorized chip transfers.",
+          "Despite his denials of sharing sensitive information, both Republican and Democrats strongly criticized the CEO.",
+          "The intense bipartisan grilling highlighted growing concerns in Washington about technology and geopolitics."
         ],
-        "ja_summary": "フォードは、ドイツ・ケルンにある歴史的な工場での自動車生産を2028年までに終了すると発表した。高額な運営コストや厳しい市場環境により、同拠点の収益化が不可能になったことが理由である。この決定により約2,300人の従業員が影響を受け、ドイツにおける1世紀以上の車両製造の歴史に幕が下ろされることになる。かつてはフィエスタの生産終了に伴い電気自動車向けの大規模な改修を行ったが、安価な中国製ブランドとの激しい競争が大きな痛手となった。同社は今後も近隣の施設でエンジニアリングや部品事業などの活動を継続する方針である。",
+        "ja_summary": "Nvidiaのジェンスン・フアンCEOが上院の公聴会に出席し、同社のAIチップが中国に密輸されていたという見解を示しました。議員らは国家安全保障を脅かしたとして彼を激しく追及しました。公聴会では、中国の諜報機関に関与している疑いのある女性との過去の交際についても繰り返し質問がなされました。フアン氏は、チップの移動は会社ではなく顧客によるものだと主張しました。与野党の議員が共にフアン氏を批判し、ワシントンにおける技術と地政学を巡る懸念の強さが浮き彫りになりました。",
         "vocab": [
           {
-            "word": "manufacturing",
-            "meaning_ja": "製造、生産",
-            "example_en": "Ford has announced plans to stop manufacturing cars at its historic factory in Cologne by 2028."
+            "word": "hearing",
+            "meaning_ja": "公聴会",
+            "example_en": "Nvidia CEO Jensen Huang faced a fierce three-hour Senate hearing regarding national security concerns."
           },
           {
-            "word": "automaker",
-            "meaning_ja": "自動車メーカー",
-            "example_en": "The major US automaker stated that high operational costs and heavy market pressure made the site unprofitable."
+            "word": "accused",
+            "meaning_ja": "非難した",
+            "example_en": "Lawmakers accused him of lying and endangering the country after admitting his company's AI chips were likely smuggled into China."
           },
           {
-            "word": "impacts",
-            "meaning_ja": "影響を与える",
-            "example_en": "This difficult choice impacts about 2,300 workers and concludes over a century of production in Germany."
+            "word": "affair",
+            "meaning_ja": "不倫、関係",
+            "example_en": "The hearing also focused heavily on his past affair with Alice Huang, a woman suspected of having links to Chinese intelligence."
           },
           {
-            "word": "competition",
-            "meaning_ja": "競争",
-            "example_en": "However, intense competition from affordable Chinese brands and strict regulations severely hurt the business."
+            "word": "customers",
+            "meaning_ja": "顧客",
+            "example_en": "Huang defended himself by stating that customers, rather than Nvidia directly, were responsible for the unauthorized chip transfers."
           },
           {
-            "word": "operations",
-            "meaning_ja": "事業、活動",
-            "example_en": "The company intends to maintain other operations like engineering and parts at nearby facilities in Cologne."
+            "word": "criticized",
+            "meaning_ja": "批判した",
+            "example_en": "Despite his denials of sharing sensitive information, both Republican and Democrats strongly criticized the CEO."
           }
         ],
         "level": "B2",
-        "discussion_starter": "How should traditional Western automakers respond to the rapid rise of low-cost Chinese electric vehicle brands?"
+        "discussion_starter": "How should technology companies balance global market expansion with national security regulations?"
       },
       {
-        "title": "Thames Water's lenders submit last ditch rescue plan",
-        "link": "https://www.bbc.co.uk/news/articles/cqy4jpx8l1g3o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Business",
-        "published": "Tue, 01 Dec 2026 10:46:08 GMT",
-        "headline_ja": "テムズ・ウォーターの債権者、土壇場の救済案を提出",
+        "title": "Legendary investor Warren Buffett dies",
+        "link": "https://www.npr.org/2026/12/01/nx-s1-1001421/warren-buffett-investor-obituary-berkshire-hathaway",
+        "source": "NPR Business",
+        "published": "Tue, 01 Dec 2026 18:20:45 -0500",
+        "headline_ja": "伝説的投資家ウォーレン・バフェット氏が死去",
         "en_summary": [
-          "A consortium of lenders has submitted a final rescue proposal to restructure the finances of Thames Water.",
-          "The group plans to write off a large portion of debt and inject significant new funds into the company.",
-          "Lenders also agreed to grant the government a golden share with veto power over major corporate decisions.",
-          "Thames Water serves millions of customers in London and southern England while facing severe criticism over pollution.",
-          "Regulators and government officials are currently reviewing the proposal to ensure it truly benefits consumers.",
-          "If this private deal fails, the utility might face temporary nationalization or state-supervised administration."
+          "Legendary investor and philanthropist Warren Buffett passed away at the age of 96.",
+          "He transformed a failing textile business called Berkshire Hathaway into a massive global conglomerate.",
+          "Throughout his long career, he became known as the Oracle of Omaha and one of the world's greatest stock pickers.",
+          "Buffett famously avoided complex financial instruments and focused on buying shares of well-managed businesses at fair prices.",
+          "He maintained a modest lifestyle and pledged to give away the vast majority of his fortune before dying.",
+          "His simple investment philosophy and folksy wisdom have left a lasting impact on generations of followers."
         ],
-        "ja_summary": "テムズ・ウォーターの債権者グループが、経営難に陥った同社の財務を立て直すための最終的な救済案を提出した。提案では、巨額の負債の一部免除や新たな資金の注入などが盛り込まれている。また、主要な決定事項に対して拒否権を持つゴールデン・シェアを政府に付与することにも合意した。同社はこれまで環境汚染問題などで強い批判を受けてきたため、規制当局や政府は顧客や環境の利益になるか慎重に審査を行っている。今回の私的な合意がまとまらない場合、一時的な国有化や管理体制への移行に直面する可能性がある。",
+        "ja_summary": "「オマハの賢人」として知られる伝説的投資家ウォーレン・バフェット氏が96歳で死去しました。彼は業績不振だった繊維会社バークシャー・ハサウェイを世界的な巨大複合企業へと成長させました。複雑な金融商品を避け、優れた経営を持つ企業の株式を適正価格で買うという独自の投資哲学を貫きました。生前には財産の大部分を寄付する意向を示し、質素な生活を維持しました。彼の明快な投資哲学と親しみやすい人柄は、多くのフォロワーに多大な影響を与え続けました。",
         "vocab": [
           {
-            "word": "proposal",
-            "meaning_ja": "提案",
-            "example_en": "A consortium of lenders has submitted a final rescue proposal to restructure the finances of Thames Water."
+            "word": "investor",
+            "meaning_ja": "投資家",
+            "example_en": "Legendary investor and philanthropist Warren Buffett passed away at the age of 96."
           },
           {
-            "word": "debt",
-            "meaning_ja": "負債、借金",
-            "example_en": "The group plans to write off a large portion of debt and inject significant new funds into the company."
+            "word": "business",
+            "meaning_ja": "ビジネス、企業",
+            "example_en": "He transformed a failing textile business called Berkshire Hathaway into a massive global conglomerate."
           },
           {
-            "word": "government",
-            "meaning_ja": "政府",
-            "example_en": "Lenders also agreed to grant the government a golden share with veto power over major corporate decisions."
+            "word": "career",
+            "meaning_ja": "キャリア、経歴",
+            "example_en": "Throughout his long career, he became known as the Oracle of Omaha and one of the world's greatest stock pickers."
           },
           {
-            "word": "pollution",
-            "meaning_ja": "汚染",
-            "example_en": "Thames Water serves millions of customers in London and southern England while facing severe criticism over pollution."
+            "word": "prices",
+            "meaning_ja": "価格",
+            "example_en": "Buffett famously avoided complex financial instruments and focused on buying shares of well-managed businesses at fair prices."
           },
           {
-            "word": "nationalization",
-            "meaning_ja": "国有化",
-            "example_en": "If this private deal fails, the utility might face temporary nationalization or state-supervised administration."
+            "word": "philosophy",
+            "meaning_ja": "哲学、考え方",
+            "example_en": "His simple investment philosophy and folksy wisdom have left a lasting impact on generations of followers."
           }
         ],
-        "level": "B2",
-        "discussion_starter": "Should vital public utilities like water supply be strictly managed or temporarily nationalized by the government when private operators fail?"
+        "level": "B1",
+        "discussion_starter": "What key lessons from Warren Buffett's investment philosophy can modern investors apply today?"
       }
     ],
     "lifestyle": [
       {
-        "title": "‘Ghastly eyesore’: São Paulo’s Christmas decorations spark public outcry",
-        "link": "https://www.theguardian.com/world/2026/dec/01/ghastly-eyesore-sao-paulo-christmas-decorations-spark-public-outcry",
+        "title": "Vinted ‘in talks to double valuation to €16bn’ as secondhand sales boom",
+        "link": "https://www.theguardian.com/business/2026/dec/03/vinted-app-valuation-fundraising-ebay-facebook-marketplace",
         "source": "Guardian Life & Style",
-        "published": "Tue, 01 Dec 2026 17:18:09 GMT",
-        "headline_ja": "サンパウロのクリスマス装飾が住民の猛反発を買い撤去へ",
+        "published": "Thu, 03 Dec 2026 12:43:21 GMT",
+        "headline_ja": "ヴィントッド、二次流通市場の急成長により評価額が160億ユーロへ倍増を目指す交渉中",
         "en_summary": [
-          "São Paulo recently decorated its main boulevard with low-quality Christmas ornaments.",
-          "Local residents and lawmakers strongly criticized the displays for looking like cheap cardboard drawings.",
-          "The decorations reportedly cost the public millions of reals, sparking severe anger.",
-          "Mayor Ricardo Nunes admitted he disliked the ornaments and ordered their immediate removal.",
-          "Public prosecutors launched an official investigation into potential overpricing and bid-rigging.",
-          "The inquiry will inspect the decorations to determine the reason for the high costs."
+          "The secondhand sales app Vinted is currently in talks to double its valuation to €16bn.",
+          "High inflation has driven more budget-conscious consumers to buy and sell pre-loved items.",
+          "Adam Jay, a chief executive at the company, notes that secondhand shopping is becoming fully normalised.",
+          "The Lithuania-based platform generated €1.1bn in revenue last year while expanding globally.",
+          "Competitors like eBay and Ikea are also making major moves in the booming resale market.",
+          "Vinted aims to maintain its impressive growth as online retail trends continue to evolve."
         ],
-        "ja_summary": "サンパウロ市は目抜き通り等に低品質なクリスマスの装飾を施し、住民や議員から猛烈な批判を受けた。段ボールの落書きのような装飾には多額の公金が投じられており、スキャンダルへと発展した。批判を受けたヌネス市長は、自身も気に入らなかったとして装飾の撤去を命じた。検察当局は、装飾の見た目と高額な費用の不自然さを受け、過大請求や入札不正の疑いで捜査を開始した。当局は検査のために装飾を保管するよう求めている。",
+        "ja_summary": "中古品販売アプリのヴィントッドが、評価額を160億ユーロへと倍増させるための資金調達交渉を進めている。高インフレの影響で家計のやり繰りが厳しくなる中、予算を抑えたい消費者の間で中古品の売買が急増している。同社の幹部であるアダム・ジェイ氏は、リユース文化が日常の当たり前の選択肢として定着しつつあると指摘する。リトアニア発祥の同社は昨年11億ユーロの売上高を記録し、海外展開も進めながら急速に規模を拡大している。イーベイやイケアといった競合企業もこの活況な二次流通市場に参入しており、業界全体の成長が注目されている。",
         "vocab": [
           {
-            "word": "decorations",
-            "meaning_ja": "装飾、飾り",
-            "example_en": "The decorations reportedly cost the public millions of reals, sparking severe anger."
+            "word": "valuation",
+            "meaning_ja": "評価額、資産査定",
+            "example_en": "The secondhand sales app Vinted is currently in talks to double its valuation to €16bn."
           },
           {
-            "word": "residents",
-            "meaning_ja": "住民",
-            "example_en": "Local residents and lawmakers strongly criticized the displays for looking like cheap cardboard drawings."
+            "word": "consumers",
+            "meaning_ja": "消費者",
+            "example_en": "High inflation has driven more budget-conscious consumers to buy and sell pre-loved items."
           },
           {
-            "word": "cost",
-            "meaning_ja": "費用がかかる、費用",
-            "example_en": "The decorations reportedly cost the public millions of reals, sparking severe anger."
+            "word": "normalised",
+            "meaning_ja": "正常化された、当たり前になった",
+            "example_en": "Adam Jay, a chief executive at the company, notes that secondhand shopping is becoming fully normalised."
           },
           {
-            "word": "removal",
-            "meaning_ja": "撤去",
-            "example_en": "Mayor Ricardo Nunes admitted he disliked the ornaments and ordered their immediate removal."
+            "word": "revenue",
+            "meaning_ja": "歳入、売上高",
+            "example_en": "The Lithuania-based platform generated €1.1bn in revenue last year while expanding globally."
           },
           {
-            "word": "investigation",
-            "meaning_ja": "調査、捜査",
-            "example_en": "Public prosecutors launched an official investigation into potential overpricing and bid-rigging."
+            "word": "market",
+            "meaning_ja": "市場",
+            "example_en": "Competitors like eBay and Ikea are also making major moves in the booming resale market."
           }
         ],
         "level": "B2",
-        "discussion_starter": "How should cities handle public spending on festive events to avoid public scandals?"
+        "discussion_starter": "How has the normalisation of secondhand shopping changed your own purchasing habits?"
       },
       {
-        "title": "'Minotaur' is a bitter thriller — and a searing portrait of life under Putin",
-        "link": "https://www.npr.org/2026/12/01/nx-s1-6059394/minotaur-andrey-zvyagintsev-review",
-        "source": "NPR Arts & Life",
-        "published": "Tue, 01 Dec 2026 13:34:34 -0500",
-        "headline_ja": "プーチン政権下のロシアを描く苦渋のスリラー映画「ミノタウロス」",
+        "title": "More adults are now ‘ageing solo’. Here’s how three people are doing it",
+        "link": "https://www.theguardian.com/wellness/2026/dec/02/aging-solo-adults",
+        "source": "Guardian Life & Style",
+        "published": "Wed, 02 Dec 2026 17:00:27 GMT",
+        "headline_ja": "独居高齢者の増加：「おひとり様」の高齢期を前向きに生きる3人の事例",
         "en_summary": [
-          "The dramatic thriller Minotaur is directed by the acclaimed Russian filmmaker Andrey Zvyagintsev.",
-          "Set in 2022, the film follows a corporate executive named Gleb dealing with marital betrayal.",
-          "At the same time, Gleb is ordered by the mayor to select employees to fight in Ukraine.",
-          "The story mirrors the Greek myth of the Minotaur by sending fourteen individuals to war.",
-          "Director Zvyagintsev created this bitter social portrait while living in exile due to his opposition to the war.",
-          "The film expands on a classic French adultery story to reflect the harsh reality of modern Russia."
+          "Millions of older adults in the US currently live alone by choice or circumstance.",
+          "Experts explain that ageing solo does not automatically lead to severe loneliness.",
+          "Many individuals intentionally build a chosen family to replace traditional life milestones.",
+          "Geriatrician Dr Stephanie Rogers emphasizes that positive attitudes promote better health outcomes.",
+          "Solo agers often develop strong autonomy and resourcefulness in managing their daily lives.",
+          "Building community connections remains essential to prevent social isolation and related health risks."
         ],
-        "ja_summary": "映画『ミノタウロス』は、高名なロシア人監督アンドレイ・ズビャギンスェフによるドラマチックなスリラー作品である。2022年を舞台に、妻の不倫に悩む企業の経営者グレブを描いている。同時に、彼は市長からウクライナ戦争へ派遣する従業員を選ぶよう命じられる。14人の従業員を戦争に送り出すプロットは、神話のミノタウロスを想起させる。戦争に反対して亡命生活を送る監督が、現代ロシアの過酷な現実を鋭く描写した作品である。",
+        "ja_summary": "米国では選択あるいは状況により、数千万人の高齢者が一人暮らしをしている。専門家によれば、単身での高齢期を迎えることは必ずしも深刻な孤独を意味するわけではない。多くの人々は、従来のライフイベントの代わりに独自の支援ネットワークや絆を意識的に築いている。老年医学の専門家であるステファニー・ロジャース医師は、前向きな姿勢が健康状態の維持に役立つと強調する。おひとり様の高齢者は高い自立心や工夫力を発揮する傾向がある一方で、社会的孤立を防ぐためのコミュニティとのつながりが極めて重要視されている。",
         "vocab": [
           {
-            "word": "director",
-            "meaning_ja": "監督",
-            "example_en": "Director Zvyagintsev created this bitter social portrait while living in exile due to his opposition to the war."
+            "word": "alone",
+            "meaning_ja": "ひとりで",
+            "example_en": "Millions of older adults in the US currently live alone by choice or circumstance."
           },
           {
-            "word": "executive",
-            "meaning_ja": "役員、幹部",
-            "example_en": "Set in 2022, the film follows a corporate executive named Gleb dealing with marital betrayal."
+            "word": "loneliness",
+            "meaning_ja": "孤独感",
+            "example_en": "Experts explain that ageing solo does not automatically lead to severe loneliness."
           },
           {
-            "word": "select",
-            "meaning_ja": "選ぶ",
-            "example_en": "At the same time, Gleb is ordered by the mayor to select employees to fight in Ukraine."
+            "word": "family",
+            "meaning_ja": "家族",
+            "example_en": "Many individuals intentionally build a chosen family to replace traditional life milestones."
           },
           {
-            "word": "war",
-            "meaning_ja": "戦争",
-            "example_en": "The story mirrors the Greek myth of the Minotaur by sending fourteen individuals to war."
+            "word": "autonomy",
+            "meaning_ja": "自律性、自主性",
+            "example_en": "Solo agers often develop strong autonomy and resourcefulness in managing their daily lives."
           },
           {
-            "word": "reality",
-            "meaning_ja": "現実",
-            "example_en": "The film expands on a classic French adultery story to reflect the harsh reality of modern Russia."
+            "word": "isolation",
+            "meaning_ja": "孤立",
+            "example_en": "Building community connections remains essential to prevent social isolation and related health risks."
           }
         ],
         "level": "B2",
-        "discussion_starter": "How can filmmakers effectively use fiction to critique political and social realities?"
+        "discussion_starter": "What proactive steps can people take to build a reliable support network as they age?"
       }
     ],
     "culture": [
       {
-        "title": "Jon Stewart on the AI arms race: ‘Political and societal malpractice’",
-        "link": "https://www.theguardian.com/culture/2026/dec/01/jon-stewart-ai-arms-race",
+        "title": "Grand Theft Auto VI split the American right into moralisers v manosphere – but neither wants women along for the joyride",
+        "link": "https://www.theguardian.com/games/2026/dec/03/grand-theft-auto-vi-has-divided-the-american-right-but-not-on-reactionary-sexual-politics",
         "source": "Guardian Culture",
-        "published": "Tue, 01 Dec 2026 16:49:48 GMT",
-        "headline_ja": "ジョン・スチュワート、AI軍拡競争の不条理とリスクを批判",
+        "published": "Thu, 03 Dec 2026 14:00:16 GMT",
+        "headline_ja": "『グランド・セフト・オート6』をめぐるアメリカ右派の分裂と文化戦争",
         "en_summary": [
-          "Late-night TV host Jon Stewart discussed Nvidia CEO Jensen Huang returning to his post after a turbulent period.",
-          "Huang was previously ousted from Nvidia due to personal scandals and alleged ties to China.",
-          "Public figures argue that Huang is vital for winning the global artificial intelligence race against China.",
-          "Stewart criticized society for ignoring major ethical issues to protect the tech industry leaders.",
-          "He argued that relying heavily on a single chip company based in Taiwan is extremely dangerous.",
-          "Meanwhile, Jimmy Kimmel celebrated a federal court blocking the FCC from penalizing ABC."
+          "The release of Grand Theft Auto VI sparked intense debate across the American political landscape.",
+          "Traditional conservative critics argued that the violent game could encourage bad behavior among young players.",
+          "Meanwhile, alt-right gamers complained that the new release was too woke because of its features.",
+          "These opposing groups became united in their traditional views regarding sexual politics.",
+          "The game even parodied prominent right-wing figures, leading to negative reviews from unhappy users online.",
+          "Despite the controversy, the title continues to generate massive public attention and discussion."
         ],
-        "ja_summary": "深夜番組の司会者ジョン・スチュワートが、不祥事で一度解任されながらもNvidiaのCEOに復帰したジェンセン・フアンについて番組で取り上げた。政治家や著名人らは、中国とのAI開発競争に勝つためにはフアンの存在が不可欠であると主張している。しかしスチュワートは、AI業界のリーダーを守るために倫理的な問題が軽視されている現状を強く批判した。さらに、台湾という地理的に不安定な場所に依存する現在のAIサプライチェーンの脆弱性を指摘した。番組の後半では、ジミー・キンメルがFCCによる不当な圧力を連邦裁判所が阻止した法的勝訴を祝った。",
+        "ja_summary": "『グランド・セフト・オート6』の発売により、アメリカの政治的立場から激しい議論が巻き起こりました。伝統的な保守派の批判者たちは、この暴力的なゲームが若いプレイヤーに悪影響を与える可能性があると主張しました。一方で、一部の過激なゲーマーたちは、ゲーム内の要素がリベラルすぎると不満を漏らしました。これら相反するグループは、性的政治に関する古い価値観において奇妙な一致を見せました。ゲーム内では著名な右派の人物がパロディ化され、不満を持ったユーザーによるオンラインでの低評価につながりました。物議を醸しながらも、この作品は引き続き大きな注目を集め続けています。",
         "vocab": [
           {
-            "word": "turbulent",
-            "meaning_ja": "波乱に満ちた、混乱した",
-            "example_en": "Late-night TV host Jon Stewart discussed Nvidia CEO Jensen Huang returning to his post after a turbulent period."
+            "word": "release",
+            "meaning_ja": "発売、公開",
+            "example_en": "The release of Grand Theft Auto VI sparked intense debate across the American political landscape."
           },
           {
-            "word": "scandals",
-            "meaning_ja": "スキャンダル、不祥事",
-            "example_en": "Huang was previously ousted from Nvidia due to personal scandals and alleged ties to China."
+            "word": "critics",
+            "meaning_ja": "批評家、批判者",
+            "example_en": "Traditional conservative critics argued that the violent game could encourage bad behavior among young players."
           },
           {
-            "word": "vital",
-            "meaning_ja": "不可欠な、極めて重要な",
-            "example_en": "Public figures argue that Huang is vital for winning the global artificial intelligence race against China."
+            "word": "features",
+            "meaning_ja": "特徴、機能",
+            "example_en": "Meanwhile, alt-right gamers complained that the new release was too woke because of its features."
           },
           {
-            "word": "ethical",
-            "meaning_ja": "倫理的な、道徳上の",
-            "example_en": "Stewart criticized society for ignoring major ethical issues to protect the tech industry leaders."
+            "word": "users",
+            "meaning_ja": "利用者、ユーザー",
+            "example_en": "The game even parodied prominent right-wing figures, leading to negative reviews from unhappy users online."
+          },
+          {
+            "word": "attention",
+            "meaning_ja": "注目",
+            "example_en": "Despite the controversy, the title continues to generate massive public attention and discussion."
           }
         ],
         "level": "B2",
-        "discussion_starter": "Do you think the pressure to win the global AI race justifies overlooking personal and ethical controversies in the tech industry?"
+        "discussion_starter": "How do you think popular video games should balance creative freedom with social responsibility?"
       },
       {
-        "title": "'Slopaganda' named Oxford word of the year 2026",
-        "link": "https://www.bbc.co.uk/news/articles/c6rrgeevnw8lo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Entertainment & Arts",
-        "published": "Mon, 30 Nov 2026 22:02:59 GMT",
-        "headline_ja": "オックスフォード大学出版局、2026年のワード・オブ・ザ・イヤーに「スロパガンダ」を選出",
+        "title": "Art Basel Miami 2026: artists confront onset of AI and advanced technology",
+        "link": "https://www.theguardian.com/artanddesign/2026/dec/03/art-basel-miami-ai-technology",
+        "source": "Guardian Culture",
+        "published": "Thu, 03 Dec 2026 11:00:49 GMT",
+        "headline_ja": "アート・バーゼル・マイアミ2026：AIや最先端技術に向き合うアーティストたち",
         "en_summary": [
-          "Oxford University Press selected the term slopaganda as the word of the year for 2026.",
-          "The term combines the words slop and propaganda to describe low-quality AI-generated media.",
-          "This type of content is widely distributed on social media to influence public political views.",
-          "Usage of the word has surged significantly over the past twelve months by academic researchers.",
-          "Unlike traditional deepfakes, slopaganda uses absurd images to provoke deep emotional reactions.",
-          "Other organizations also announced their own words of the year, including human and mogging."
+          "Artists from around the world gathered at Art Basel Miami Beach to showcase tech-focused works.",
+          "Mixed media artist Sarah Meyohas presented an installation piece that explores artificial intelligence.",
+          "Her artwork uses magnetized liquid and whale sounds to create a unique sensory experience.",
+          "The exhibition highlights how advanced technologies are transforming modern society and human habits.",
+          "Galleries are increasingly recognizing the importance of digital art in contemporary culture.",
+          "These creative projects encourage audiences to think deeply about the hidden systems shaping our world."
         ],
-        "ja_summary": "オックスフォード大学出版局は、2026年のワード・オブ・ザ・イヤーに「スロパガンダ」を選出した。この言葉は、生成AIによって作られた低品質なコンテンツを意味する「スロップ」と「プロパガンダ」を組み合わせた造語である。SNS上で広く拡散されるこの手法は、人々の政治的見解や感情に影響を与えることを目的としている。過去1年間にわたって研究者らの間でこの言葉の使用頻度が急激に増加した。従来のディープフェイクとは異なり、不条理な画像を用いて人々の深層心理や感情に直接働きかけるのが特徴である。なお、他の辞書発行元も、今年の言葉として「ヒューマン」や「モギング」などをそれぞれ発表している。",
+        "ja_summary": "アート・バーゼル・マイアミ・ビーチには世界中からアーティストが集まり、テクノロジーに焦点を当てた作品を披露しました。ミクストメディアアーティストのサラ・メヨハスは、人工知能を探索するインスタレーション作品を発表しました。彼女の作品は、磁性液体とクジラの鳴き声を使用して独特の感覚的体験を作り出しています。この展示会は、高度なテクノロジーが現代社会や人間の習慣をどのように変容させているかを浮き彫りにしています。ギャラリー側も、現代文化におけるデジタルアートの重要性をますます認識しています。これらの創造的なプロジェクトは、私たちの世界を形作る隠されたシステムについて深く考えるよう観客に促しています。",
         "vocab": [
           {
-            "word": "selected",
-            "meaning_ja": "選ばれた、選出した",
-            "example_en": "Oxford University Press selected the term slopaganda as the word of the year for 2026."
+            "word": "artists",
+            "meaning_ja": "芸術家、アーティスト",
+            "example_en": "Artists from around the world gathered at Art Basel Miami Beach to showcase tech-focused works."
           },
           {
-            "word": "media",
-            "meaning_ja": "メディア、媒体",
-            "example_en": "The term combines the words slop and propaganda to describe low-quality AI-generated media."
+            "word": "artificial intelligence",
+            "meaning_ja": "人工知能",
+            "example_en": "Mixed media artist Sarah Meyohas presented an installation piece that explores artificial intelligence."
           },
           {
-            "word": "social media",
-            "meaning_ja": "ソーシャルメディア、SNS",
-            "example_en": "This type of content is widely distributed on social media to influence public political views."
+            "word": "experience",
+            "meaning_ja": "経験、体験",
+            "example_en": "Her artwork uses magnetized liquid and whale sounds to create a unique sensory experience."
           },
           {
-            "word": "researchers",
-            "meaning_ja": "研究者",
-            "example_en": "Usage of the word has surged significantly over the past twelve months by academic researchers."
+            "word": "society",
+            "meaning_ja": "社会",
+            "example_en": "The exhibition highlights how advanced technologies are transforming modern society and human habits."
           },
           {
-            "word": "emotional",
-            "meaning_ja": "感情的な、情緒の",
-            "example_en": "Unlike traditional deepfakes, slopaganda uses absurd images to provoke deep emotional reactions."
+            "word": "culture",
+            "meaning_ja": "文化",
+            "example_en": "Galleries are increasingly recognizing the importance of digital art in contemporary culture."
           }
         ],
         "level": "B2",
-        "discussion_starter": "How can social media users effectively protect themselves from being influenced by AI-generated slopaganda?"
+        "discussion_starter": "In what ways can art help society better understand the rapid advancements of AI and technology?"
       }
     ]
   }
