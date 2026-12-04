@@ -1,281 +1,281 @@
 {
-  "date": "2026-12-04",
-  "model": "gemini-3.5-flash-lite",
+  "date": "2026-12-05",
+  "model": "gemini-3.6-flash",
   "categories": {
     "business": [
       {
-        "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-        "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+        "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
+        "link": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
         "source": "BBC Business",
-        "published": "Thu, 03 Dec 2026 21:35:35 GMT",
-        "headline_ja": "ジェンスン・フアン氏、厳しい上院公聴会でAIチップの中国への密輸を認める",
+        "published": "Fri, 04 Dec 2026 14:59:42 GMT",
+        "headline_ja": "11月の米就業者数が予想外に6,000人減少、FRBの金利判断前に不透明感高まる",
         "en_summary": [
-          "Nvidia CEO Jensen Huang faced a fierce three-hour Senate hearing regarding national security concerns.",
-          "Lawmakers accused him of lying and endangering the country after admitting his company's AI chips were likely smuggled into China.",
-          "The hearing also focused heavily on his past affair with Alice Huang, a woman suspected of having links to Chinese intelligence.",
-          "Huang defended himself by stating that customers, rather than Nvidia directly, were responsible for the unauthorized chip transfers.",
-          "Despite his denials of sharing sensitive information, both Republican and Democrats strongly criticized the CEO.",
-          "The intense bipartisan grilling highlighted growing concerns in Washington about technology and geopolitics."
+          "The US economy surprisingly lost 6,000 jobs in November, missing expectations of a gain.",
+          "Even though the unemployment rate dropped to 4%, previous job figures were revised downward.",
+          "Healthcare and manufacturing added staff, while retail and transportation suffered severe cuts.",
+          "Meanwhile, annual wage growth failed to keep pace with high inflation.",
+          "These mixed signals complicate the Federal Reserve's upcoming interest rate decision.",
+          "Officials must carefully weigh ongoing inflation against potential signs of economic weakness."
         ],
-        "ja_summary": "Nvidiaのジェンスン・フアンCEOが上院の公聴会に出席し、同社のAIチップが中国に密輸されていたという見解を示しました。議員らは国家安全保障を脅かしたとして彼を激しく追及しました。公聴会では、中国の諜報機関に関与している疑いのある女性との過去の交際についても繰り返し質問がなされました。フアン氏は、チップの移動は会社ではなく顧客によるものだと主張しました。与野党の議員が共にフアン氏を批判し、ワシントンにおける技術と地政学を巡る懸念の強さが浮き彫りになりました。",
+        "ja_summary": "11月の米雇用統計で非農業部門の就業者数が予想外に6,000人減少した一方、失業率は4.0%に低下しました。過去2ヶ月分の就業者数も7,800人下方修正され、労働市場の先行きに不透明感が広がっています。医療や製造業で雇用が増加した一方、小売や輸送・倉庫業では減少し、賃金の伸び（3.0%）もインフレ率（3.7%）を下回りました。来週の会合で政策金利の引き上げが予想されていた米連邦準備制度理事会（FRB）にとって、今回の複雑なデータはより慎重な判断を迫る材料となりそうです。",
         "vocab": [
           {
-            "word": "hearing",
-            "meaning_ja": "公聴会",
-            "example_en": "Nvidia CEO Jensen Huang faced a fierce three-hour Senate hearing regarding national security concerns."
+            "word": "expectations",
+            "meaning_ja": "予想、期待",
+            "example_en": "The US economy surprisingly lost 6,000 jobs in November, missing expectations of a gain."
           },
           {
-            "word": "accused",
-            "meaning_ja": "非難した",
-            "example_en": "Lawmakers accused him of lying and endangering the country after admitting his company's AI chips were likely smuggled into China."
+            "word": "revised",
+            "meaning_ja": "改定された、修正された",
+            "example_en": "Even though the unemployment rate dropped to 4%, previous job figures were revised downward."
           },
           {
-            "word": "affair",
-            "meaning_ja": "不倫、関係",
-            "example_en": "The hearing also focused heavily on his past affair with Alice Huang, a woman suspected of having links to Chinese intelligence."
+            "word": "pace",
+            "meaning_ja": "ペース、歩調",
+            "example_en": "Meanwhile, annual wage growth failed to keep pace with high inflation."
           },
           {
-            "word": "customers",
-            "meaning_ja": "顧客",
-            "example_en": "Huang defended himself by stating that customers, rather than Nvidia directly, were responsible for the unauthorized chip transfers."
+            "word": "complicate",
+            "meaning_ja": "〜を複雑にする",
+            "example_en": "These mixed signals complicate the Federal Reserve's upcoming interest rate decision."
           },
           {
-            "word": "criticized",
-            "meaning_ja": "批判した",
-            "example_en": "Despite his denials of sharing sensitive information, both Republican and Democrats strongly criticized the CEO."
+            "word": "weigh",
+            "meaning_ja": "〜を慎重に検討する、比較考量する",
+            "example_en": "Officials must carefully weigh ongoing inflation against potential signs of economic weakness."
           }
         ],
         "level": "B2",
-        "discussion_starter": "How should technology companies balance global market expansion with national security regulations?"
+        "discussion_starter": "Do you think the Federal Reserve should pause interest rate hikes when job data shows unexpected weakness?"
       },
       {
-        "title": "Legendary investor Warren Buffett dies",
-        "link": "https://www.npr.org/2026/12/01/nx-s1-1001421/warren-buffett-investor-obituary-berkshire-hathaway",
-        "source": "NPR Business",
-        "published": "Tue, 01 Dec 2026 18:20:45 -0500",
-        "headline_ja": "伝説的投資家ウォーレン・バフェット氏が死去",
+        "title": "Wall Street to launch all-night share trading",
+        "link": "https://www.bbc.co.uk/news/articles/c94gnlype6g8o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business",
+        "published": "Fri, 04 Dec 2026 13:26:00 GMT",
+        "headline_ja": "ウォール街で1日23時間の24時間取引がスタート、海外需要に応じるもリスクを懸念する声",
         "en_summary": [
-          "Legendary investor and philanthropist Warren Buffett passed away at the age of 96.",
-          "He transformed a failing textile business called Berkshire Hathaway into a massive global conglomerate.",
-          "Throughout his long career, he became known as the Oracle of Omaha and one of the world's greatest stock pickers.",
-          "Buffett famously avoided complex financial instruments and focused on buying shares of well-managed businesses at fair prices.",
-          "He maintained a modest lifestyle and pledged to give away the vast majority of his fortune before dying.",
-          "His simple investment philosophy and folksy wisdom have left a lasting impact on generations of followers."
+          "Five major US stock exchanges are expanding share trading to 23 hours a day, five days a week.",
+          "Exchange leaders hope the new hours will meet global demand and improve market liquidity.",
+          "The extended schedule allows international investors to trade American equities during their normal working hours.",
+          "However, analysts warn that trading outside regular sessions involves risks like thinner liquidity.",
+          "Without natural pauses, investors might make hasty investment decisions that they later regret.",
+          "Some experts also note that longer trading hours could make managing risk more difficult for individual traders."
         ],
-        "ja_summary": "「オマハの賢人」として知られる伝説的投資家ウォーレン・バフェット氏が96歳で死去しました。彼は業績不振だった繊維会社バークシャー・ハサウェイを世界的な巨大複合企業へと成長させました。複雑な金融商品を避け、優れた経営を持つ企業の株式を適正価格で買うという独自の投資哲学を貫きました。生前には財産の大部分を寄付する意向を示し、質素な生活を維持しました。彼の明快な投資哲学と親しみやすい人柄は、多くのフォロワーに多大な影響を与え続けました。",
+        "ja_summary": "米ナスダックを含む5つの主要株式取引所が、週5日・1日23時間の長時間取引を開始します。取引所側は、海外投資家の需要に応え市場の流動性を高めると期待しており、国外の投資家も自国の営業時間内に米国株を取引できるようになります。一方で専門家は、通常の取引時間外は取引参加者が減って適正な株価算出が難しくなるリスクを指摘しています。また、思考の時間が減ることで衝動的な投資判断を招く恐れや、リスク管理が困難になることへの懸念も示されています。",
         "vocab": [
           {
-            "word": "investor",
-            "meaning_ja": "投資家",
-            "example_en": "Legendary investor and philanthropist Warren Buffett passed away at the age of 96."
+            "word": "expanding",
+            "meaning_ja": "拡大している、拡張している",
+            "example_en": "Five major US stock exchanges are expanding share trading to 23 hours a day, five days a week."
           },
           {
-            "word": "business",
-            "meaning_ja": "ビジネス、企業",
-            "example_en": "He transformed a failing textile business called Berkshire Hathaway into a massive global conglomerate."
+            "word": "liquidity",
+            "meaning_ja": "流動性",
+            "example_en": "Exchange leaders hope the new hours will meet global demand and improve market liquidity."
           },
           {
-            "word": "career",
-            "meaning_ja": "キャリア、経歴",
-            "example_en": "Throughout his long career, he became known as the Oracle of Omaha and one of the world's greatest stock pickers."
+            "word": "equities",
+            "meaning_ja": "株式",
+            "example_en": "The extended schedule allows international investors to trade American equities during their normal working hours."
           },
           {
-            "word": "prices",
-            "meaning_ja": "価格",
-            "example_en": "Buffett famously avoided complex financial instruments and focused on buying shares of well-managed businesses at fair prices."
+            "word": "regular",
+            "meaning_ja": "通常の、正規の",
+            "example_en": "However, analysts warn that trading outside regular sessions involves risks like thinner liquidity."
           },
           {
-            "word": "philosophy",
-            "meaning_ja": "哲学、考え方",
-            "example_en": "His simple investment philosophy and folksy wisdom have left a lasting impact on generations of followers."
+            "word": "hasty",
+            "meaning_ja": "早まった、軽率な",
+            "example_en": "Without natural pauses, investors might make hasty investment decisions that they later regret."
           }
         ],
-        "level": "B1",
-        "discussion_starter": "What key lessons from Warren Buffett's investment philosophy can modern investors apply today?"
+        "level": "B2",
+        "discussion_starter": "Would round-the-clock stock trading be beneficial for everyday individual investors, or does it create unnecessary risks?"
       }
     ],
     "lifestyle": [
       {
-        "title": "Vinted ‘in talks to double valuation to €16bn’ as secondhand sales boom",
-        "link": "https://www.theguardian.com/business/2026/dec/03/vinted-app-valuation-fundraising-ebay-facebook-marketplace",
+        "title": "‘The doctor basically told me I was lying’: 11 women with autoimmune conditions on being misdiagnosed",
+        "link": "https://www.theguardian.com/wellness/2026/dec/04/women-autoimmune-conditions-misdiagnoses",
         "source": "Guardian Life & Style",
-        "published": "Thu, 03 Dec 2026 12:43:21 GMT",
-        "headline_ja": "ヴィントッド、二次流通市場の急成長により評価額が160億ユーロへ倍増を目指す交渉中",
+        "published": "Fri, 04 Dec 2026 17:00:02 GMT",
+        "headline_ja": "自己免疫疾患の女性患者は誤診される確率が著しく高いとの研究結果",
         "en_summary": [
-          "The secondhand sales app Vinted is currently in talks to double its valuation to €16bn.",
-          "High inflation has driven more budget-conscious consumers to buy and sell pre-loved items.",
-          "Adam Jay, a chief executive at the company, notes that secondhand shopping is becoming fully normalised.",
-          "The Lithuania-based platform generated €1.1bn in revenue last year while expanding globally.",
-          "Competitors like eBay and Ikea are also making major moves in the booming resale market.",
-          "Vinted aims to maintain its impressive growth as online retail trends continue to evolve."
+          "Women with autoimmune diseases are far more likely to face misdiagnosis than men.",
+          "A recent study shows women are 74% more likely to be told their symptoms are psychosomatic.",
+          "Additionally, doctors often misdiagnose physical issues in women as psychiatric problems.",
+          "In the US, about 15 million people suffer from these conditions, with women affected twice as often.",
+          "Readers shared stories of struggling for years before receiving proper blood tests and a correct diagnosis.",
+          "These medical delays cause significant loss of productivity and severe emotional distress for many patients."
         ],
-        "ja_summary": "中古品販売アプリのヴィントッドが、評価額を160億ユーロへと倍増させるための資金調達交渉を進めている。高インフレの影響で家計のやり繰りが厳しくなる中、予算を抑えたい消費者の間で中古品の売買が急増している。同社の幹部であるアダム・ジェイ氏は、リユース文化が日常の当たり前の選択肢として定着しつつあると指摘する。リトアニア発祥の同社は昨年11億ユーロの売上高を記録し、海外展開も進めながら急速に規模を拡大している。イーベイやイケアといった競合企業もこの活況な二次流通市場に参入しており、業界全体の成長が注目されている。",
+        "ja_summary": "自己免疫疾患を持つ女性は、男性よりも誤診される確率がはるかに高いことが最新の研究で示されました。女性患者は症状が心身症（ストレス等に起因するもの）だと診断される確率が74%高く、精神疾患と誤認されるケースも多く存在します。米国では約1500万人が自己免疫疾患を抱えており、女性の発症率は男性の2倍に上ります。体験談を寄せた女性たちは、適切な検査を受けられないまま何年も苦しみ、仕事や生活に大きな悪影響を受けたと明かしています。",
         "vocab": [
           {
-            "word": "valuation",
-            "meaning_ja": "評価額、資産査定",
-            "example_en": "The secondhand sales app Vinted is currently in talks to double its valuation to €16bn."
+            "word": "misdiagnosis",
+            "meaning_ja": "誤診",
+            "example_en": "Women with autoimmune diseases are far more likely to face misdiagnosis than men."
           },
           {
-            "word": "consumers",
-            "meaning_ja": "消費者",
-            "example_en": "High inflation has driven more budget-conscious consumers to buy and sell pre-loved items."
+            "word": "psychosomatic",
+            "meaning_ja": "心身症の、精神的要因による",
+            "example_en": "A recent study shows women are 74% more likely to be told their symptoms are psychosomatic."
           },
           {
-            "word": "normalised",
-            "meaning_ja": "正常化された、当たり前になった",
-            "example_en": "Adam Jay, a chief executive at the company, notes that secondhand shopping is becoming fully normalised."
+            "word": "psychiatric",
+            "meaning_ja": "精神医学の、精神疾患の",
+            "example_en": "Additionally, doctors often misdiagnose physical issues in women as psychiatric problems."
           },
           {
-            "word": "revenue",
-            "meaning_ja": "歳入、売上高",
-            "example_en": "The Lithuania-based platform generated €1.1bn in revenue last year while expanding globally."
+            "word": "diagnosis",
+            "meaning_ja": "診断",
+            "example_en": "Readers shared stories of struggling for years before receiving proper blood tests and a correct diagnosis."
           },
           {
-            "word": "market",
-            "meaning_ja": "市場",
-            "example_en": "Competitors like eBay and Ikea are also making major moves in the booming resale market."
+            "word": "productivity",
+            "meaning_ja": "生産性",
+            "example_en": "These medical delays cause significant loss of productivity and severe emotional distress for many patients."
           }
         ],
         "level": "B2",
-        "discussion_starter": "How has the normalisation of secondhand shopping changed your own purchasing habits?"
+        "discussion_starter": "How can healthcare systems better ensure that patients' reported symptoms are taken seriously regardless of gender?"
       },
       {
-        "title": "More adults are now ‘ageing solo’. Here’s how three people are doing it",
-        "link": "https://www.theguardian.com/wellness/2026/dec/02/aging-solo-adults",
-        "source": "Guardian Life & Style",
-        "published": "Wed, 02 Dec 2026 17:00:27 GMT",
-        "headline_ja": "独居高齢者の増加：「おひとり様」の高齢期を前向きに生きる3人の事例",
+        "title": "Ready to find a new life purpose? Here's a tool to map your next chapter",
+        "link": "https://www.npr.org/2026/12/03/nx-s1-5996690/life-purpose-find-goals-midlife",
+        "source": "NPR Arts & Life",
+        "published": "Thu, 03 Dec 2026 07:01:00 -0500",
+        "headline_ja": "人生の新たな「生きがい」を見つけるための思考法とツール",
         "en_summary": [
-          "Millions of older adults in the US currently live alone by choice or circumstance.",
-          "Experts explain that ageing solo does not automatically lead to severe loneliness.",
-          "Many individuals intentionally build a chosen family to replace traditional life milestones.",
-          "Geriatrician Dr Stephanie Rogers emphasizes that positive attitudes promote better health outcomes.",
-          "Solo agers often develop strong autonomy and resourcefulness in managing their daily lives.",
-          "Building community connections remains essential to prevent social isolation and related health risks."
+          "Many people in midlife hesitate to explore new directions after years in one career.",
+          "Educator Dave Evans emphasizes that individuals have many potential paths throughout their lives.",
+          "Research shows that having a clear purpose can reduce the risk of cognitive decline.",
+          "Experts explain that finding meaning does not require grand accomplishments like winning major prizes.",
+          "Individuals can start by identifying their personal strengths and applying them to new activities.",
+          "Specialized tools can help people map out different possibilities for their next life chapter."
         ],
-        "ja_summary": "米国では選択あるいは状況により、数千万人の高齢者が一人暮らしをしている。専門家によれば、単身での高齢期を迎えることは必ずしも深刻な孤独を意味するわけではない。多くの人々は、従来のライフイベントの代わりに独自の支援ネットワークや絆を意識的に築いている。老年医学の専門家であるステファニー・ロジャース医師は、前向きな姿勢が健康状態の維持に役立つと強調する。おひとり様の高齢者は高い自立心や工夫力を発揮する傾向がある一方で、社会的孤立を防ぐためのコミュニティとのつながりが極めて重要視されている。",
+        "ja_summary": "中年期を迎えた人の多くは、長年のキャリアや家庭に投資してきた後に新しい方向に踏み出すことを躊躇しがちです。しかし専門家のデイブ・エヴァンス氏は、人間には単一の道だけでなく無数の可能性が存在すると指摘します。生きがいや目的意識を持つことは、睡眠の質を高め認知機能低下のリスクを減らすなど健康にも好影響を与えます。生きがいは偉大な達成である必要はなく、自分の強みを活かした新しい活動を試すことで見つけられます。",
         "vocab": [
           {
-            "word": "alone",
-            "meaning_ja": "ひとりで",
-            "example_en": "Millions of older adults in the US currently live alone by choice or circumstance."
+            "word": "hesitate",
+            "meaning_ja": "ためらう、躊躇する",
+            "example_en": "Many people in midlife hesitate to explore new directions after years in one career."
           },
           {
-            "word": "loneliness",
-            "meaning_ja": "孤独感",
-            "example_en": "Experts explain that ageing solo does not automatically lead to severe loneliness."
+            "word": "potential",
+            "meaning_ja": "潜在的な、可能性のある",
+            "example_en": "Educator Dave Evans emphasizes that individuals have many potential paths throughout their lives."
           },
           {
-            "word": "family",
-            "meaning_ja": "家族",
-            "example_en": "Many individuals intentionally build a chosen family to replace traditional life milestones."
+            "word": "cognitive",
+            "meaning_ja": "認知の",
+            "example_en": "Research shows that having a clear purpose can reduce the risk of cognitive decline."
           },
           {
-            "word": "autonomy",
-            "meaning_ja": "自律性、自主性",
-            "example_en": "Solo agers often develop strong autonomy and resourcefulness in managing their daily lives."
+            "word": "accomplishment",
+            "meaning_ja": "成し遂げたこと、実績",
+            "example_en": "Experts explain that finding meaning does not require grand accomplishments like winning major prizes."
           },
           {
-            "word": "isolation",
-            "meaning_ja": "孤立",
-            "example_en": "Building community connections remains essential to prevent social isolation and related health risks."
+            "word": "possibilities",
+            "meaning_ja": "可能性、選択肢",
+            "example_en": "Specialized tools can help people map out different possibilities for their next life chapter."
           }
         ],
         "level": "B2",
-        "discussion_starter": "What proactive steps can people take to build a reliable support network as they age?"
+        "discussion_starter": "What steps or tools would you use if you wanted to discover a new passion mid-career?"
       }
     ],
     "culture": [
       {
-        "title": "Grand Theft Auto VI split the American right into moralisers v manosphere – but neither wants women along for the joyride",
-        "link": "https://www.theguardian.com/games/2026/dec/03/grand-theft-auto-vi-has-divided-the-american-right-but-not-on-reactionary-sexual-politics",
+        "title": "Jimmy Kimmel on Jensen Huang’s Senate hearing: ‘such a bumbling performance’",
+        "link": "https://www.theguardian.com/culture/2026/dec/04/late-night-roundup-jimmy-kimmel-jensen-huang-senate-hearing",
         "source": "Guardian Culture",
-        "published": "Thu, 03 Dec 2026 14:00:16 GMT",
-        "headline_ja": "『グランド・セフト・オート6』をめぐるアメリカ右派の分裂と文化戦争",
+        "published": "Fri, 04 Dec 2026 14:14:52 GMT",
+        "headline_ja": "米上院公聴会でのエヌビディアCEOの「見苦しい答弁」、深夜トーク番組の格好の的に",
         "en_summary": [
-          "The release of Grand Theft Auto VI sparked intense debate across the American political landscape.",
-          "Traditional conservative critics argued that the violent game could encourage bad behavior among young players.",
-          "Meanwhile, alt-right gamers complained that the new release was too woke because of its features.",
-          "These opposing groups became united in their traditional views regarding sexual politics.",
-          "The game even parodied prominent right-wing figures, leading to negative reviews from unhappy users online.",
-          "Despite the controversy, the title continues to generate massive public attention and discussion."
+          "Late-night TV hosts mocked Nvidia CEO Jensen Huang after his difficult testimony before a US Senate committee.",
+          "Lawmakers from both major political parties questioned him about his relationship with an alleged Chinese spy.",
+          "Senators expressed serious concerns about whether Nvidia's technology sales could threaten national security.",
+          "During the long hearing, Huang gave evasive answers and repeatedly claimed that he could not remember key details.",
+          "He also defended a $25 million donation to a White House project, denying that he tried to win political favor.",
+          "This rare display of political unity leaves the technology executive facing intense public scrutiny."
         ],
-        "ja_summary": "『グランド・セフト・オート6』の発売により、アメリカの政治的立場から激しい議論が巻き起こりました。伝統的な保守派の批判者たちは、この暴力的なゲームが若いプレイヤーに悪影響を与える可能性があると主張しました。一方で、一部の過激なゲーマーたちは、ゲーム内の要素がリベラルすぎると不満を漏らしました。これら相反するグループは、性的政治に関する古い価値観において奇妙な一致を見せました。ゲーム内では著名な右派の人物がパロディ化され、不満を持ったユーザーによるオンラインでの低評価につながりました。物議を醸しながらも、この作品は引き続き大きな注目を集め続けています。",
+        "ja_summary": "米上院銀行委員会の公聴会に出席したエヌビディアのジェンセン・ファンCEOに対し、深夜トーク番組の司会者たちが皮肉を交えて報じました。与野党の議員らは、中国のスパイとされる人物との関係や同社の取引が米国の安全保障を脅かしていないか追及しました。公聴会中、ファン氏は質問に対して回避的な答弁を繰り返し、不用意な姿勢が批判を浴びました。また、ホワイトハウスのボールルーム建設への2,500万ドルの寄付についても質疑が及びました。与野党が一致して経営者を激しく追及する珍しい事態となり、今後の同社への影響が注目されています。",
         "vocab": [
           {
-            "word": "release",
-            "meaning_ja": "発売、公開",
-            "example_en": "The release of Grand Theft Auto VI sparked intense debate across the American political landscape."
+            "word": "mock",
+            "meaning_ja": "〜をからかう、嘲笑する",
+            "example_en": "Late-night TV hosts mocked Nvidia CEO Jensen Huang after his difficult testimony before a US Senate committee."
           },
           {
-            "word": "critics",
-            "meaning_ja": "批評家、批判者",
-            "example_en": "Traditional conservative critics argued that the violent game could encourage bad behavior among young players."
+            "word": "testimony",
+            "meaning_ja": "証言、公聴会での答弁",
+            "example_en": "Late-night TV hosts mocked Nvidia CEO Jensen Huang after his difficult testimony before a US Senate committee."
           },
           {
-            "word": "features",
-            "meaning_ja": "特徴、機能",
-            "example_en": "Meanwhile, alt-right gamers complained that the new release was too woke because of its features."
+            "word": "alleged",
+            "meaning_ja": "〜とされる、疑われている",
+            "example_en": "Lawmakers from both major political parties questioned him about his relationship with an alleged Chinese spy."
           },
           {
-            "word": "users",
-            "meaning_ja": "利用者、ユーザー",
-            "example_en": "The game even parodied prominent right-wing figures, leading to negative reviews from unhappy users online."
+            "word": "evasive",
+            "meaning_ja": "回避的な、言い逃れをする",
+            "example_en": "During the long hearing, Huang gave evasive answers and repeatedly claimed that he could not remember key details."
           },
           {
-            "word": "attention",
-            "meaning_ja": "注目",
-            "example_en": "Despite the controversy, the title continues to generate massive public attention and discussion."
+            "word": "scrutiny",
+            "meaning_ja": "精査、厳しい監視・批評",
+            "example_en": "This rare display of political unity leaves the technology executive facing intense public scrutiny."
           }
         ],
         "level": "B2",
-        "discussion_starter": "How do you think popular video games should balance creative freedom with social responsibility?"
+        "discussion_starter": "How should top corporate executives handle high-profile political hearings when security concerns are raised?"
       },
       {
-        "title": "Art Basel Miami 2026: artists confront onset of AI and advanced technology",
-        "link": "https://www.theguardian.com/artanddesign/2026/dec/03/art-basel-miami-ai-technology",
-        "source": "Guardian Culture",
-        "published": "Thu, 03 Dec 2026 11:00:49 GMT",
-        "headline_ja": "アート・バーゼル・マイアミ2026：AIや最先端技術に向き合うアーティストたち",
+        "title": "BBC boss warns of 'real jeopardy' for UK media as licence fee decision looms",
+        "link": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Entertainment & Arts",
+        "published": "Fri, 04 Dec 2026 12:00:42 GMT",
+        "headline_ja": "受信料制度の改革論争が激化、BBCトップが英国メディアの「真の危機」を警告",
         "en_summary": [
-          "Artists from around the world gathered at Art Basel Miami Beach to showcase tech-focused works.",
-          "Mixed media artist Sarah Meyohas presented an installation piece that explores artificial intelligence.",
-          "Her artwork uses magnetized liquid and whale sounds to create a unique sensory experience.",
-          "The exhibition highlights how advanced technologies are transforming modern society and human habits.",
-          "Galleries are increasingly recognizing the importance of digital art in contemporary culture.",
-          "These creative projects encourage audiences to think deeply about the hidden systems shaping our world."
+          "The BBC director general warned that British media faces a critical moment due to competition from foreign tech giants.",
+          "The UK government is currently deciding how to reform the £180 annual TV licence fee as viewer habits shift toward online streaming.",
+          "Declining licence fee revenues have forced officials to explore alternative funding models for the public broadcaster.",
+          "One proposal involves placing an extra levy on streaming subscriptions, though this idea has met strong opposition.",
+          "The US State Department expressed concern over potential taxes that could unfairly affect American media companies.",
+          "While Downing Street stated no final decision has been made, experts warn that failing to update funding could lead to long-term decline."
         ],
-        "ja_summary": "アート・バーゼル・マイアミ・ビーチには世界中からアーティストが集まり、テクノロジーに焦点を当てた作品を披露しました。ミクストメディアアーティストのサラ・メヨハスは、人工知能を探索するインスタレーション作品を発表しました。彼女の作品は、磁性液体とクジラの鳴き声を使用して独特の感覚的体験を作り出しています。この展示会は、高度なテクノロジーが現代社会や人間の習慣をどのように変容させているかを浮き彫りにしています。ギャラリー側も、現代文化におけるデジタルアートの重要性をますます認識しています。これらの創造的なプロジェクトは、私たちの世界を形作る隠されたシステムについて深く考えるよう観客に促しています。",
+        "ja_summary": "BBCのトップは、米中のIT大手との競合が激化する中、英国メディアが真の危機に直面していると警告しました。英国政府は、配信サービスの普及に伴い支払者が減少している年間180ポンドのテレビ受信料制度の改革を検討しています。案の中には、動画配信サービスの加入者に新たな上乗せ徴収金を課す構想もありますが、強い反対運動が起きています。また、米国国務省も自国企業への不利な措置になり得るとして懸念を示しました。政府は未だ決定を下していませんが、資金調達モデルの刷新が見送られれば公共放送の衰退につながると危惧されています。",
         "vocab": [
           {
-            "word": "artists",
-            "meaning_ja": "芸術家、アーティスト",
-            "example_en": "Artists from around the world gathered at Art Basel Miami Beach to showcase tech-focused works."
+            "word": "critical",
+            "meaning_ja": "危機的な、重大な",
+            "example_en": "The BBC director general warned that British media faces a critical moment due to competition from foreign tech giants."
           },
           {
-            "word": "artificial intelligence",
-            "meaning_ja": "人工知能",
-            "example_en": "Mixed media artist Sarah Meyohas presented an installation piece that explores artificial intelligence."
+            "word": "reform",
+            "meaning_ja": "〜を改革する、刷新する",
+            "example_en": "The UK government is currently deciding how to reform the £180 annual TV licence fee as viewer habits shift toward online streaming."
           },
           {
-            "word": "experience",
-            "meaning_ja": "経験、体験",
-            "example_en": "Her artwork uses magnetized liquid and whale sounds to create a unique sensory experience."
+            "word": "revenue",
+            "meaning_ja": "歳入、収益",
+            "example_en": "Declining licence fee revenues have forced officials to explore alternative funding models for the public broadcaster."
           },
           {
-            "word": "society",
-            "meaning_ja": "社会",
-            "example_en": "The exhibition highlights how advanced technologies are transforming modern society and human habits."
+            "word": "levy",
+            "meaning_ja": "徴収金、課税",
+            "example_en": "One proposal involves placing an extra levy on streaming subscriptions, though this idea has met strong opposition."
           },
           {
-            "word": "culture",
-            "meaning_ja": "文化",
-            "example_en": "Galleries are increasingly recognizing the importance of digital art in contemporary culture."
+            "word": "decline",
+            "meaning_ja": "衰退、減少",
+            "example_en": "While Downing Street stated no final decision has been made, experts warn that failing to update funding could lead to long-term decline."
           }
         ],
         "level": "B2",
-        "discussion_starter": "In what ways can art help society better understand the rapid advancements of AI and technology?"
+        "discussion_starter": "Do you think public broadcasters should be funded by traditional licence fees or general taxes in the era of streaming services?"
       }
     ]
   }
