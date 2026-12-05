@@ -1,281 +1,276 @@
 {
-  "date": "2026-12-05",
-  "model": "gemini-3.6-flash",
+  "date": "2026-12-06",
+  "model": "gemini-3.8-flash",
   "categories": {
     "business": [
       {
-        "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
-        "link": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Business",
-        "published": "Fri, 04 Dec 2026 14:59:42 GMT",
-        "headline_ja": "11月の米就業者数が予想外に6,000人減少、FRBの金利判断前に不透明感高まる",
+        "title": "What we learned from Nvidia CEO Jensen Huang's Senate testimony",
+        "link": "https://www.npr.org/2026/12/03/nx-s1-6062183/takeaways-nvidia-jensen-huang-senate-testimony",
+        "source": "NPR Business",
+        "published": "Thu, 03 Dec 2026 14:17:02 -0500",
+        "headline_ja": "エヌビディアCEOが米上院公聴会で証言、先端半導体の中国密輸を初承認",
         "en_summary": [
-          "The US economy surprisingly lost 6,000 jobs in November, missing expectations of a gain.",
-          "Even though the unemployment rate dropped to 4%, previous job figures were revised downward.",
-          "Healthcare and manufacturing added staff, while retail and transportation suffered severe cuts.",
-          "Meanwhile, annual wage growth failed to keep pace with high inflation.",
-          "These mixed signals complicate the Federal Reserve's upcoming interest rate decision.",
-          "Officials must carefully weigh ongoing inflation against potential signs of economic weakness."
+          "Nvidia Chief Executive Jensen Huang appeared before a United States Senate committee on Thursday.",
+          "Lawmakers questioned his leadership and raised serious national security concerns regarding the company.",
+          "Huang publicly admitted for the first time that computers carrying advanced AI chips were smuggled into China.",
+          "Senators also probed his past affair with an executive whose firm is suspected of diverting chips.",
+          "Huang argued that Nvidia obeys export regulations but cannot fully track its entire supply chain.",
+          "Frustrated senators now plan to subpoena the company board and the commerce secretary for further answers."
         ],
-        "ja_summary": "11月の米雇用統計で非農業部門の就業者数が予想外に6,000人減少した一方、失業率は4.0%に低下しました。過去2ヶ月分の就業者数も7,800人下方修正され、労働市場の先行きに不透明感が広がっています。医療や製造業で雇用が増加した一方、小売や輸送・倉庫業では減少し、賃金の伸び（3.0%）もインフレ率（3.7%）を下回りました。来週の会合で政策金利の引き上げが予想されていた米連邦準備制度理事会（FRB）にとって、今回の複雑なデータはより慎重な判断を迫る材料となりそうです。",
+        "ja_summary": "米エヌビディアのジェンスン・フアンCEOが上院銀行委員会の公聴会で証言しました。フアン氏は、同社の先端AI半導体を搭載したコンピューターが中国へ密輸されている事実を公の場で初めて認めました。公聴会では、中国情報機関との関連が疑われる顧客企業の女性幹部との過去の交際や、同社の安全保障上のリスクに対する認識不足について与野党議員から厳しい追及を受けました。フアン氏は輸出規制を遵守しているものの、流通網全体を完全に追跡することは困難だと釈明しました。議員らは同社取締役会や商務長官の召喚を求める方針を示しています。(271字)",
         "vocab": [
           {
-            "word": "expectations",
-            "meaning_ja": "予想、期待",
-            "example_en": "The US economy surprisingly lost 6,000 jobs in November, missing expectations of a gain."
+            "word": "executive",
+            "meaning_ja": "幹部、役員、重役",
+            "example_en": "Nvidia Chief Executive Jensen Huang appeared before a United States Senate committee on Thursday."
           },
           {
-            "word": "revised",
-            "meaning_ja": "改定された、修正された",
-            "example_en": "Even though the unemployment rate dropped to 4%, previous job figures were revised downward."
+            "word": "smuggle",
+            "meaning_ja": "密輸する",
+            "example_en": "Huang publicly admitted for the first time that computers carrying advanced AI chips were smuggled into China."
           },
           {
-            "word": "pace",
-            "meaning_ja": "ペース、歩調",
-            "example_en": "Meanwhile, annual wage growth failed to keep pace with high inflation."
+            "word": "divert",
+            "meaning_ja": "不正に流用する、迂回させる",
+            "example_en": "Senators also probed his past affair with an executive whose firm is suspected of diverting chips."
           },
           {
-            "word": "complicate",
-            "meaning_ja": "〜を複雑にする",
-            "example_en": "These mixed signals complicate the Federal Reserve's upcoming interest rate decision."
+            "word": "supply chain",
+            "meaning_ja": "供給網、サプライチェーン",
+            "example_en": "Huang argued that Nvidia obeys export regulations but cannot fully track its entire supply chain."
           },
           {
-            "word": "weigh",
-            "meaning_ja": "〜を慎重に検討する、比較考量する",
-            "example_en": "Officials must carefully weigh ongoing inflation against potential signs of economic weakness."
+            "word": "subpoena",
+            "meaning_ja": "〜を（召喚状で）召喚する",
+            "example_en": "Frustrated senators now plan to subpoena the company board and the commerce secretary for further answers."
           }
         ],
         "level": "B2",
-        "discussion_starter": "Do you think the Federal Reserve should pause interest rate hikes when job data shows unexpected weakness?"
+        "discussion_starter": "How far should technology manufacturers be held legally responsible if their products are illegally resold through third parties?"
       },
       {
-        "title": "Wall Street to launch all-night share trading",
-        "link": "https://www.bbc.co.uk/news/articles/c94gnlype6g8o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Business",
-        "published": "Fri, 04 Dec 2026 13:26:00 GMT",
-        "headline_ja": "ウォール街で1日23時間の24時間取引がスタート、海外需要に応じるもリスクを懸念する声",
+        "title": "China’s electric vehicle price war is coming to Britain, Geely boss says",
+        "link": "https://www.theguardian.com/business/2026/dec/05/china-electric-vehicle-price-war-coming-to-uk-geely-boss-says",
+        "source": "Guardian Business",
+        "published": "Sat, 05 Dec 2026 11:00:24 GMT",
+        "headline_ja": "中国EVの激しい価格競争が英国へ波及か、吉利幹部が指摘",
         "en_summary": [
-          "Five major US stock exchanges are expanding share trading to 23 hours a day, five days a week.",
-          "Exchange leaders hope the new hours will meet global demand and improve market liquidity.",
-          "The extended schedule allows international investors to trade American equities during their normal working hours.",
-          "However, analysts warn that trading outside regular sessions involves risks like thinner liquidity.",
-          "Without natural pauses, investors might make hasty investment decisions that they later regret.",
-          "Some experts also note that longer trading hours could make managing risk more difficult for individual traders."
+          "Chinese electric vehicle makers may soon export their aggressive price war to the British market.",
+          "The head of Geely UK stated that newer entrants will likely reduce prices to hit sales targets.",
+          "Britain remains highly attractive because it boasts high consumer wealth and has not set steep tariffs.",
+          "In the third quarter of 2026, Chinese brands accounted for 22 percent of all new British car sales.",
+          "However, some rival Chinese executives insist price cuts would ruin vehicle resale values under UK finance models.",
+          "Consumers may benefit from cheaper advanced cars, while existing domestic manufacturers view the competition with trepidation."
         ],
-        "ja_summary": "米ナスダックを含む5つの主要株式取引所が、週5日・1日23時間の長時間取引を開始します。取引所側は、海外投資家の需要に応え市場の流動性を高めると期待しており、国外の投資家も自国の営業時間内に米国株を取引できるようになります。一方で専門家は、通常の取引時間外は取引参加者が減って適正な株価算出が難しくなるリスクを指摘しています。また、思考の時間が減ることで衝動的な投資判断を招く恐れや、リスク管理が困難になることへの懸念も示されています。",
+        "ja_summary": "中国EV大手の吉利汽車（ジーリー）の英国トップは、国内市場での過酷な価格競争が英国にも波及する可能性があるとの見方を示しました。英国は富裕な市場であり、米国やEUのような高関税を課していないため、工場での過剰生産能力を抱える中国メーカーにとって魅力的な輸出先となっています。2026年第3四半期には英国の新車販売の22%を中国勢が占めました。低価格化は消費者にとって利点となる一方、英国では車の残存価値が重視されるリース契約が主流であるため、値引き競争の波及に否定的な中国メーカー幹部も存在します。(265字)",
         "vocab": [
           {
-            "word": "expanding",
-            "meaning_ja": "拡大している、拡張している",
-            "example_en": "Five major US stock exchanges are expanding share trading to 23 hours a day, five days a week."
+            "word": "aggressive",
+            "meaning_ja": "攻撃的な、強気の",
+            "example_en": "Chinese electric vehicle makers may soon export their aggressive price war to the British market."
           },
           {
-            "word": "liquidity",
-            "meaning_ja": "流動性",
-            "example_en": "Exchange leaders hope the new hours will meet global demand and improve market liquidity."
+            "word": "entrant",
+            "meaning_ja": "新規参入者、参入企業",
+            "example_en": "The head of Geely UK stated that newer entrants will likely reduce prices to hit sales targets."
           },
           {
-            "word": "equities",
-            "meaning_ja": "株式",
-            "example_en": "The extended schedule allows international investors to trade American equities during their normal working hours."
+            "word": "tariff",
+            "meaning_ja": "関税",
+            "example_en": "Britain remains highly attractive because it boasts high consumer wealth and has not set steep tariffs."
           },
           {
-            "word": "regular",
-            "meaning_ja": "通常の、正規の",
-            "example_en": "However, analysts warn that trading outside regular sessions involves risks like thinner liquidity."
+            "word": "resale value",
+            "meaning_ja": "再販価値、下取り価格",
+            "example_en": "However, some rival Chinese executives insist price cuts would ruin vehicle resale values under UK finance models."
           },
           {
-            "word": "hasty",
-            "meaning_ja": "早まった、軽率な",
-            "example_en": "Without natural pauses, investors might make hasty investment decisions that they later regret."
+            "word": "trepidation",
+            "meaning_ja": "不安、恐怖",
+            "example_en": "Consumers may benefit from cheaper advanced cars, while existing domestic manufacturers view the competition with trepidation."
           }
         ],
         "level": "B2",
-        "discussion_starter": "Would round-the-clock stock trading be beneficial for everyday individual investors, or does it create unnecessary risks?"
+        "discussion_starter": "Do you think Western nations should introduce strict tariffs to protect local carmakers from cheaper Chinese electric vehicles?"
       }
     ],
     "lifestyle": [
       {
-        "title": "‘The doctor basically told me I was lying’: 11 women with autoimmune conditions on being misdiagnosed",
-        "link": "https://www.theguardian.com/wellness/2026/dec/04/women-autoimmune-conditions-misdiagnoses",
-        "source": "Guardian Life & Style",
-        "published": "Fri, 04 Dec 2026 17:00:02 GMT",
-        "headline_ja": "自己免疫疾患の女性患者は誤診される確率が著しく高いとの研究結果",
+        "title": "A Zimbabwean writer won a prestigious literary award, then came the AI allegations",
+        "link": "https://www.npr.org/2026/12/05/nx-s1-6059422/zimbabwe-writer-literary-awards-ai-allegations-caine-atlantic",
+        "source": "NPR Arts & Life",
+        "published": "Sat, 05 Dec 2026 07:00:00 -0500",
+        "headline_ja": "ジンバブエ人作家の文学賞受賞にAI使用疑惑、調査で潔白が証明される",
         "en_summary": [
-          "Women with autoimmune diseases are far more likely to face misdiagnosis than men.",
-          "A recent study shows women are 74% more likely to be told their symptoms are psychosomatic.",
-          "Additionally, doctors often misdiagnose physical issues in women as psychiatric problems.",
-          "In the US, about 15 million people suffer from these conditions, with women affected twice as often.",
-          "Readers shared stories of struggling for years before receiving proper blood tests and a correct diagnosis.",
-          "These medical delays cause significant loss of productivity and severe emotional distress for many patients."
+          "A Zimbabwean writer named Simbarashe Steyn Kundizeza recently won the prestigious Caine Prize for African Writing.",
+          "Shortly after the announcement, a magazine article claimed that an AI detector flagged his winning story as machine-generated.",
+          "Kundizeza denied the accusations and feared that the claims could ruin his literary career.",
+          "Organizers launched an investigation and examined drafts and timestamps, proving he spent 27 hours writing the piece.",
+          "The prize committee ultimately confirmed his win and allowed him to keep the $13,000 award.",
+          "However, the incident has highlighted growing concerns regarding racial bias and the reliability of AI detection tools."
         ],
-        "ja_summary": "自己免疫疾患を持つ女性は、男性よりも誤診される確率がはるかに高いことが最新の研究で示されました。女性患者は症状が心身症（ストレス等に起因するもの）だと診断される確率が74%高く、精神疾患と誤認されるケースも多く存在します。米国では約1500万人が自己免疫疾患を抱えており、女性の発症率は男性の2倍に上ります。体験談を寄せた女性たちは、適切な検査を受けられないまま何年も苦しみ、仕事や生活に大きな悪影響を受けたと明かしています。",
+        "ja_summary": "ジンバブエ人作家シンバラシェ・スタイン・クンディゼザ氏がアフリカ文学を対象とするケイン賞を受賞しましたが、直後にAI生成検出ツールで陽性と判定されたとする報道が出ました。作家本人はAI使用を否定し、キャリアへの悪影響を懸念しました。これを受けて主催組織が調査を行い、草稿やタイムスタンプを詳細に分析した結果、執筆に計27時間費やされていたことが確認されました。これにより同氏の潔白が証明され、1万3000ドルの賞金維持が認められましたが、AI検出ツールの信頼性や非白人作家へのバイアスを巡る議論が深まっています。",
         "vocab": [
           {
-            "word": "misdiagnosis",
-            "meaning_ja": "誤診",
-            "example_en": "Women with autoimmune diseases are far more likely to face misdiagnosis than men."
+            "word": "prestigious",
+            "meaning_ja": "名誉ある、権威ある",
+            "example_en": "A Zimbabwean writer named Simbarashe Steyn Kundizeza recently won the prestigious Caine Prize for African Writing."
           },
           {
-            "word": "psychosomatic",
-            "meaning_ja": "心身症の、精神的要因による",
-            "example_en": "A recent study shows women are 74% more likely to be told their symptoms are psychosomatic."
+            "word": "accusation",
+            "meaning_ja": "告発、疑惑、非難",
+            "example_en": "Kundizeza denied the accusations and feared that the claims could ruin his literary career."
           },
           {
-            "word": "psychiatric",
-            "meaning_ja": "精神医学の、精神疾患の",
-            "example_en": "Additionally, doctors often misdiagnose physical issues in women as psychiatric problems."
+            "word": "investigation",
+            "meaning_ja": "調査、捜査",
+            "example_en": "Organizers launched an investigation and examined drafts and timestamps, proving he spent 27 hours writing the piece."
           },
           {
-            "word": "diagnosis",
-            "meaning_ja": "診断",
-            "example_en": "Readers shared stories of struggling for years before receiving proper blood tests and a correct diagnosis."
+            "word": "ultimately",
+            "meaning_ja": "最終的に、結局のところ",
+            "example_en": "The prize committee ultimately confirmed his win and allowed him to keep the $13,000 award."
           },
           {
-            "word": "productivity",
-            "meaning_ja": "生産性",
-            "example_en": "These medical delays cause significant loss of productivity and severe emotional distress for many patients."
+            "word": "reliability",
+            "meaning_ja": "信頼性、確実性",
+            "example_en": "However, the incident has highlighted growing concerns regarding racial bias and the reliability of AI detection tools."
           }
         ],
         "level": "B2",
-        "discussion_starter": "How can healthcare systems better ensure that patients' reported symptoms are taken seriously regardless of gender?"
+        "discussion_starter": "How should organizations balance the use of AI detection tools with the risk of falsely accusing innocent creators?"
       },
       {
-        "title": "Ready to find a new life purpose? Here's a tool to map your next chapter",
-        "link": "https://www.npr.org/2026/12/03/nx-s1-5996690/life-purpose-find-goals-midlife",
+        "title": "Federal court allows Kennedy Center's main building to close for renovations",
+        "link": "https://www.npr.org/2026/12/04/nx-s1-6065248/kennedy-center-closure-renovations",
         "source": "NPR Arts & Life",
-        "published": "Thu, 03 Dec 2026 07:01:00 -0500",
-        "headline_ja": "人生の新たな「生きがい」を見つけるための思考法とツール",
+        "published": "Fri, 04 Dec 2026 15:55:52 -0500",
+        "headline_ja": "米連邦地裁、大規模改修に伴うケネディ・センター本館の全面閉鎖を承認",
         "en_summary": [
-          "Many people in midlife hesitate to explore new directions after years in one career.",
-          "Educator Dave Evans emphasizes that individuals have many potential paths throughout their lives.",
-          "Research shows that having a clear purpose can reduce the risk of cognitive decline.",
-          "Experts explain that finding meaning does not require grand accomplishments like winning major prizes.",
-          "Individuals can start by identifying their personal strengths and applying them to new activities.",
-          "Specialized tools can help people map out different possibilities for their next life chapter."
+          "A federal judge approved the complete closure of the Kennedy Center's main facility for renovations.",
+          "Center leadership argued that the main building needed to close for two years to undergo significant repairs.",
+          "The cultural institution faces severe financial troubles and was recently on the brink of bankruptcy.",
+          "Donors, performers, and audiences fled after President Trump was voted in as the center's board chairman.",
+          "The judge noted that closing the building is necessary to stop the institution's ongoing financial losses.",
+          "Under congressional approval, the planned construction must maintain the building's current size and footprint without structural remaking."
         ],
-        "ja_summary": "中年期を迎えた人の多くは、長年のキャリアや家庭に投資してきた後に新しい方向に踏み出すことを躊躇しがちです。しかし専門家のデイブ・エヴァンス氏は、人間には単一の道だけでなく無数の可能性が存在すると指摘します。生きがいや目的意識を持つことは、睡眠の質を高め認知機能低下のリスクを減らすなど健康にも好影響を与えます。生きがいは偉大な達成である必要はなく、自分の強みを活かした新しい活動を試すことで見つけられます。",
+        "ja_summary": "米連邦地方裁判所は、大規模改修を行うためケネディ・センター本館を完全に閉鎖することを認める決定を下しました。管理者側は2年間の閉鎖が必要だと主張しており、同施設は近年深刻な財政難に陥り破産寸前の状態にありました。2025年にトランプ大統領が理事長に選出された後、政治化を理由に出演者や支援者、観客の離脱が相次いでいました。判事は財務改善のために閉鎖が不可欠であると判断しました。なお、議会承認に基づく改修計画では、建物の既存の規模や配置を維持することが義務付けられています。",
         "vocab": [
           {
-            "word": "hesitate",
-            "meaning_ja": "ためらう、躊躇する",
-            "example_en": "Many people in midlife hesitate to explore new directions after years in one career."
+            "word": "closure",
+            "meaning_ja": "閉鎖",
+            "example_en": "A federal judge approved the complete closure of the Kennedy Center's main facility for renovations."
           },
           {
-            "word": "potential",
-            "meaning_ja": "潜在的な、可能性のある",
-            "example_en": "Educator Dave Evans emphasizes that individuals have many potential paths throughout their lives."
+            "word": "institution",
+            "meaning_ja": "（公共の）施設、機関、団体",
+            "example_en": "The cultural institution faces severe financial troubles and was recently on the brink of bankruptcy."
           },
           {
-            "word": "cognitive",
-            "meaning_ja": "認知の",
-            "example_en": "Research shows that having a clear purpose can reduce the risk of cognitive decline."
+            "word": "on the brink of",
+            "meaning_ja": "〜の寸前で、瀕して",
+            "example_en": "The cultural institution faces severe financial troubles and was recently on the brink of bankruptcy."
           },
           {
-            "word": "accomplishment",
-            "meaning_ja": "成し遂げたこと、実績",
-            "example_en": "Experts explain that finding meaning does not require grand accomplishments like winning major prizes."
-          },
-          {
-            "word": "possibilities",
-            "meaning_ja": "可能性、選択肢",
-            "example_en": "Specialized tools can help people map out different possibilities for their next life chapter."
+            "word": "ongoing",
+            "meaning_ja": "進行中の、継続している",
+            "example_en": "The judge noted that closing the building is necessary to stop the institution's ongoing financial losses."
           }
         ],
         "level": "B2",
-        "discussion_starter": "What steps or tools would you use if you wanted to discover a new passion mid-career?"
+        "discussion_starter": "What can major cultural institutions do to protect their reputation and funding when political controversies arise?"
       }
     ],
     "culture": [
       {
-        "title": "Jimmy Kimmel on Jensen Huang’s Senate hearing: ‘such a bumbling performance’",
-        "link": "https://www.theguardian.com/culture/2026/dec/04/late-night-roundup-jimmy-kimmel-jensen-huang-senate-hearing",
+        "title": "‘He could make those eyelids sweat’: Jude Law, Nicolas Cage, Jane Horrocks and more remember Michael Caine",
+        "link": "https://www.theguardian.com/film/2026/dec/04/jude-law-nicolas-cage-jane-horrocks-remember-michael-caine",
         "source": "Guardian Culture",
-        "published": "Fri, 04 Dec 2026 14:14:52 GMT",
-        "headline_ja": "米上院公聴会でのエヌビディアCEOの「見苦しい答弁」、深夜トーク番組の格好の的に",
+        "published": "Fri, 04 Dec 2026 05:00:35 GMT",
+        "headline_ja": "名優マイケル・ケインの死を悼み、共演者たちが素顔の思い出を回想",
         "en_summary": [
-          "Late-night TV hosts mocked Nvidia CEO Jensen Huang after his difficult testimony before a US Senate committee.",
-          "Lawmakers from both major political parties questioned him about his relationship with an alleged Chinese spy.",
-          "Senators expressed serious concerns about whether Nvidia's technology sales could threaten national security.",
-          "During the long hearing, Huang gave evasive answers and repeatedly claimed that he could not remember key details.",
-          "He also defended a $25 million donation to a White House project, denying that he tried to win political favor.",
-          "This rare display of political unity leaves the technology executive facing intense public scrutiny."
+          "Cinema fans worldwide are mourning the death of the legendary actor Michael Caine.",
+          "Fellow actors and directors shared their personal memories of working closely with him behind the scenes.",
+          "Co-stars described him as a consummate professional who retained a childlike passion for his craft.",
+          "A younger actor from the film Last Orders praised Caine for his kindness and thoughtful guidance.",
+          "Colleagues noted that he behaved with great humility and had no arrogant star attitude on film sets.",
+          "His inspiring mentorship and generous spirit left an indelible impression on those who worked with him."
         ],
-        "ja_summary": "米上院銀行委員会の公聴会に出席したエヌビディアのジェンセン・ファンCEOに対し、深夜トーク番組の司会者たちが皮肉を交えて報じました。与野党の議員らは、中国のスパイとされる人物との関係や同社の取引が米国の安全保障を脅かしていないか追及しました。公聴会中、ファン氏は質問に対して回避的な答弁を繰り返し、不用意な姿勢が批判を浴びました。また、ホワイトハウスのボールルーム建設への2,500万ドルの寄付についても質疑が及びました。与野党が一致して経営者を激しく追及する珍しい事態となり、今後の同社への影響が注目されています。",
+        "ja_summary": "世界的名優マイケル・ケインの逝去を受け、世界中の映画ファンが悲しみに暮れる中、かつての共演者や監督たちが彼の思い出を語りました。現場でのケインは、完璧なプロフェッショナリズムを持ちながらも、演技に対して子どものような純粋な情熱を抱き続けていたと振り返られています。映画『ラスト・オーダー』で共演した若手俳優は、彼が対等に接し、親身に助言を与えてくれた寛大さを称賛しました。また、スター気取りが一切なく、常に謙虚で共演者を気遣う姿勢も語られています。彼の温かい指導と人柄は、共に仕事をした多くの人々に深い感銘を残しました。",
         "vocab": [
           {
-            "word": "mock",
-            "meaning_ja": "〜をからかう、嘲笑する",
-            "example_en": "Late-night TV hosts mocked Nvidia CEO Jensen Huang after his difficult testimony before a US Senate committee."
+            "word": "mourn",
+            "meaning_ja": "（人の死などを）悼む、悲しむ",
+            "example_en": "Cinema fans worldwide are mourning the death of the legendary actor Michael Caine."
           },
           {
-            "word": "testimony",
-            "meaning_ja": "証言、公聴会での答弁",
-            "example_en": "Late-night TV hosts mocked Nvidia CEO Jensen Huang after his difficult testimony before a US Senate committee."
+            "word": "consummate",
+            "meaning_ja": "完璧な、卓越した",
+            "example_en": "Co-stars described him as a consummate professional who retained a childlike passion for his craft."
           },
           {
-            "word": "alleged",
-            "meaning_ja": "〜とされる、疑われている",
-            "example_en": "Lawmakers from both major political parties questioned him about his relationship with an alleged Chinese spy."
+            "word": "guidance",
+            "meaning_ja": "指導、助言",
+            "example_en": "A younger actor from the film Last Orders praised Caine for his kindness and thoughtful guidance."
           },
           {
-            "word": "evasive",
-            "meaning_ja": "回避的な、言い逃れをする",
-            "example_en": "During the long hearing, Huang gave evasive answers and repeatedly claimed that he could not remember key details."
+            "word": "humility",
+            "meaning_ja": "謙虚さ、謙遜",
+            "example_en": "Colleagues noted that he behaved with great humility and had no arrogant star attitude on film sets."
           },
           {
-            "word": "scrutiny",
-            "meaning_ja": "精査、厳しい監視・批評",
-            "example_en": "This rare display of political unity leaves the technology executive facing intense public scrutiny."
+            "word": "mentorship",
+            "meaning_ja": "指導、メンターとしての役割",
+            "example_en": "His inspiring mentorship and generous spirit left an indelible impression on those who worked with him."
           }
         ],
         "level": "B2",
-        "discussion_starter": "How should top corporate executives handle high-profile political hearings when security concerns are raised?"
+        "discussion_starter": "How can senior professionals best support and mentor younger colleagues when collaborating on major projects?"
       },
       {
-        "title": "BBC boss warns of 'real jeopardy' for UK media as licence fee decision looms",
-        "link": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
+        "title": "Trump posthumously pardons jazz legend Billie Holiday",
+        "link": "https://www.bbc.co.uk/news/articles/cje39g12rprwo?at_medium=RSS&at_campaign=rss",
         "source": "BBC Entertainment & Arts",
-        "published": "Fri, 04 Dec 2026 12:00:42 GMT",
-        "headline_ja": "受信料制度の改革論争が激化、BBCトップが英国メディアの「真の危機」を警告",
+        "published": "Fri, 04 Dec 2026 21:55:57 GMT",
+        "headline_ja": "トランプ米大統領、伝説的ジャズ歌手ビリー・ホリデイを死後恩赦",
         "en_summary": [
-          "The BBC director general warned that British media faces a critical moment due to competition from foreign tech giants.",
-          "The UK government is currently deciding how to reform the £180 annual TV licence fee as viewer habits shift toward online streaming.",
-          "Declining licence fee revenues have forced officials to explore alternative funding models for the public broadcaster.",
-          "One proposal involves placing an extra levy on streaming subscriptions, though this idea has met strong opposition.",
-          "The US State Department expressed concern over potential taxes that could unfairly affect American media companies.",
-          "While Downing Street stated no final decision has been made, experts warn that failing to update funding could lead to long-term decline."
+          "President Donald Trump has granted a posthumous pardon to the legendary jazz singer Billie Holiday.",
+          "This largely symbolic decision addresses her 1947 federal narcotics conviction and prison sentence.",
+          "Holiday passed away in 1959 at age 44 and remains celebrated for classic songs like Strange Fruit.",
+          "That famous anti-lynching anthem caused controversy and led to blacklisting during the segregation era.",
+          "Trump has recently issued over sixty pardons, including posthumous ones for sports figures like Joe Louis.",
+          "The measure provides official forgiveness, though Trump himself has not yet commented publicly on it."
         ],
-        "ja_summary": "BBCのトップは、米中のIT大手との競合が激化する中、英国メディアが真の危機に直面していると警告しました。英国政府は、配信サービスの普及に伴い支払者が減少している年間180ポンドのテレビ受信料制度の改革を検討しています。案の中には、動画配信サービスの加入者に新たな上乗せ徴収金を課す構想もありますが、強い反対運動が起きています。また、米国国務省も自国企業への不利な措置になり得るとして懸念を示しました。政府は未だ決定を下していませんが、資金調達モデルの刷新が見送られれば公共放送の衰退につながると危惧されています。",
+        "ja_summary": "ドナルド・トランプ米大統領は、伝説的なジャズ歌手ビリー・ホリデイに対し、死後恩赦を与えました。この決定は主に象徴的なものであり、1947年の麻薬所持による有罪判決と禁錮刑を対象としています。1959年に44歳で亡くなったホリデイは、『奇妙な果実』などの名曲で知られる米音楽界の巨星です。同曲は人種隔離の時代に論争を巻き起こし、ラジオ局で禁止されるなどの迫害を受けました。トランプ大統領は最近、元ボクシング王者のジョー・ルイスらを含め計60件以上の恩赦を出していますが、今回の件について自身の公式コメントはまだ出していません。",
         "vocab": [
           {
-            "word": "critical",
-            "meaning_ja": "危機的な、重大な",
-            "example_en": "The BBC director general warned that British media faces a critical moment due to competition from foreign tech giants."
+            "word": "posthumous",
+            "meaning_ja": "死後の、死後に行われる",
+            "example_en": "President Donald Trump has granted a posthumous pardon to the legendary jazz singer Billie Holiday."
           },
           {
-            "word": "reform",
-            "meaning_ja": "〜を改革する、刷新する",
-            "example_en": "The UK government is currently deciding how to reform the £180 annual TV licence fee as viewer habits shift toward online streaming."
+            "word": "pardon",
+            "meaning_ja": "恩赦、赦免",
+            "example_en": "President Donald Trump has granted a posthumous pardon to the legendary jazz singer Billie Holiday."
           },
           {
-            "word": "revenue",
-            "meaning_ja": "歳入、収益",
-            "example_en": "Declining licence fee revenues have forced officials to explore alternative funding models for the public broadcaster."
+            "word": "conviction",
+            "meaning_ja": "有罪判決",
+            "example_en": "This largely symbolic decision addresses her 1947 federal narcotics conviction and prison sentence."
           },
           {
-            "word": "levy",
-            "meaning_ja": "徴収金、課税",
-            "example_en": "One proposal involves placing an extra levy on streaming subscriptions, though this idea has met strong opposition."
+            "word": "controversy",
+            "meaning_ja": "論争、物議",
+            "example_en": "That famous anti-lynching anthem caused controversy and led to blacklisting during the segregation era."
           },
           {
-            "word": "decline",
-            "meaning_ja": "衰退、減少",
-            "example_en": "While Downing Street stated no final decision has been made, experts warn that failing to update funding could lead to long-term decline."
+            "word": "forgiveness",
+            "meaning_ja": "赦免、許し",
+            "example_en": "The measure provides official forgiveness, though Trump himself has not yet commented publicly on it."
           }
         ],
         "level": "B2",
-        "discussion_starter": "Do you think public broadcasters should be funded by traditional licence fees or general taxes in the era of streaming services?"
+        "discussion_starter": "What significance do you think symbolic, posthumous government pardons hold for modern society?"
       }
     ]
   }
