@@ -1,276 +1,276 @@
 {
-  "date": "2026-12-06",
-  "model": "gemini-3.8-flash",
+  "date": "2026-12-07",
+  "model": "gemini-3.5-flash-lite",
   "categories": {
     "business": [
       {
-        "title": "What we learned from Nvidia CEO Jensen Huang's Senate testimony",
-        "link": "https://www.npr.org/2026/12/03/nx-s1-6062183/takeaways-nvidia-jensen-huang-senate-testimony",
-        "source": "NPR Business",
-        "published": "Thu, 03 Dec 2026 14:17:02 -0500",
-        "headline_ja": "エヌビディアCEOが米上院公聴会で証言、先端半導体の中国密輸を初承認",
+        "title": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
+        "link": "https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business",
+        "published": "Sun, 06 Dec 2026 01:04:36 GMT",
+        "headline_ja": "ジェンスン・フアン氏の議会尋問とビッグテックの政治的リスク",
         "en_summary": [
-          "Nvidia Chief Executive Jensen Huang appeared before a United States Senate committee on Thursday.",
-          "Lawmakers questioned his leadership and raised serious national security concerns regarding the company.",
-          "Huang publicly admitted for the first time that computers carrying advanced AI chips were smuggled into China.",
-          "Senators also probed his past affair with an executive whose firm is suspected of diverting chips.",
-          "Huang argued that Nvidia obeys export regulations but cannot fully track its entire supply chain.",
-          "Frustrated senators now plan to subpoena the company board and the commerce secretary for further answers."
+          "Nvidia CEO Jensen Huang faced intense questioning by US lawmakers regarding his personal life and close ties to President Donald Trump.",
+          "The political landscape shifted after Democrats won the midterm elections following voter concerns over data centres and the influence of tech billionaires.",
+          "Major technology companies now expect heavy regulatory scrutiny and congressional investigations when Democrats take control of the legislative branch.",
+          "Tech leaders find themselves serving two masters as they navigate ongoing business growth under Trump while preparing for future oversight.",
+          "Several executives are attempting to rebrand their public image and distance themselves slightly from the administration.",
+          "Firms are actively reviewing their political exposure to minimize risks from upcoming investigations and document requests."
         ],
-        "ja_summary": "米エヌビディアのジェンスン・フアンCEOが上院銀行委員会の公聴会で証言しました。フアン氏は、同社の先端AI半導体を搭載したコンピューターが中国へ密輸されている事実を公の場で初めて認めました。公聴会では、中国情報機関との関連が疑われる顧客企業の女性幹部との過去の交際や、同社の安全保障上のリスクに対する認識不足について与野党議員から厳しい追及を受けました。フアン氏は輸出規制を遵守しているものの、流通網全体を完全に追跡することは困難だと釈明しました。議員らは同社取締役会や商務長官の召喚を求める方針を示しています。(271字)",
+        "ja_summary": "エヌビディアのジェンスン・フアン最高経営責任者（CEO）が私生活やトランプ大統領との関係について米議会で厳しい追及を受けました。中間選挙で民主党が勝利した背景には、巨大IT企業の力やデータセンターに対する有権者の強い不満があります。今や民主党が議会を掌握しつつあり、テック企業は今後激しい規制当局の調査や監視に直面する見通しです。企業経営者たちは、トランプ政権とのビジネス上の関係を維持しつつ、将来の議会聴聞会へのリスク管理にも追われています。一部のトップは公のイメージを改善し、政権から距離を置こうとする動きを見せています。多くのテクノロジー企業が、自分たちの政治的影響力や献金の露出度を見直し始めています。",
         "vocab": [
           {
-            "word": "executive",
-            "meaning_ja": "幹部、役員、重役",
-            "example_en": "Nvidia Chief Executive Jensen Huang appeared before a United States Senate committee on Thursday."
+            "word": "scrutiny",
+            "meaning_ja": "詳細な調査、監視",
+            "example_en": "Major technology companies now expect heavy regulatory scrutiny and congressional investigations when Democrats take control of the legislative branch."
           },
           {
-            "word": "smuggle",
-            "meaning_ja": "密輸する",
-            "example_en": "Huang publicly admitted for the first time that computers carrying advanced AI chips were smuggled into China."
+            "word": "investigations",
+            "meaning_ja": "調査",
+            "example_en": "Major technology companies now expect heavy regulatory scrutiny and congressional investigations when Democrats take control of the legislative branch."
           },
           {
-            "word": "divert",
-            "meaning_ja": "不正に流用する、迂回させる",
-            "example_en": "Senators also probed his past affair with an executive whose firm is suspected of diverting chips."
+            "word": "executives",
+            "meaning_ja": "経営幹部、役員",
+            "example_en": "Several executives are attempting to rebrand their public image and distance themselves slightly from the administration."
           },
           {
-            "word": "supply chain",
-            "meaning_ja": "供給網、サプライチェーン",
-            "example_en": "Huang argued that Nvidia obeys export regulations but cannot fully track its entire supply chain."
+            "word": "exposure",
+            "meaning_ja": "露出、リスクへのさらし方",
+            "example_en": "Firms are actively reviewing their political exposure to minimize risks from upcoming investigations and document requests."
           },
           {
-            "word": "subpoena",
-            "meaning_ja": "〜を（召喚状で）召喚する",
-            "example_en": "Frustrated senators now plan to subpoena the company board and the commerce secretary for further answers."
+            "word": "risks",
+            "meaning_ja": "リスク、危険性",
+            "example_en": "Firms are actively reviewing their political exposure to minimize risks from upcoming investigations and document requests."
           }
         ],
         "level": "B2",
-        "discussion_starter": "How far should technology manufacturers be held legally responsible if their products are illegally resold through third parties?"
+        "discussion_starter": "How should major technology companies balance their relationships with political leaders while preparing for potential regulatory changes?"
       },
       {
-        "title": "China’s electric vehicle price war is coming to Britain, Geely boss says",
-        "link": "https://www.theguardian.com/business/2026/dec/05/china-electric-vehicle-price-war-coming-to-uk-geely-boss-says",
-        "source": "Guardian Business",
-        "published": "Sat, 05 Dec 2026 11:00:24 GMT",
-        "headline_ja": "中国EVの激しい価格競争が英国へ波及か、吉利幹部が指摘",
+        "title": "It's called '23/5' -- and it marks a big change for stocks in the US",
+        "link": "https://www.npr.org/2026/12/06/nx-s1-6064919/why-23-5-could-redefine-stock-trading-as-we-know-it",
+        "source": "NPR Business",
+        "published": "Sun, 06 Dec 2026 05:00:00 -0500",
+        "headline_ja": "アメリカ株の新制度「23/5」取引の開始とその影響",
         "en_summary": [
-          "Chinese electric vehicle makers may soon export their aggressive price war to the British market.",
-          "The head of Geely UK stated that newer entrants will likely reduce prices to hit sales targets.",
-          "Britain remains highly attractive because it boasts high consumer wealth and has not set steep tariffs.",
-          "In the third quarter of 2026, Chinese brands accounted for 22 percent of all new British car sales.",
-          "However, some rival Chinese executives insist price cuts would ruin vehicle resale values under UK finance models.",
-          "Consumers may benefit from cheaper advanced cars, while existing domestic manufacturers view the competition with trepidation."
+          "Stock exchanges are introducing a new trading schedule called 23/5, allowing stock trading for 23 hours a day, five days a week.",
+          "The change is driven by the growing popularity of around-the-clock crypto and prediction markets, as well as rising demand from Asian investors.",
+          "Traditional market hours will remain unchanged, with standard opening and closing bells still in place.",
+          "Wall Street professionals and institutional traders largely oppose the overnight schedule due to high staffing costs and limited activity.",
+          "Most analysts expect that trading volume will remain heavily concentrated during regular market hours.",
+          "Financial institutions are generally hesitant to staff their desks during the middle of the night for minimal gains."
         ],
-        "ja_summary": "中国EV大手の吉利汽車（ジーリー）の英国トップは、国内市場での過酷な価格競争が英国にも波及する可能性があるとの見方を示しました。英国は富裕な市場であり、米国やEUのような高関税を課していないため、工場での過剰生産能力を抱える中国メーカーにとって魅力的な輸出先となっています。2026年第3四半期には英国の新車販売の22%を中国勢が占めました。低価格化は消費者にとって利点となる一方、英国では車の残存価値が重視されるリース契約が主流であるため、値引き競争の波及に否定的な中国メーカー幹部も存在します。(265字)",
+        "ja_summary": "証券取引所は、週5日間、1日23時間にわたって株取引を可能にする「23/5」という新しい取引スケジュールを導入しています。この変化は、24時間取引が可能な暗号資産市場や予測市場の人気、そしてアジアの投資家からの強い需要に応えるものです。従来の市場の営業時間や通常の鐘の音による開始・終了の仕組みはそのまま維持されます。しかし、ウォール街の専門家や機関投資家の多くは、夜間の追加コストや限定的な取引量を理由にこの夜間取引に反対しています。多くの金融アナリストは、実際の取引高はこれまで通りの通常時間に集中すると予想しています。そのため、深夜のコストを懸念する多くの企業は、夜間帯に人員を配置する予定はありません。",
         "vocab": [
           {
-            "word": "aggressive",
-            "meaning_ja": "攻撃的な、強気の",
-            "example_en": "Chinese electric vehicle makers may soon export their aggressive price war to the British market."
+            "word": "trading",
+            "meaning_ja": "取引",
+            "example_en": "Stock exchanges are introducing a new trading schedule called 23/5, allowing stock trading for 23 hours a day, five days a week."
           },
           {
-            "word": "entrant",
-            "meaning_ja": "新規参入者、参入企業",
-            "example_en": "The head of Geely UK stated that newer entrants will likely reduce prices to hit sales targets."
+            "word": "investors",
+            "meaning_ja": "投資家",
+            "example_en": "The change is driven by the growing popularity of around-the-clock crypto and prediction markets, as well as rising demand from Asian investors."
           },
           {
-            "word": "tariff",
-            "meaning_ja": "関税",
-            "example_en": "Britain remains highly attractive because it boasts high consumer wealth and has not set steep tariffs."
+            "word": "schedule",
+            "meaning_ja": "スケジュール、日程",
+            "example_en": "Stock exchanges are introducing a new trading schedule called 23/5, allowing stock trading for 23 hours a day, five days a week."
           },
           {
-            "word": "resale value",
-            "meaning_ja": "再販価値、下取り価格",
-            "example_en": "However, some rival Chinese executives insist price cuts would ruin vehicle resale values under UK finance models."
+            "word": "costs",
+            "meaning_ja": "コスト、費用",
+            "example_en": "Wall Street professionals and institutional traders largely oppose the overnight schedule due to high staffing costs and limited activity."
           },
           {
-            "word": "trepidation",
-            "meaning_ja": "不安、恐怖",
-            "example_en": "Consumers may benefit from cheaper advanced cars, while existing domestic manufacturers view the competition with trepidation."
+            "word": "volume",
+            "meaning_ja": "取引量、ボリューム",
+            "example_en": "Most analysts expect that trading volume will remain heavily concentrated during regular market hours."
           }
         ],
-        "level": "B2",
-        "discussion_starter": "Do you think Western nations should introduce strict tariffs to protect local carmakers from cheaper Chinese electric vehicles?"
+        "level": "B1",
+        "discussion_starter": "Would you ever consider trading stocks in the middle of the night, or do you think traditional market hours are sufficient?"
       }
     ],
     "lifestyle": [
       {
-        "title": "A Zimbabwean writer won a prestigious literary award, then came the AI allegations",
-        "link": "https://www.npr.org/2026/12/05/nx-s1-6059422/zimbabwe-writer-literary-awards-ai-allegations-caine-atlantic",
-        "source": "NPR Arts & Life",
-        "published": "Sat, 05 Dec 2026 07:00:00 -0500",
-        "headline_ja": "ジンバブエ人作家の文学賞受賞にAI使用疑惑、調査で潔白が証明される",
+        "title": "Is 88 too old for therapy? Not according to Jane Fonda | Polly Hudson",
+        "link": "https://www.theguardian.com/commentisfree/2026/dec/06/jane-fonda-therapy-age",
+        "source": "Guardian Life & Style",
+        "published": "Sun, 06 Dec 2026 16:00:02 GMT",
+        "headline_ja": "88歳はセラピーを受けるには遅すぎるか？ジェーン・フォンダの場合",
         "en_summary": [
-          "A Zimbabwean writer named Simbarashe Steyn Kundizeza recently won the prestigious Caine Prize for African Writing.",
-          "Shortly after the announcement, a magazine article claimed that an AI detector flagged his winning story as machine-generated.",
-          "Kundizeza denied the accusations and feared that the claims could ruin his literary career.",
-          "Organizers launched an investigation and examined drafts and timestamps, proving he spent 27 hours writing the piece.",
-          "The prize committee ultimately confirmed his win and allowed him to keep the $13,000 award.",
-          "However, the incident has highlighted growing concerns regarding racial bias and the reliability of AI detection tools."
+          "Famous actor and activist Jane Fonda recently discussed her life and biggest regrets.",
+          "During an event in Belgrade, she shared that she felt she was not a good parent to her children.",
+          "She decided to start therapy at age 88 to understand her past parenting mistakes.",
+          "Her adult children are happy about this step because it helps clear up any personal misunderstandings.",
+          "Fonda wants to address her regrets while she still has time to learn and grow.",
+          "Her open mindset proves that it is never too late for personal development."
         ],
-        "ja_summary": "ジンバブエ人作家シンバラシェ・スタイン・クンディゼザ氏がアフリカ文学を対象とするケイン賞を受賞しましたが、直後にAI生成検出ツールで陽性と判定されたとする報道が出ました。作家本人はAI使用を否定し、キャリアへの悪影響を懸念しました。これを受けて主催組織が調査を行い、草稿やタイムスタンプを詳細に分析した結果、執筆に計27時間費やされていたことが確認されました。これにより同氏の潔白が証明され、1万3000ドルの賞金維持が認められましたが、AI検出ツールの信頼性や非白人作家へのバイアスを巡る議論が深まっています。",
+        "ja_summary": "著名な俳優兼活動家のジェーン・フォンダが、人生における最大の後悔について語った。彼女はベオグラードでのイベントで、自分は良い親ではなかったと振り返った。過去の過ちを理解するため、88歳にしてセラピーを受けることを決意したという。子どもたちはこの取り組みを喜んでおり、彼女は自分の問題として向き合っている。限られた時間の中で成長しようとする彼女の姿勢は、自己改善に遅すぎることはないという教訓を与えている。",
         "vocab": [
           {
-            "word": "prestigious",
-            "meaning_ja": "名誉ある、権威ある",
-            "example_en": "A Zimbabwean writer named Simbarashe Steyn Kundizeza recently won the prestigious Caine Prize for African Writing."
+            "word": "activist",
+            "meaning_ja": "活動家",
+            "example_en": "Famous actor and activist Jane Fonda recently discussed her life and biggest regrets."
           },
           {
-            "word": "accusation",
-            "meaning_ja": "告発、疑惑、非難",
-            "example_en": "Kundizeza denied the accusations and feared that the claims could ruin his literary career."
+            "word": "regrets",
+            "meaning_ja": "後悔",
+            "example_en": "Famous actor and activist Jane Fonda recently discussed her life and biggest regrets."
           },
           {
-            "word": "investigation",
-            "meaning_ja": "調査、捜査",
-            "example_en": "Organizers launched an investigation and examined drafts and timestamps, proving he spent 27 hours writing the piece."
+            "word": "parent",
+            "meaning_ja": "親",
+            "example_en": "During an event in Belgrade, she shared that she felt she was not a good parent to her children."
           },
           {
-            "word": "ultimately",
-            "meaning_ja": "最終的に、結局のところ",
-            "example_en": "The prize committee ultimately confirmed his win and allowed him to keep the $13,000 award."
-          },
-          {
-            "word": "reliability",
-            "meaning_ja": "信頼性、確実性",
-            "example_en": "However, the incident has highlighted growing concerns regarding racial bias and the reliability of AI detection tools."
+            "word": "therapy",
+            "meaning_ja": "セラピー、治療",
+            "example_en": "She decided to start therapy at age 88 to understand her past parenting mistakes."
           }
         ],
-        "level": "B2",
-        "discussion_starter": "How should organizations balance the use of AI detection tools with the risk of falsely accusing innocent creators?"
+        "level": "B1",
+        "discussion_starter": "Do you think it is ever too late in life to change your habits or address past regrets?"
       },
       {
-        "title": "Federal court allows Kennedy Center's main building to close for renovations",
-        "link": "https://www.npr.org/2026/12/04/nx-s1-6065248/kennedy-center-closure-renovations",
-        "source": "NPR Arts & Life",
-        "published": "Fri, 04 Dec 2026 15:55:52 -0500",
-        "headline_ja": "米連邦地裁、大規模改修に伴うケネディ・センター本館の全面閉鎖を承認",
+        "title": "You too could read 1,358 pages without a break! Expert tips for anyone who can’t finish a book",
+        "link": "https://www.theguardian.com/books/2026/dec/06/you-too-could-read-1358-pages-without-a-break-expert-tips-for-anyone-who-cant-finish-a-book",
+        "source": "Guardian Life & Style",
+        "published": "Sun, 06 Dec 2026 16:00:02 GMT",
+        "headline_ja": "1358ページを休みなく読む！本を読み切れない人のための専門家のアドバイス",
         "en_summary": [
-          "A federal judge approved the complete closure of the Kennedy Center's main facility for renovations.",
-          "Center leadership argued that the main building needed to close for two years to undergo significant repairs.",
-          "The cultural institution faces severe financial troubles and was recently on the brink of bankruptcy.",
-          "Donors, performers, and audiences fled after President Trump was voted in as the center's board chairman.",
-          "The judge noted that closing the building is necessary to stop the institution's ongoing financial losses.",
-          "Under congressional approval, the planned construction must maintain the building's current size and footprint without structural remaking."
+          "BookTok creators on TikTok are encouraging readers to finish long books in one single sitting.",
+          "Avid reader Autumn Reese successfully read massive classics like War and Peace in under 24 hours.",
+          "Statistics show that many people buy books but struggle to finish reading them within a year.",
+          "Experts and influencers suggest choosing interesting titles and starting with shorter books instead.",
+          "Creating a comfortable and distraction-free environment is also key to a successful reading session.",
+          "Readers should find times when they are alert rather than reading right before sleep."
         ],
-        "ja_summary": "米連邦地方裁判所は、大規模改修を行うためケネディ・センター本館を完全に閉鎖することを認める決定を下しました。管理者側は2年間の閉鎖が必要だと主張しており、同施設は近年深刻な財政難に陥り破産寸前の状態にありました。2025年にトランプ大統領が理事長に選出された後、政治化を理由に出演者や支援者、観客の離脱が相次いでいました。判事は財務改善のために閉鎖が不可欠であると判断しました。なお、議会承認に基づく改修計画では、建物の既存の規模や配置を維持することが義務付けられています。",
+        "ja_summary": "TikTokのブックトックのクリエイターたちは、長い本を一度に読み切る挑戦を読者に勧めている。熱心な読書家であるオータム・リースは、『戦争と平和』のような大作を24時間以内に読破した。調査によると、多くの人が本を購入する一方で、1年以内に読み切ることに苦労している。専門家やインフルエンサーは、興味を持てる作品や短めの本から始めることを提案している。快適で気が散らない環境を整えることも、長時間の読書セッションを成功させる重要なカギとなる。",
         "vocab": [
           {
-            "word": "closure",
-            "meaning_ja": "閉鎖",
-            "example_en": "A federal judge approved the complete closure of the Kennedy Center's main facility for renovations."
+            "word": "readers",
+            "meaning_ja": "読者",
+            "example_en": "BookTok creators on TikTok are encouraging readers to finish long books in one single sitting."
           },
           {
-            "word": "institution",
-            "meaning_ja": "（公共の）施設、機関、団体",
-            "example_en": "The cultural institution faces severe financial troubles and was recently on the brink of bankruptcy."
+            "word": "classic",
+            "meaning_ja": "名作、古典",
+            "example_en": "Avid reader Autumn Reese successfully read massive classics like War and Peace in under 24 hours."
           },
           {
-            "word": "on the brink of",
-            "meaning_ja": "〜の寸前で、瀕して",
-            "example_en": "The cultural institution faces severe financial troubles and was recently on the brink of bankruptcy."
+            "word": "books",
+            "meaning_ja": "本",
+            "example_en": "BookTok creators on TikTok are encouraging readers to finish long books in one single sitting."
           },
           {
-            "word": "ongoing",
-            "meaning_ja": "進行中の、継続している",
-            "example_en": "The judge noted that closing the building is necessary to stop the institution's ongoing financial losses."
+            "word": "experts",
+            "meaning_ja": "専門家",
+            "example_en": "Experts and influencers suggest choosing interesting titles and starting with shorter books instead."
+          },
+          {
+            "word": "environment",
+            "meaning_ja": "環境",
+            "example_en": "Creating a comfortable and distraction-free environment is also key to a successful reading session."
           }
         ],
         "level": "B2",
-        "discussion_starter": "What can major cultural institutions do to protect their reputation and funding when political controversies arise?"
+        "discussion_starter": "Do you prefer reading books over a long period or trying to finish them as quickly as possible?"
       }
     ],
     "culture": [
       {
-        "title": "‘He could make those eyelids sweat’: Jude Law, Nicolas Cage, Jane Horrocks and more remember Michael Caine",
-        "link": "https://www.theguardian.com/film/2026/dec/04/jude-law-nicolas-cage-jane-horrocks-remember-michael-caine",
+        "title": "‘Now there’s legitimately some hope here’: the sewage plant engineer who became mayor of a Pennsylvania town",
+        "link": "https://www.theguardian.com/books/2026/dec/04/stefan-roots-the-mayor-book",
         "source": "Guardian Culture",
-        "published": "Fri, 04 Dec 2026 05:00:35 GMT",
-        "headline_ja": "名優マイケル・ケインの死を悼み、共演者たちが素顔の思い出を回想",
+        "published": "Fri, 04 Dec 2026 10:00:43 GMT",
+        "headline_ja": "下水プラントのエンジニアからペンシルベニア州の町長へ：シュテファン・ルーツの挑戦",
         "en_summary": [
-          "Cinema fans worldwide are mourning the death of the legendary actor Michael Caine.",
-          "Fellow actors and directors shared their personal memories of working closely with him behind the scenes.",
-          "Co-stars described him as a consummate professional who retained a childlike passion for his craft.",
-          "A younger actor from the film Last Orders praised Caine for his kindness and thoughtful guidance.",
-          "Colleagues noted that he behaved with great humility and had no arrogant star attitude on film sets.",
-          "His inspiring mentorship and generous spirit left an indelible impression on those who worked with him."
+          "A new book titled The Mayor explores the journey of Stefan Roots, the mayor of Chester, Pennsylvania.",
+          "The author, Brian R Alexander, documents how the struggling town fights against crime and despair.",
+          "Chester faced severe economic decline after its shipbuilding industry collapsed and the city went bankrupt in 2022.",
+          "Roots defeated an incumbent in 2023 and has worked to improve local safety and basic government services.",
+          "Recent statistics show a significant decrease in gun violence due to effective youth and community programs.",
+          "The book highlights how competent local leadership can gradually restore public trust and hope in a forgotten community."
         ],
-        "ja_summary": "世界的名優マイケル・ケインの逝去を受け、世界中の映画ファンが悲しみに暮れる中、かつての共演者や監督たちが彼の思い出を語りました。現場でのケインは、完璧なプロフェッショナリズムを持ちながらも、演技に対して子どものような純粋な情熱を抱き続けていたと振り返られています。映画『ラスト・オーダー』で共演した若手俳優は、彼が対等に接し、親身に助言を与えてくれた寛大さを称賛しました。また、スター気取りが一切なく、常に謙虚で共演者を気遣う姿勢も語られています。彼の温かい指導と人柄は、共に仕事をした多くの人々に深い感銘を残しました。",
+        "ja_summary": "新刊『The Mayor』は、ペンシルベニア州チェスターの町長となったシュテファン・ルーツの奮闘を描いています。かつて造船業で栄えたチェスターは産業の衰退や犯罪の増加に苦しみ、2022年には破産に追い込まれました。エンジニア出身のルーツは2023年に現職を破って当選し、インフラ整備や治安改善などの現実的な政策を推進しています。コミュニティの取り組みにより銃暴力が減少するなど、わずかながら確実な進展が見られます。本書は、地道で有能な行政が人々の政府に対する信頼をいかに取り戻せるかを示しています。",
         "vocab": [
           {
-            "word": "mourn",
-            "meaning_ja": "（人の死などを）悼む、悲しむ",
-            "example_en": "Cinema fans worldwide are mourning the death of the legendary actor Michael Caine."
+            "word": "explores",
+            "meaning_ja": "探求する、調査する",
+            "example_en": "A new book titled The Mayor explores the journey of Stefan Roots, the mayor of Chester, Pennsylvania."
           },
           {
-            "word": "consummate",
-            "meaning_ja": "完璧な、卓越した",
-            "example_en": "Co-stars described him as a consummate professional who retained a childlike passion for his craft."
+            "word": "struggling",
+            "meaning_ja": "苦闘している、困難に直面している",
+            "example_en": "The author, Brian R Alexander, documents how the struggling town fights against crime and despair."
           },
           {
-            "word": "guidance",
-            "meaning_ja": "指導、助言",
-            "example_en": "A younger actor from the film Last Orders praised Caine for his kindness and thoughtful guidance."
+            "word": "bankrupt",
+            "meaning_ja": "破産した",
+            "example_en": "Chester faced severe economic decline after its shipbuilding industry collapsed and the city went bankrupt in 2022."
           },
           {
-            "word": "humility",
-            "meaning_ja": "謙虚さ、謙遜",
-            "example_en": "Colleagues noted that he behaved with great humility and had no arrogant star attitude on film sets."
+            "word": "improve",
+            "meaning_ja": "改善する、向上させる",
+            "example_en": "Roots defeated an incumbent in 2023 and has worked to improve local safety and basic government services."
           },
           {
-            "word": "mentorship",
-            "meaning_ja": "指導、メンターとしての役割",
-            "example_en": "His inspiring mentorship and generous spirit left an indelible impression on those who worked with him."
+            "word": "community",
+            "meaning_ja": "地域社会、共同体",
+            "example_en": "Recent statistics show a significant decrease in gun violence due to effective youth and community programs."
           }
         ],
         "level": "B2",
-        "discussion_starter": "How can senior professionals best support and mentor younger colleagues when collaborating on major projects?"
+        "discussion_starter": "How can local government leaders rebuild trust in a community that has suffered from long-term economic decline and crime?"
       },
       {
-        "title": "Trump posthumously pardons jazz legend Billie Holiday",
-        "link": "https://www.bbc.co.uk/news/articles/cje39g12rprwo?at_medium=RSS&at_campaign=rss",
+        "title": "Kevin Godley: 10cc star and music video pioneer dies aged 81",
+        "link": "https://www.bbc.co.uk/news/articles/cqrmg8m28gd2o?at_medium=RSS&at_campaign=rss",
         "source": "BBC Entertainment & Arts",
-        "published": "Fri, 04 Dec 2026 21:55:57 GMT",
-        "headline_ja": "トランプ米大統領、伝説的ジャズ歌手ビリー・ホリデイを死後恩赦",
+        "published": "Sun, 06 Dec 2026 21:45:56 GMT",
+        "headline_ja": "10ccのメンバーでありミュージックビデオのパイオニアであるケビン・ゴドレイが81歳で死去",
         "en_summary": [
-          "President Donald Trump has granted a posthumous pardon to the legendary jazz singer Billie Holiday.",
-          "This largely symbolic decision addresses her 1947 federal narcotics conviction and prison sentence.",
-          "Holiday passed away in 1959 at age 44 and remains celebrated for classic songs like Strange Fruit.",
-          "That famous anti-lynching anthem caused controversy and led to blacklisting during the segregation era.",
-          "Trump has recently issued over sixty pardons, including posthumous ones for sports figures like Joe Louis.",
-          "The measure provides official forgiveness, though Trump himself has not yet commented publicly on it."
+          "Kevin Godley, the drummer for the famous 1970s pop group 10cc, has passed away at the age of 81.",
+          "He co-wrote major global hits such as Donna and the iconic soft rock classic I'm Not In Love.",
+          "After leaving the band, he directed innovative music videos with Lol Creme that shaped 1980s pop visual culture.",
+          "Their creative partnership produced memorable audio and visual projects, though some technological inventions were commercial flops.",
+          "Godley was remembered by friends and colleagues as a brilliantly talented songwriter and filmmaker.",
+          "No official cause of death has been publicly disclosed by his family at this time."
         ],
-        "ja_summary": "ドナルド・トランプ米大統領は、伝説的なジャズ歌手ビリー・ホリデイに対し、死後恩赦を与えました。この決定は主に象徴的なものであり、1947年の麻薬所持による有罪判決と禁錮刑を対象としています。1959年に44歳で亡くなったホリデイは、『奇妙な果実』などの名曲で知られる米音楽界の巨星です。同曲は人種隔離の時代に論争を巻き起こし、ラジオ局で禁止されるなどの迫害を受けました。トランプ大統領は最近、元ボクシング王者のジョー・ルイスらを含め計60件以上の恩赦を出していますが、今回の件について自身の公式コメントはまだ出していません。",
+        "ja_summary": "1970年代の著名なポップグループ「10cc」のドラマーであり、ミュージックビデオのパイオニアとしても知られるケビン・ゴドレイが81歳で亡くなりました彼は「ドナ」やソフトロックの名曲「アイム・ナット・イン・ラブ」などのヒット曲を共作しました。バンド脱退後は、ロル・クレームと共に1980年代の映像文化に大きな影響を与えた革新的なミュージックビデオを多数監督しました。創造性に満ちたキャリアを通じて数々の音楽的・映像的功績を残しましたが、死因については家族から公表されていません。",
         "vocab": [
           {
-            "word": "posthumous",
-            "meaning_ja": "死後の、死後に行われる",
-            "example_en": "President Donald Trump has granted a posthumous pardon to the legendary jazz singer Billie Holiday."
+            "word": "famous",
+            "meaning_ja": "有名な",
+            "example_en": "Kevin Godley, the drummer for the famous 1970s pop group 10cc, has passed away at the age of 81."
           },
           {
-            "word": "pardon",
-            "meaning_ja": "恩赦、赦免",
-            "example_en": "President Donald Trump has granted a posthumous pardon to the legendary jazz singer Billie Holiday."
+            "word": "classic",
+            "meaning_ja": "名作、古典、定番曲",
+            "example_en": "He co-wrote major global hits such as Donna and the iconic soft rock classic I'm Not In Love."
           },
           {
-            "word": "conviction",
-            "meaning_ja": "有罪判決",
-            "example_en": "This largely symbolic decision addresses her 1947 federal narcotics conviction and prison sentence."
+            "word": "innovative",
+            "meaning_ja": "革新的な",
+            "example_en": "After leaving the band, he directed innovative music videos with Lol Creme that shaped 1980s pop visual culture."
           },
           {
-            "word": "controversy",
-            "meaning_ja": "論争、物議",
-            "example_en": "That famous anti-lynching anthem caused controversy and led to blacklisting during the segregation era."
+            "word": "projects",
+            "meaning_ja": "プロジェクト、企画",
+            "example_en": "Their creative partnership produced memorable audio and visual projects, though some technological inventions were commercial flops."
           },
           {
-            "word": "forgiveness",
-            "meaning_ja": "赦免、許し",
-            "example_en": "The measure provides official forgiveness, though Trump himself has not yet commented publicly on it."
+            "word": "family",
+            "meaning_ja": "家族",
+            "example_en": "No official cause of death has been publicly disclosed by his family at this time."
           }
         ],
         "level": "B2",
-        "discussion_starter": "What significance do you think symbolic, posthumous government pardons hold for modern society?"
+        "discussion_starter": "In what ways do you think innovative music videos influence the success and perception of a song?"
       }
     ]
   }
