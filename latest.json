@@ -1,276 +1,281 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "model": "gemini-3.5-flash-lite",
   "categories": {
     "business": [
       {
-        "title": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
-        "link": "https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss",
+        "title": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
+        "link": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss",
         "source": "BBC Business",
-        "published": "Sun, 06 Dec 2026 01:04:36 GMT",
-        "headline_ja": "ジェンスン・フアン氏の議会尋問とビッグテックの政治的リスク",
+        "published": "Mon, 07 Dec 2026 14:50:45 GMT",
+        "headline_ja": "テスラとスペースXがメガ合併の協議を中止、株価評価で不一致",
         "en_summary": [
-          "Nvidia CEO Jensen Huang faced intense questioning by US lawmakers regarding his personal life and close ties to President Donald Trump.",
-          "The political landscape shifted after Democrats won the midterm elections following voter concerns over data centres and the influence of tech billionaires.",
-          "Major technology companies now expect heavy regulatory scrutiny and congressional investigations when Democrats take control of the legislative branch.",
-          "Tech leaders find themselves serving two masters as they navigate ongoing business growth under Trump while preparing for future oversight.",
-          "Several executives are attempting to rebrand their public image and distance themselves slightly from the administration.",
-          "Firms are actively reviewing their political exposure to minimize risks from upcoming investigations and document requests."
+          "Electric carmaker Tesla and space company SpaceX have cancelled their plan to merge.",
+          "Both giant firms, led by billionaire Elon Musk, could not agree on financial terms such as valuation.",
+          "The proposed combination would have created one of the biggest corporate deals in history, with each company valued over $1 trillion.",
+          "Following the announcement, Tesla's stock price dropped by nearly twelve percent.",
+          "Elon Musk explained that he stayed out of negotiations to avoid a conflict of interest.",
+          "Analysts believe questions about company management and Musk's divided attention will continue."
         ],
-        "ja_summary": "エヌビディアのジェンスン・フアン最高経営責任者（CEO）が私生活やトランプ大統領との関係について米議会で厳しい追及を受けました。中間選挙で民主党が勝利した背景には、巨大IT企業の力やデータセンターに対する有権者の強い不満があります。今や民主党が議会を掌握しつつあり、テック企業は今後激しい規制当局の調査や監視に直面する見通しです。企業経営者たちは、トランプ政権とのビジネス上の関係を維持しつつ、将来の議会聴聞会へのリスク管理にも追われています。一部のトップは公のイメージを改善し、政権から距離を置こうとする動きを見せています。多くのテクノロジー企業が、自分たちの政治的影響力や献金の露出度を見直し始めています。",
+        "ja_summary": "イーロン・マスク氏が率いるテスラとスペースXは、超大型合併に向けた協議を中止したと発表しました。両社は企業価値の評価など取引条件を巡って合意に至りませんでした。それぞれ1兆ドル以上の企業価値を持つ企業同士の統合であれば歴史的な超大型再編となる予定でした。発表後、テスラ株は11.8％急落しました。マスク氏は利害対立を避けるため協議には直接関与しなかったと説明しています。専門家は、経営体制やマスク氏の業務分散に関する懸念は今後も続くと指摘しています。",
         "vocab": [
           {
-            "word": "scrutiny",
-            "meaning_ja": "詳細な調査、監視",
-            "example_en": "Major technology companies now expect heavy regulatory scrutiny and congressional investigations when Democrats take control of the legislative branch."
+            "word": "merge",
+            "meaning_ja": "合併する、統合する",
+            "example_en": "Electric carmaker Tesla and space company SpaceX have cancelled their plan to merge."
           },
           {
-            "word": "investigations",
-            "meaning_ja": "調査",
-            "example_en": "Major technology companies now expect heavy regulatory scrutiny and congressional investigations when Democrats take control of the legislative branch."
+            "word": "valuation",
+            "meaning_ja": "企業評価額、査定",
+            "example_en": "Both giant firms, led by billionaire Elon Musk, could not agree on financial terms such as valuation."
           },
           {
-            "word": "executives",
-            "meaning_ja": "経営幹部、役員",
-            "example_en": "Several executives are attempting to rebrand their public image and distance themselves slightly from the administration."
+            "word": "combination",
+            "meaning_ja": "統合、結合",
+            "example_en": "The proposed combination would have created one of the biggest corporate deals in history, with each company valued over $1 trillion."
           },
           {
-            "word": "exposure",
-            "meaning_ja": "露出、リスクへのさらし方",
-            "example_en": "Firms are actively reviewing their political exposure to minimize risks from upcoming investigations and document requests."
+            "word": "negotiation",
+            "meaning_ja": "交渉、協議",
+            "example_en": "Elon Musk explained that he stayed out of negotiations to avoid a conflict of interest."
           },
           {
-            "word": "risks",
-            "meaning_ja": "リスク、危険性",
-            "example_en": "Firms are actively reviewing their political exposure to minimize risks from upcoming investigations and document requests."
+            "word": "conflict of interest",
+            "meaning_ja": "利益相反、利害の対立",
+            "example_en": "Elon Musk explained that he stayed out of negotiations to avoid a conflict of interest."
           }
         ],
         "level": "B2",
-        "discussion_starter": "How should major technology companies balance their relationships with political leaders while preparing for potential regulatory changes?"
+        "discussion_starter": "Do you think merging Tesla and SpaceX would have been beneficial for shareholders, or was it better for Tesla to remain an independent company?"
       },
       {
-        "title": "It's called '23/5' -- and it marks a big change for stocks in the US",
-        "link": "https://www.npr.org/2026/12/06/nx-s1-6064919/why-23-5-could-redefine-stock-trading-as-we-know-it",
-        "source": "NPR Business",
-        "published": "Sun, 06 Dec 2026 05:00:00 -0500",
-        "headline_ja": "アメリカ株の新制度「23/5」取引の開始とその影響",
+        "title": "New 23-hour-a-day Wall Street trading kicks off",
+        "link": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business",
+        "published": "Mon, 07 Dec 2026 11:56:44 GMT",
+        "headline_ja": "米国株式市場で1日23時間取引が始動、海外投資家に利便性も課題残る",
         "en_summary": [
-          "Stock exchanges are introducing a new trading schedule called 23/5, allowing stock trading for 23 hours a day, five days a week.",
-          "The change is driven by the growing popularity of around-the-clock crypto and prediction markets, as well as rising demand from Asian investors.",
-          "Traditional market hours will remain unchanged, with standard opening and closing bells still in place.",
-          "Wall Street professionals and institutional traders largely oppose the overnight schedule due to high staffing costs and limited activity.",
-          "Most analysts expect that trading volume will remain heavily concentrated during regular market hours.",
-          "Financial institutions are generally hesitant to staff their desks during the middle of the night for minimal gains."
+          "Five major US stock exchanges have started offering 23-hour trading on weekdays.",
+          "This new system allows international investors to trade major US shares during their local business hours.",
+          "On the first day, chipmaker Nvidia's stock fell four percent following news about delayed financial reports.",
+          "Supporters argue that the longer hours will increase market liquidity and help smooth out sharp price swings.",
+          "However, some market experts warn that off-hour trading could suffer from low activity and high volatility.",
+          "Additionally, the UK government announced plans to replace paper share certificates with digital records by late 2027."
         ],
-        "ja_summary": "証券取引所は、週5日間、1日23時間にわたって株取引を可能にする「23/5」という新しい取引スケジュールを導入しています。この変化は、24時間取引が可能な暗号資産市場や予測市場の人気、そしてアジアの投資家からの強い需要に応えるものです。従来の市場の営業時間や通常の鐘の音による開始・終了の仕組みはそのまま維持されます。しかし、ウォール街の専門家や機関投資家の多くは、夜間の追加コストや限定的な取引量を理由にこの夜間取引に反対しています。多くの金融アナリストは、実際の取引高はこれまで通りの通常時間に集中すると予想しています。そのため、深夜のコストを懸念する多くの企業は、夜間帯に人員を配置する予定はありません。",
+        "ja_summary": "米国の主要5取引所で、平日1日23時間の株式取引が新たに開始されました。これにより海外の投資家は、現地の営業時間中に米国の主要銘柄を売買しやすくなります。開始初日には、決算報告の遅延を発表したエヌビディア株が4％下落しました。推進派は市場の流動性が高まり株価の急変動を緩和すると主張しています。一方で、取引時間外は参加者が少なくボラティリティが高まるリスクを警戒する声もあります。また英国では2027年後半までに紙の株券をデジタル記録へ完全移行する計画も示されました。",
         "vocab": [
           {
-            "word": "trading",
-            "meaning_ja": "取引",
-            "example_en": "Stock exchanges are introducing a new trading schedule called 23/5, allowing stock trading for 23 hours a day, five days a week."
+            "word": "exchange",
+            "meaning_ja": "取引所",
+            "example_en": "Five major US stock exchanges have started offering 23-hour trading on weekdays."
           },
           {
-            "word": "investors",
-            "meaning_ja": "投資家",
-            "example_en": "The change is driven by the growing popularity of around-the-clock crypto and prediction markets, as well as rising demand from Asian investors."
+            "word": "local",
+            "meaning_ja": "現地の、地元の",
+            "example_en": "This new system allows international investors to trade major US shares during their local business hours."
           },
           {
-            "word": "schedule",
-            "meaning_ja": "スケジュール、日程",
-            "example_en": "Stock exchanges are introducing a new trading schedule called 23/5, allowing stock trading for 23 hours a day, five days a week."
+            "word": "liquidity",
+            "meaning_ja": "流動性（市場への資金流入出のしやすさ）",
+            "example_en": "Supporters argue that the longer hours will increase market liquidity and help smooth out sharp price swings."
           },
           {
-            "word": "costs",
-            "meaning_ja": "コスト、費用",
-            "example_en": "Wall Street professionals and institutional traders largely oppose the overnight schedule due to high staffing costs and limited activity."
+            "word": "volatility",
+            "meaning_ja": "ボラティリティ、価格変動の激しさ",
+            "example_en": "However, some market experts warn that off-hour trading could suffer from low activity and high volatility."
           },
           {
-            "word": "volume",
-            "meaning_ja": "取引量、ボリューム",
-            "example_en": "Most analysts expect that trading volume will remain heavily concentrated during regular market hours."
+            "word": "certificate",
+            "meaning_ja": "証明書、株券",
+            "example_en": "Additionally, the UK government announced plans to replace paper share certificates with digital records by late 2027."
           }
         ],
-        "level": "B1",
-        "discussion_starter": "Would you ever consider trading stocks in the middle of the night, or do you think traditional market hours are sufficient?"
+        "level": "B2",
+        "discussion_starter": "Would access to nearly 24-hour stock trading encourage you or your company to trade more global shares, or does it carry too much risk?"
       }
     ],
     "lifestyle": [
       {
-        "title": "Is 88 too old for therapy? Not according to Jane Fonda | Polly Hudson",
-        "link": "https://www.theguardian.com/commentisfree/2026/dec/06/jane-fonda-therapy-age",
+        "title": "A ‘movement’ or just movement? Gen Z rebrand walking as a hot new trend",
+        "link": "https://www.theguardian.com/lifeandstyle/2026/dec/07/gen-z-walking-trend",
         "source": "Guardian Life & Style",
-        "published": "Sun, 06 Dec 2026 16:00:02 GMT",
-        "headline_ja": "88歳はセラピーを受けるには遅すぎるか？ジェーン・フォンダの場合",
+        "published": "Mon, 07 Dec 2026 14:00:25 GMT",
+        "headline_ja": "Z世代が「ただの散歩」を空前のトレンドに再定義する理由",
         "en_summary": [
-          "Famous actor and activist Jane Fonda recently discussed her life and biggest regrets.",
-          "During an event in Belgrade, she shared that she felt she was not a good parent to her children.",
-          "She decided to start therapy at age 88 to understand her past parenting mistakes.",
-          "Her adult children are happy about this step because it helps clear up any personal misunderstandings.",
-          "Fonda wants to address her regrets while she still has time to learn and grow.",
-          "Her open mindset proves that it is never too late for personal development."
+          "Young people are turning walking into a popular social media phenomenon with various new names.",
+          "Influencers rebrand this basic activity as a free wellness solution to combat daily stress and loneliness.",
+          "For instance, silent walks encourage people to exercise without any digital distraction like music or podcasts.",
+          "These new trends are emerging because many Americans lead a sedentary lifestyle compared to other nations.",
+          "Long-distance walking content on platforms like TikTok now attracts millions of online views.",
+          "This modern interest also reflects how historical writers and thinkers used long walks to inspire their work."
         ],
-        "ja_summary": "著名な俳優兼活動家のジェーン・フォンダが、人生における最大の後悔について語った。彼女はベオグラードでのイベントで、自分は良い親ではなかったと振り返った。過去の過ちを理解するため、88歳にしてセラピーを受けることを決意したという。子どもたちはこの取り組みを喜んでおり、彼女は自分の問題として向き合っている。限られた時間の中で成長しようとする彼女の姿勢は、自己改善に遅すぎることはないという教訓を与えている。",
+        "ja_summary": "Z世代を中心とする若者の間で、散歩を「サイレント・ウォーク」や「超長距離散歩」といった流行用語として再定義する動きがSNSで広がっています。批判的な意見もある一方で、散歩はストレスや孤独感を解消するための手軽で費用がかからない健康習慣として見直されています。スマートフォンの画面や音楽などの気を散らす要素を排除した散歩は、デジタル社会における精神的な休息手段として注目を集めています。背景には、米国人の1日の平均歩数が5,000歩未満と他国に比べて低く、不活発な生活習慣が課題となっている状況があります。この散歩ブームは、19世紀の詩人や思想家が長距離の散歩から創作のインスピレーションを得ていた歴史的背景とも重なっています。",
         "vocab": [
           {
-            "word": "activist",
-            "meaning_ja": "活動家",
-            "example_en": "Famous actor and activist Jane Fonda recently discussed her life and biggest regrets."
+            "word": "phenomenon",
+            "meaning_ja": "現象",
+            "example_en": "Young people are turning walking into a popular social media phenomenon with various new names."
           },
           {
-            "word": "regrets",
-            "meaning_ja": "後悔",
-            "example_en": "Famous actor and activist Jane Fonda recently discussed her life and biggest regrets."
+            "word": "rebrand",
+            "meaning_ja": "（イメージを）再定義する、刷新する",
+            "example_en": "Influencers rebrand this basic activity as a free wellness solution to combat daily stress and loneliness."
           },
           {
-            "word": "parent",
-            "meaning_ja": "親",
-            "example_en": "During an event in Belgrade, she shared that she felt she was not a good parent to her children."
+            "word": "distraction",
+            "meaning_ja": "気を散らすもの",
+            "example_en": "For instance, silent walks encourage people to exercise without any digital distraction like music or podcasts."
           },
           {
-            "word": "therapy",
-            "meaning_ja": "セラピー、治療",
-            "example_en": "She decided to start therapy at age 88 to understand her past parenting mistakes."
-          }
-        ],
-        "level": "B1",
-        "discussion_starter": "Do you think it is ever too late in life to change your habits or address past regrets?"
-      },
-      {
-        "title": "You too could read 1,358 pages without a break! Expert tips for anyone who can’t finish a book",
-        "link": "https://www.theguardian.com/books/2026/dec/06/you-too-could-read-1358-pages-without-a-break-expert-tips-for-anyone-who-cant-finish-a-book",
-        "source": "Guardian Life & Style",
-        "published": "Sun, 06 Dec 2026 16:00:02 GMT",
-        "headline_ja": "1358ページを休みなく読む！本を読み切れない人のための専門家のアドバイス",
-        "en_summary": [
-          "BookTok creators on TikTok are encouraging readers to finish long books in one single sitting.",
-          "Avid reader Autumn Reese successfully read massive classics like War and Peace in under 24 hours.",
-          "Statistics show that many people buy books but struggle to finish reading them within a year.",
-          "Experts and influencers suggest choosing interesting titles and starting with shorter books instead.",
-          "Creating a comfortable and distraction-free environment is also key to a successful reading session.",
-          "Readers should find times when they are alert rather than reading right before sleep."
-        ],
-        "ja_summary": "TikTokのブックトックのクリエイターたちは、長い本を一度に読み切る挑戦を読者に勧めている。熱心な読書家であるオータム・リースは、『戦争と平和』のような大作を24時間以内に読破した。調査によると、多くの人が本を購入する一方で、1年以内に読み切ることに苦労している。専門家やインフルエンサーは、興味を持てる作品や短めの本から始めることを提案している。快適で気が散らない環境を整えることも、長時間の読書セッションを成功させる重要なカギとなる。",
-        "vocab": [
-          {
-            "word": "readers",
-            "meaning_ja": "読者",
-            "example_en": "BookTok creators on TikTok are encouraging readers to finish long books in one single sitting."
+            "word": "sedentary",
+            "meaning_ja": "座りがちな、不活発な",
+            "example_en": "These new trends are emerging because many Americans lead a sedentary lifestyle compared to other nations."
           },
           {
-            "word": "classic",
-            "meaning_ja": "名作、古典",
-            "example_en": "Avid reader Autumn Reese successfully read massive classics like War and Peace in under 24 hours."
-          },
-          {
-            "word": "books",
-            "meaning_ja": "本",
-            "example_en": "BookTok creators on TikTok are encouraging readers to finish long books in one single sitting."
-          },
-          {
-            "word": "experts",
-            "meaning_ja": "専門家",
-            "example_en": "Experts and influencers suggest choosing interesting titles and starting with shorter books instead."
-          },
-          {
-            "word": "environment",
-            "meaning_ja": "環境",
-            "example_en": "Creating a comfortable and distraction-free environment is also key to a successful reading session."
+            "word": "inspire",
+            "meaning_ja": "〜にインスピレーションを与える",
+            "example_en": "This modern interest also reflects how historical writers and thinkers used long walks to inspire their work."
           }
         ],
         "level": "B2",
-        "discussion_starter": "Do you prefer reading books over a long period or trying to finish them as quickly as possible?"
+        "discussion_starter": "Why do you think young people feel the need to rebrand everyday habits like walking on social media?"
+      },
+      {
+        "title": "Going out? In this economy? Gen Z opt for cheaper dates in time of high inflation",
+        "link": "https://www.theguardian.com/business/2026/dec/07/gen-z-dating-economy-inflation",
+        "source": "Guardian Life & Style",
+        "published": "Mon, 07 Dec 2026 11:00:23 GMT",
+        "headline_ja": "インフレ下の交際事情：Z世代が選ぶ低予算で心豊かな「節約デート」",
+        "en_summary": [
+          "High inflation is forcing many young adults to alter their dating habits and social lives.",
+          "Rising costs for meals and entertainment create a financial burden for young people trying to meet potential partners.",
+          "Surveys show that Gen Z has become particularly price-sensitive when choosing social activities.",
+          "Consequently, nearly forty percent of young adults now prefer thoughtful and affordable dates like visiting public parks or museums.",
+          "Many individuals report that shifting away from expensive gifts helps them build a genuine connection with their partner.",
+          "Cultural institutions are also seeing a surge in young visitors by offering free admissions and special programs."
+        ],
+        "ja_summary": "世界的なインフレと生活費の高騰を受け、Z世代やミレニアル世代の約84%がデートの習慣や交際費を見直しています。約40%の若者が高価な外食やプレゼントを避け、公園の散策や無料の美術館訪問といった低コストなデートを選んでいます。調査によると、高価なデートをする人よりも、費用を抑えた気配りのあるデートを提案する相手を前向きに評価する人が多いことが分かりました。物価高による経済的負担を減らすことで、お金をかけることよりもお互いの本質的な絆を深めることが重視されています。こうした若者の意識の変化に伴い、無料会員制度などを提供する文化施設では若年層の来館者が急増しています。",
+        "vocab": [
+          {
+            "word": "inflation",
+            "meaning_ja": "インフレーション、物価高騰",
+            "example_en": "High inflation is forcing many young adults to alter their dating habits and social lives."
+          },
+          {
+            "word": "burden",
+            "meaning_ja": "負担、重荷",
+            "example_en": "Rising costs for meals and entertainment create a financial burden for young people trying to meet potential partners."
+          },
+          {
+            "word": "sensitive",
+            "meaning_ja": "敏感な、意に介する",
+            "example_en": "Surveys show that Gen Z has become particularly price-sensitive when choosing social activities."
+          },
+          {
+            "word": "affordable",
+            "meaning_ja": "お手頃な、費用を抑えた",
+            "example_en": "Consequently, nearly forty percent of young adults now prefer thoughtful and affordable dates like visiting public parks or museums."
+          },
+          {
+            "word": "connection",
+            "meaning_ja": "関係、心のスナがり・絆",
+            "example_en": "Many individuals report that shifting away from expensive gifts helps them build a genuine connection with their partner."
+          }
+        ],
+        "level": "B2",
+        "discussion_starter": "How has inflation influenced your spending habits when socialising or spending leisure time with others?"
       }
     ],
     "culture": [
       {
-        "title": "‘Now there’s legitimately some hope here’: the sewage plant engineer who became mayor of a Pennsylvania town",
-        "link": "https://www.theguardian.com/books/2026/dec/04/stefan-roots-the-mayor-book",
+        "title": "Artists boycott Brooklyn venue for hosting Palantir holiday party: ‘No ICE, no genocide’",
+        "link": "https://www.theguardian.com/artanddesign/2026/dec/07/palantir-pioneer-works-artists-boycott-brooklyn",
         "source": "Guardian Culture",
-        "published": "Fri, 04 Dec 2026 10:00:43 GMT",
-        "headline_ja": "下水プラントのエンジニアからペンシルベニア州の町長へ：シュテファン・ルーツの挑戦",
+        "published": "Mon, 07 Dec 2026 15:57:22 GMT",
+        "headline_ja": "ブルックリンの文化施設がパランティアのパーティー開催でアーティストからのボイコットに直面",
         "en_summary": [
-          "A new book titled The Mayor explores the journey of Stefan Roots, the mayor of Chester, Pennsylvania.",
-          "The author, Brian R Alexander, documents how the struggling town fights against crime and despair.",
-          "Chester faced severe economic decline after its shipbuilding industry collapsed and the city went bankrupt in 2022.",
-          "Roots defeated an incumbent in 2023 and has worked to improve local safety and basic government services.",
-          "Recent statistics show a significant decrease in gun violence due to effective youth and community programs.",
-          "The book highlights how competent local leadership can gradually restore public trust and hope in a forgotten community."
+          "A Brooklyn non-profit arts venue faced severe backlash after hosting a tech company holiday party.",
+          "Over thirty exhibitors cancelled their participation in an upcoming festival due to this event.",
+          "The tech company works closely with immigration enforcement and military defense ministries.",
+          "Protesters gathered outside the building, and a security guard was charged with assaulting a journalist.",
+          "The venue later admitted the booking was a mistake and apologized to its community.",
+          "Staff members and organizers expressed deep disappointment and solidarity with the boycotting artists."
         ],
-        "ja_summary": "新刊『The Mayor』は、ペンシルベニア州チェスターの町長となったシュテファン・ルーツの奮闘を描いています。かつて造船業で栄えたチェスターは産業の衰退や犯罪の増加に苦しみ、2022年には破産に追い込まれました。エンジニア出身のルーツは2023年に現職を破って当選し、インフラ整備や治安改善などの現実的な政策を推進しています。コミュニティの取り組みにより銃暴力が減少するなど、わずかながら確実な進展が見られます。本書は、地道で有能な行政が人々の政府に対する信頼をいかに取り戻せるかを示しています。",
+        "ja_summary": "ブルックリンの非営利文化施設が、軍事や移民管理に関連するテック企業のホリデーパーティー会場を提供したことで激しい批判を浴びました。これに反発した30以上の出展者が予定されていたフェスティバルへの参加を辞退しました。施設の外では抗議活動が行われ、ジャーナリストへの暴行容疑で警備員が起訴される事態となりました。施設側は後に会場の貸し出しが間違いであったと認め、コミュニティに謝罪しました。スタッフや主催者も深い失望を表明し、ボイコットを行うアーティストたちとの連帯を示しています。",
         "vocab": [
           {
-            "word": "explores",
-            "meaning_ja": "探求する、調査する",
-            "example_en": "A new book titled The Mayor explores the journey of Stefan Roots, the mayor of Chester, Pennsylvania."
+            "word": "backlash",
+            "meaning_ja": "強い反発、逆風",
+            "example_en": "A Brooklyn non-profit arts venue faced severe backlash after hosting a tech company holiday party."
           },
           {
-            "word": "struggling",
-            "meaning_ja": "苦闘している、困難に直面している",
-            "example_en": "The author, Brian R Alexander, documents how the struggling town fights against crime and despair."
+            "word": "exhibitors",
+            "meaning_ja": "出展者、出品者",
+            "example_en": "Over thirty exhibitors cancelled their participation in an upcoming festival due to this event."
           },
           {
-            "word": "bankrupt",
-            "meaning_ja": "破産した",
-            "example_en": "Chester faced severe economic decline after its shipbuilding industry collapsed and the city went bankrupt in 2022."
+            "word": "protesters",
+            "meaning_ja": "抗議者、デモ参加者",
+            "example_en": "Protesters gathered outside the building, and a security guard was charged with assaulting a journalist."
           },
           {
-            "word": "improve",
-            "meaning_ja": "改善する、向上させる",
-            "example_en": "Roots defeated an incumbent in 2023 and has worked to improve local safety and basic government services."
+            "word": "apologized",
+            "meaning_ja": "謝罪した",
+            "example_en": "The venue later admitted the booking was a mistake and apologized to its community."
           },
           {
-            "word": "community",
-            "meaning_ja": "地域社会、共同体",
-            "example_en": "Recent statistics show a significant decrease in gun violence due to effective youth and community programs."
+            "word": "solidarity",
+            "meaning_ja": "連帯、結束",
+            "example_en": "Staff members and organizers expressed deep disappointment and solidarity with the boycotting artists."
           }
         ],
         "level": "B2",
-        "discussion_starter": "How can local government leaders rebuild trust in a community that has suffered from long-term economic decline and crime?"
+        "discussion_starter": "Should cultural institutions turn down rental income from controversial companies, or should art and business remain separate?"
       },
       {
-        "title": "Kevin Godley: 10cc star and music video pioneer dies aged 81",
-        "link": "https://www.bbc.co.uk/news/articles/cqrmg8m28gd2o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Entertainment & Arts",
-        "published": "Sun, 06 Dec 2026 21:45:56 GMT",
-        "headline_ja": "10ccのメンバーでありミュージックビデオのパイオニアであるケビン・ゴドレイが81歳で死去",
+        "title": "Magnifica Humanitas by Pope Leo review – an urgent message on AI that everyone should hear",
+        "link": "https://www.theguardian.com/books/2026/dec/07/magnifica-humanitas-by-pope-leo-review-an-urgent-message-on-ai-that-everyone-should-hear",
+        "source": "Guardian Culture",
+        "published": "Mon, 07 Dec 2026 07:00:18 GMT",
+        "headline_ja": "人工知能に関するローマ教皇の文書が提起する喫緊の問い",
         "en_summary": [
-          "Kevin Godley, the drummer for the famous 1970s pop group 10cc, has passed away at the age of 81.",
-          "He co-wrote major global hits such as Donna and the iconic soft rock classic I'm Not In Love.",
-          "After leaving the band, he directed innovative music videos with Lol Creme that shaped 1980s pop visual culture.",
-          "Their creative partnership produced memorable audio and visual projects, though some technological inventions were commercial flops.",
-          "Godley was remembered by friends and colleagues as a brilliantly talented songwriter and filmmaker.",
-          "No official cause of death has been publicly disclosed by his family at this time."
+          "A papal document discusses the rapid development of artificial intelligence with caution.",
+          "Tech leaders often view advanced technology through extreme religious or apocalyptic metaphors.",
+          "The pope compares the current technological revolution to the challenges of the industrial era.",
+          "Unregulated digital tools might threaten vulnerable people and concentrate power in private hands.",
+          "The text criticizes the reckless haste with which companies are deploying these systems.",
+          "Ultimately, society must choose between collaborative caution and monolithic rushing."
         ],
-        "ja_summary": "1970年代の著名なポップグループ「10cc」のドラマーであり、ミュージックビデオのパイオニアとしても知られるケビン・ゴドレイが81歳で亡くなりました彼は「ドナ」やソフトロックの名曲「アイム・ナット・イン・ラブ」などのヒット曲を共作しました。バンド脱退後は、ロル・クレームと共に1980年代の映像文化に大きな影響を与えた革新的なミュージックビデオを多数監督しました。創造性に満ちたキャリアを通じて数々の音楽的・映像的功績を残しましたが、死因については家族から公表されていません。",
+        "ja_summary": "ローマ教皇による文書が、人工知能の急速な発展に対して慎重なアプローチを求めて議論を呼んでいます。テック業界のリーダーたちは高度な技術を極端な宗教的あるいは終末論的な比喩で表現しがちです。教皇は、現在の技術革新を産業革命時代の課題になぞらえています。規制されないデジタルツールは脆弱な人々を脅かし、少数の私企業に権力を集中させる恐れがあります。文書は企業がシステムを導入する際の無謀な早急さを批判しており、社会は協力的な慎重さか、あるいは圧倒的な急進主義かの選択を迫られています。",
         "vocab": [
           {
-            "word": "famous",
-            "meaning_ja": "有名な",
-            "example_en": "Kevin Godley, the drummer for the famous 1970s pop group 10cc, has passed away at the age of 81."
+            "word": "caution",
+            "meaning_ja": "慎重さ、用心",
+            "example_en": "A papal document discusses the rapid development of artificial intelligence with caution."
           },
           {
-            "word": "classic",
-            "meaning_ja": "名作、古典、定番曲",
-            "example_en": "He co-wrote major global hits such as Donna and the iconic soft rock classic I'm Not In Love."
+            "word": "revolution",
+            "meaning_ja": "革命、大変革",
+            "example_en": "The pope compares the current technological revolution to the challenges of the industrial era."
           },
           {
-            "word": "innovative",
-            "meaning_ja": "革新的な",
-            "example_en": "After leaving the band, he directed innovative music videos with Lol Creme that shaped 1980s pop visual culture."
+            "word": "vulnerable",
+            "meaning_ja": "弱い立場にある、傷つきやすい",
+            "example_en": "Unregulated digital tools might threaten vulnerable people and concentrate power in private hands."
           },
           {
-            "word": "projects",
-            "meaning_ja": "プロジェクト、企画",
-            "example_en": "Their creative partnership produced memorable audio and visual projects, though some technological inventions were commercial flops."
+            "word": "reckless",
+            "meaning_ja": "無謀な、向こう見ずな",
+            "example_en": "The text criticizes the reckless haste with which companies are deploying these systems."
           },
           {
-            "word": "family",
-            "meaning_ja": "家族",
-            "example_en": "No official cause of death has been publicly disclosed by his family at this time."
+            "word": "collaborative",
+            "meaning_ja": "協調的な、共同の",
+            "example_en": "Ultimately, society must choose between collaborative caution and monolithic rushing."
           }
         ],
-        "level": "B2",
-        "discussion_starter": "In what ways do you think innovative music videos influence the success and perception of a song?"
+        "level": "C1",
+        "discussion_starter": "How can society balance the rapid benefits of artificial intelligence with the need to protect vulnerable populations?"
       }
     ]
   }
