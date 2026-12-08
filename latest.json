@@ -1,281 +1,271 @@
 {
-  "date": "2026-12-08",
-  "model": "gemini-3.5-flash-lite",
+  "date": "2026-12-09",
+  "model": "gemini-3.8-flash",
   "categories": {
     "business": [
       {
-        "title": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
-        "link": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss",
+        "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
+        "link": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
         "source": "BBC Business",
-        "published": "Mon, 07 Dec 2026 14:50:45 GMT",
-        "headline_ja": "テスラとスペースXがメガ合併の協議を中止、株価評価で不一致",
+        "published": "Tue, 08 Dec 2026 18:58:15 GMT",
+        "headline_ja": "米司法省、NvidiaのAI半導体を中国へ不正流出させた容疑者を起訴",
         "en_summary": [
-          "Electric carmaker Tesla and space company SpaceX have cancelled their plan to merge.",
-          "Both giant firms, led by billionaire Elon Musk, could not agree on financial terms such as valuation.",
-          "The proposed combination would have created one of the biggest corporate deals in history, with each company valued over $1 trillion.",
-          "Following the announcement, Tesla's stock price dropped by nearly twelve percent.",
-          "Elon Musk explained that he stayed out of negotiations to avoid a conflict of interest.",
-          "Analysts believe questions about company management and Musk's divided attention will continue."
+          "The US Department of Justice has charged individuals connected to Singaporean firm Megaspeed with illegally sending Nvidia chips to China.",
+          "Prosecutors stated that Chinese national Shuwei Shao collaborated with two server company executives to divert massive amounts of technology.",
+          "Shao's own company reportedly supplies components for Chinese military radar and missile systems.",
+          "One server executive is currently awaiting trial in the US, while Shao and another manager remain fugitives.",
+          "The case contradicts statements by Nvidia CEO Jensen Huang, who previously testified to Congress that Megaspeed did not divert chips.",
+          "US officials argue that Megaspeed acted as a front to route export-controlled artificial intelligence technology into China."
         ],
-        "ja_summary": "イーロン・マスク氏が率いるテスラとスペースXは、超大型合併に向けた協議を中止したと発表しました。両社は企業価値の評価など取引条件を巡って合意に至りませんでした。それぞれ1兆ドル以上の企業価値を持つ企業同士の統合であれば歴史的な超大型再編となる予定でした。発表後、テスラ株は11.8％急落しました。マスク氏は利害対立を避けるため協議には直接関与しなかったと説明しています。専門家は、経営体制やマスク氏の業務分散に関する懸念は今後も続くと指摘しています。",
+        "ja_summary": "米司法省は、シンガポール企業メガスピードの関係者が米国の輸出規制に違反し、数十億ドル規模とされるNvidia製半導体を中国へ不正に流出させたとして起訴しました。中国人実業家のシャオ被告は、米サーバー製造会社の幹部らと共謀して調達や輸送を画策したとされています。同被告の別会社は中国軍のレーダーやミサイル部品を製造していると指摘されています。共謀者の元幹部は公判を待つ身ですが、シャオ被告らは逃亡中です。Nvidiaのジェンスン・フアンCEOは議会証言で不正流出を否定していましたが、米当局はメガスピードが迂回工作を担っていたと判断しています。",
         "vocab": [
           {
-            "word": "merge",
-            "meaning_ja": "合併する、統合する",
-            "example_en": "Electric carmaker Tesla and space company SpaceX have cancelled their plan to merge."
+            "word": "divert",
+            "meaning_ja": "不正に流用する、迂回させる",
+            "example_en": "Prosecutors stated that Chinese national Shuwei Shao collaborated with two server company executives to divert massive amounts of technology."
           },
           {
-            "word": "valuation",
-            "meaning_ja": "企業評価額、査定",
-            "example_en": "Both giant firms, led by billionaire Elon Musk, could not agree on financial terms such as valuation."
+            "word": "component",
+            "meaning_ja": "部品、構成要素",
+            "example_en": "Shao's own company reportedly supplies components for Chinese military radar and missile systems."
           },
           {
-            "word": "combination",
-            "meaning_ja": "統合、結合",
-            "example_en": "The proposed combination would have created one of the biggest corporate deals in history, with each company valued over $1 trillion."
+            "word": "fugitive",
+            "meaning_ja": "逃亡者",
+            "example_en": "One server executive is currently awaiting trial in the US, while Shao and another manager remain fugitives."
           },
           {
-            "word": "negotiation",
-            "meaning_ja": "交渉、協議",
-            "example_en": "Elon Musk explained that he stayed out of negotiations to avoid a conflict of interest."
+            "word": "contradict",
+            "meaning_ja": "〜と矛盾する、反対の主張をする",
+            "example_en": "The case contradicts statements by Nvidia CEO Jensen Huang, who previously testified to Congress that Megaspeed did not divert chips."
           },
           {
-            "word": "conflict of interest",
-            "meaning_ja": "利益相反、利害の対立",
-            "example_en": "Elon Musk explained that he stayed out of negotiations to avoid a conflict of interest."
+            "word": "export-controlled",
+            "meaning_ja": "輸出規制対象の",
+            "example_en": "US officials argue that Megaspeed acted as a front to route export-controlled artificial intelligence technology into China."
           }
         ],
         "level": "B2",
-        "discussion_starter": "Do you think merging Tesla and SpaceX would have been beneficial for shareholders, or was it better for Tesla to remain an independent company?"
+        "discussion_starter": "How challenging do you think it is for global tech companies to ensure their products are not redirected to restricted markets?"
       },
       {
-        "title": "New 23-hour-a-day Wall Street trading kicks off",
-        "link": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Business",
-        "published": "Mon, 07 Dec 2026 11:56:44 GMT",
-        "headline_ja": "米国株式市場で1日23時間取引が始動、海外投資家に利便性も課題残る",
+        "title": "Why 5 major U.S. stock exchanges are extending trading hours",
+        "link": "https://www.npr.org/2026/12/07/nx-s1-6065202/why-5-major-u-s-stock-exchanges-are-extending-trading-hours",
+        "source": "NPR Business",
+        "published": "Mon, 07 Dec 2026 04:43:47 -0500",
+        "headline_ja": "米主要5株式取引所が取引時間を拡大、週5日・1日23時間取引へ",
         "en_summary": [
-          "Five major US stock exchanges have started offering 23-hour trading on weekdays.",
-          "This new system allows international investors to trade major US shares during their local business hours.",
-          "On the first day, chipmaker Nvidia's stock fell four percent following news about delayed financial reports.",
-          "Supporters argue that the longer hours will increase market liquidity and help smooth out sharp price swings.",
-          "However, some market experts warn that off-hour trading could suffer from low activity and high volatility.",
-          "Additionally, the UK government announced plans to replace paper share certificates with digital records by late 2027."
+          "Five major US stock exchanges have started allowing equity trades for 23 hours a day, five days a week.",
+          "The shift aims to capture growing demand from international investors, particularly buyers in Asia who trade during American nighttime.",
+          "The exchanges also want to meet retail traders' increasing desire for continuous access, driven by cryptocurrency and prediction markets.",
+          "However, large institutional investors are hesitant to participate immediately due to the risks of thin liquidity.",
+          "Past data indicates that overnight activity represented only about one percent of total trading volume and was concentrated in a few stocks.",
+          "Experts warn that low trading volume overnight could cause price volatility and make market manipulation easier."
         ],
-        "ja_summary": "米国の主要5取引所で、平日1日23時間の株式取引が新たに開始されました。これにより海外の投資家は、現地の営業時間中に米国の主要銘柄を売買しやすくなります。開始初日には、決算報告の遅延を発表したエヌビディア株が4％下落しました。推進派は市場の流動性が高まり株価の急変動を緩和すると主張しています。一方で、取引時間外は参加者が少なくボラティリティが高まるリスクを警戒する声もあります。また英国では2027年後半までに紙の株券をデジタル記録へ完全移行する計画も示されました。",
+        "ja_summary": "ニューヨーク証券取引所やナスダックなど米国の主要5取引所が、週5日、1日23時間の株式取引を開始しました。この拡大は、米国株に関心が高いアジアなどの海外投資家を自国の昼間に取り込むことや、暗号資産取引に慣れた個人投資家の常時取引ニーズに応えることを目的としています。一方で、機関投資家は取引参加者が少ない「薄い流動性」を警戒し、慎重な姿勢を見せています。過去の夜間取引は全体の約1%に過ぎず、一部の銘柄に集中していました。流動性が乏しい時間帯は少額の取引でも株価が乱高下しやすく、市場操作のリスクも懸念されています。",
         "vocab": [
           {
-            "word": "exchange",
-            "meaning_ja": "取引所",
-            "example_en": "Five major US stock exchanges have started offering 23-hour trading on weekdays."
+            "word": "shift",
+            "meaning_ja": "変化、移行",
+            "example_en": "The shift aims to capture growing demand from international investors, particularly buyers in Asia who trade during American nighttime."
           },
           {
-            "word": "local",
-            "meaning_ja": "現地の、地元の",
-            "example_en": "This new system allows international investors to trade major US shares during their local business hours."
+            "word": "institutional investor",
+            "meaning_ja": "機関投資家",
+            "example_en": "However, large institutional investors are hesitant to participate immediately due to the risks of thin liquidity."
           },
           {
-            "word": "liquidity",
-            "meaning_ja": "流動性（市場への資金流入出のしやすさ）",
-            "example_en": "Supporters argue that the longer hours will increase market liquidity and help smooth out sharp price swings."
+            "word": "thin liquidity",
+            "meaning_ja": "流動性の低さ（薄い流動性）",
+            "example_en": "However, large institutional investors are hesitant to participate immediately due to the risks of thin liquidity."
           },
           {
-            "word": "volatility",
-            "meaning_ja": "ボラティリティ、価格変動の激しさ",
-            "example_en": "However, some market experts warn that off-hour trading could suffer from low activity and high volatility."
+            "word": "concentrate",
+            "meaning_ja": "集中させる、偏る",
+            "example_en": "Past data indicates that overnight activity represented only about one percent of total trading volume and was concentrated in a few stocks."
           },
           {
-            "word": "certificate",
-            "meaning_ja": "証明書、株券",
-            "example_en": "Additionally, the UK government announced plans to replace paper share certificates with digital records by late 2027."
+            "word": "manipulation",
+            "meaning_ja": "市場操作、不正操作",
+            "example_en": "Experts warn that low trading volume overnight could cause price volatility and make market manipulation easier."
           }
         ],
         "level": "B2",
-        "discussion_starter": "Would access to nearly 24-hour stock trading encourage you or your company to trade more global shares, or does it carry too much risk?"
+        "discussion_starter": "Do you believe 24-hour stock trading will benefit individual investors, or does it create too much unnecessary risk?"
       }
     ],
     "lifestyle": [
       {
-        "title": "A ‘movement’ or just movement? Gen Z rebrand walking as a hot new trend",
-        "link": "https://www.theguardian.com/lifeandstyle/2026/dec/07/gen-z-walking-trend",
+        "title": "‘This is divorce court’: how pickleball is ruining marriages",
+        "link": "https://www.theguardian.com/wellness/2026/dec/08/pickleball-ruined-my-marriage",
         "source": "Guardian Life & Style",
-        "published": "Mon, 07 Dec 2026 14:00:25 GMT",
-        "headline_ja": "Z世代が「ただの散歩」を空前のトレンドに再定義する理由",
+        "published": "Tue, 08 Dec 2026 15:00:41 GMT",
+        "headline_ja": "急成長のピックルボール、夫婦ペアでのプレーが離婚危機を招く理由",
         "en_summary": [
-          "Young people are turning walking into a popular social media phenomenon with various new names.",
-          "Influencers rebrand this basic activity as a free wellness solution to combat daily stress and loneliness.",
-          "For instance, silent walks encourage people to exercise without any digital distraction like music or podcasts.",
-          "These new trends are emerging because many Americans lead a sedentary lifestyle compared to other nations.",
-          "Long-distance walking content on platforms like TikTok now attracts millions of online views.",
-          "This modern interest also reflects how historical writers and thinkers used long walks to inspire their work."
+          "Pickleball is the fastest growing sport in the US, seeing a 500 percent surge over five years.",
+          "Many married couples start playing together because the court is small and beginner skill levels are often similar.",
+          "However, partners frequently get into intense arguments during matches rather than enjoying quality time together.",
+          "Spouses often complain about their partners dominating the court, creating toxic conflict instead of cooperation.",
+          "Some players and coaches now treat the court like a divorce venue, joking that couples should be banned from teaming up.",
+          "Online stories confirm that severe disputes over the game have pushed some couples to separate."
         ],
-        "ja_summary": "Z世代を中心とする若者の間で、散歩を「サイレント・ウォーク」や「超長距離散歩」といった流行用語として再定義する動きがSNSで広がっています。批判的な意見もある一方で、散歩はストレスや孤独感を解消するための手軽で費用がかからない健康習慣として見直されています。スマートフォンの画面や音楽などの気を散らす要素を排除した散歩は、デジタル社会における精神的な休息手段として注目を集めています。背景には、米国人の1日の平均歩数が5,000歩未満と他国に比べて低く、不活発な生活習慣が課題となっている状況があります。この散歩ブームは、19世紀の詩人や思想家が長距離の散歩から創作のインスピレーションを得ていた歴史的背景とも重なっています。",
+        "ja_summary": "米国で過去5年間に競技人口が500％増加し、急成長を遂げているピックルボールですが、夫婦で一緒にプレーすることで関係が悪化するケースが多発しています。コートが小さく初心者でも男女のレベル差がつきにくいため、夫婦で気軽に始めやすい一方、試合中にパートナーの一方がボールを独占するなどして口論が絶えなくなります。クラブの大会ではペアの崩壊や沈黙が目撃され、コーチから「離婚裁判所」と冗談交じりに例えられるほどです。ネット上でも腕前の差や過度な熱中を原因とした夫婦関係の悪化や破局が報告されており、家庭の平和を守るためには配偶者と組まないことが最善の策とされています。",
         "vocab": [
           {
-            "word": "phenomenon",
-            "meaning_ja": "現象",
-            "example_en": "Young people are turning walking into a popular social media phenomenon with various new names."
+            "word": "surge",
+            "meaning_ja": "急増、急激な上昇",
+            "example_en": "Pickleball is the fastest growing sport in the US, seeing a 500 percent surge over five years."
           },
           {
-            "word": "rebrand",
-            "meaning_ja": "（イメージを）再定義する、刷新する",
-            "example_en": "Influencers rebrand this basic activity as a free wellness solution to combat daily stress and loneliness."
+            "word": "toxic",
+            "meaning_ja": "有害な、人間関係を蝕むような",
+            "example_en": "Spouses often complain about their partners dominating the court, creating toxic conflict instead of cooperation."
           },
           {
-            "word": "distraction",
-            "meaning_ja": "気を散らすもの",
-            "example_en": "For instance, silent walks encourage people to exercise without any digital distraction like music or podcasts."
+            "word": "venue",
+            "meaning_ja": "会場、場所",
+            "example_en": "Some players and coaches now treat the court like a divorce venue, joking that couples should be banned from teaming up."
           },
           {
-            "word": "sedentary",
-            "meaning_ja": "座りがちな、不活発な",
-            "example_en": "These new trends are emerging because many Americans lead a sedentary lifestyle compared to other nations."
-          },
-          {
-            "word": "inspire",
-            "meaning_ja": "〜にインスピレーションを与える",
-            "example_en": "This modern interest also reflects how historical writers and thinkers used long walks to inspire their work."
+            "word": "dispute",
+            "meaning_ja": "論争、口論",
+            "example_en": "Online stories confirm that severe disputes over the game have pushed some couples to separate."
           }
         ],
         "level": "B2",
-        "discussion_starter": "Why do you think young people feel the need to rebrand everyday habits like walking on social media?"
+        "discussion_starter": "Do you think playing competitive sports with a romantic partner or close family member is generally a good idea or a bad idea?"
       },
       {
-        "title": "Going out? In this economy? Gen Z opt for cheaper dates in time of high inflation",
-        "link": "https://www.theguardian.com/business/2026/dec/07/gen-z-dating-economy-inflation",
+        "title": "AI is helping people break up - and also driving couples apart: ‘Chat said, don’t cheat on your girlfriend’",
+        "link": "https://www.theguardian.com/technology/2026/dec/08/ai-chatgpt-relationships-break-up-advice",
         "source": "Guardian Life & Style",
-        "published": "Mon, 07 Dec 2026 11:00:23 GMT",
-        "headline_ja": "インフレ下の交際事情：Z世代が選ぶ低予算で心豊かな「節約デート」",
+        "published": "Tue, 08 Dec 2026 12:00:38 GMT",
+        "headline_ja": "AIを活用した別れ話が急増、人間関係の希薄化と対話能力の低下に懸念",
         "en_summary": [
-          "High inflation is forcing many young adults to alter their dating habits and social lives.",
-          "Rising costs for meals and entertainment create a financial burden for young people trying to meet potential partners.",
-          "Surveys show that Gen Z has become particularly price-sensitive when choosing social activities.",
-          "Consequently, nearly forty percent of young adults now prefer thoughtful and affordable dates like visiting public parks or museums.",
-          "Many individuals report that shifting away from expensive gifts helps them build a genuine connection with their partner.",
-          "Cultural institutions are also seeing a surge in young visitors by offering free admissions and special programs."
+          "People are increasingly asking artificial intelligence chatbots to help manage difficult romantic situations.",
+          "One London-based actor discovered his dating partner ended their relationship using an unedited ChatGPT response.",
+          "Many users now outsource the heavy emotional burden of drafting sensitive messages to modern chatbots.",
+          "A controversial New York advertisement for an automated breakup service recently sparked intense public outrage.",
+          "Although that campaign was a promotional stunt, researchers say such technology is already believable today.",
+          "Experts warn that relying on digital tools for communication could cause human relationship skills to deteriorate."
         ],
-        "ja_summary": "世界的なインフレと生活費の高騰を受け、Z世代やミレニアル世代の約84%がデートの習慣や交際費を見直しています。約40%の若者が高価な外食やプレゼントを避け、公園の散策や無料の美術館訪問といった低コストなデートを選んでいます。調査によると、高価なデートをする人よりも、費用を抑えた気配りのあるデートを提案する相手を前向きに評価する人が多いことが分かりました。物価高による経済的負担を減らすことで、お金をかけることよりもお互いの本質的な絆を深めることが重視されています。こうした若者の意識の変化に伴い、無料会員制度などを提供する文化施設では若年層の来館者が急増しています。",
+        "ja_summary": "人間関係の複雑な悩みをAIチャットボットに相談する人が増える中、AIに別れ話の作成を代行させる事例が注目されています。あるロンドン在住の男性は、交際相手からChatGPTのプロンプトが残ったままの別れのテキストを受け取り、深く傷つきました。多くの人が感情的負担をAIに肩代わりさせようとしており、最近ニューヨークでは「AIによる円満な別れ」を謳う架空アプリの広告が反発を呼びました。この広告は短編映画の宣伝でしたが、専門家は現実的に起こり得ると指摘します。難解な意思疎通をAIに過度に頼ることで、人間本来のコミュニケーション能力が衰退するリスクが懸念されています。",
         "vocab": [
           {
-            "word": "inflation",
-            "meaning_ja": "インフレーション、物価高騰",
-            "example_en": "High inflation is forcing many young adults to alter their dating habits and social lives."
+            "word": "outsource",
+            "meaning_ja": "外部委託する、人に任せる",
+            "example_en": "Many users now outsource the heavy emotional burden of drafting sensitive messages to modern chatbots."
           },
           {
             "word": "burden",
             "meaning_ja": "負担、重荷",
-            "example_en": "Rising costs for meals and entertainment create a financial burden for young people trying to meet potential partners."
+            "example_en": "Many users now outsource the heavy emotional burden of drafting sensitive messages to modern chatbots."
           },
           {
-            "word": "sensitive",
-            "meaning_ja": "敏感な、意に介する",
-            "example_en": "Surveys show that Gen Z has become particularly price-sensitive when choosing social activities."
+            "word": "outrage",
+            "meaning_ja": "激怒、強い反発",
+            "example_en": "A controversial New York advertisement for an automated breakup service recently sparked intense public outrage."
           },
           {
-            "word": "affordable",
-            "meaning_ja": "お手頃な、費用を抑えた",
-            "example_en": "Consequently, nearly forty percent of young adults now prefer thoughtful and affordable dates like visiting public parks or museums."
+            "word": "stunt",
+            "meaning_ja": "人目を引くためのパフォーマンス、売名行為",
+            "example_en": "Although that campaign was a promotional stunt, researchers say such technology is already believable today."
           },
           {
-            "word": "connection",
-            "meaning_ja": "関係、心のスナがり・絆",
-            "example_en": "Many individuals report that shifting away from expensive gifts helps them build a genuine connection with their partner."
+            "word": "deteriorate",
+            "meaning_ja": "悪化する、衰退する",
+            "example_en": "Experts warn that relying on digital tools for communication could cause human relationship skills to deteriorate."
           }
         ],
         "level": "B2",
-        "discussion_starter": "How has inflation influenced your spending habits when socialising or spending leisure time with others?"
+        "discussion_starter": "How would you feel if you discovered that an important or sensitive personal message was generated by AI rather than written by the sender?"
       }
     ],
     "culture": [
       {
-        "title": "Artists boycott Brooklyn venue for hosting Palantir holiday party: ‘No ICE, no genocide’",
-        "link": "https://www.theguardian.com/artanddesign/2026/dec/07/palantir-pioneer-works-artists-boycott-brooklyn",
+        "title": "Frank Miller, comic book legend behind Daredevil, Batman and Sin City, dies aged 69",
+        "link": "https://www.theguardian.com/culture/2026/dec/08/frank-miller-comic-books-daredevil-batman-sin-city-dies",
         "source": "Guardian Culture",
-        "published": "Mon, 07 Dec 2026 15:57:22 GMT",
-        "headline_ja": "ブルックリンの文化施設がパランティアのパーティー開催でアーティストからのボイコットに直面",
+        "published": "Tue, 08 Dec 2026 18:05:44 GMT",
+        "headline_ja": "『バットマン』や『シン・シティ』の伝説的漫画家フランク・ミラー氏が69歳で死去",
         "en_summary": [
-          "A Brooklyn non-profit arts venue faced severe backlash after hosting a tech company holiday party.",
-          "Over thirty exhibitors cancelled their participation in an upcoming festival due to this event.",
-          "The tech company works closely with immigration enforcement and military defense ministries.",
-          "Protesters gathered outside the building, and a security guard was charged with assaulting a journalist.",
-          "The venue later admitted the booking was a mistake and apologized to its community.",
-          "Staff members and organizers expressed deep disappointment and solidarity with the boycotting artists."
+          "Renowned comic book creator Frank Miller has died at a hospital in New York at the age of 69.",
+          "His brother confirmed that he passed away from atherosclerotic cardiovascular disease on Sunday.",
+          "Miller was famous for creating celebrated works such as Batman: The Dark Knight Returns, Sin City, and 300.",
+          "After deciding to pursue comics at age five, he eventually achieved his career breakthrough with Marvel's Daredevil.",
+          "Prominent film directors and artists have paid tribute to his dynamic storytelling and massive influence on pop culture.",
+          "His artistic legacy will continue to inspire creators across the entertainment industry for years to come."
         ],
-        "ja_summary": "ブルックリンの非営利文化施設が、軍事や移民管理に関連するテック企業のホリデーパーティー会場を提供したことで激しい批判を浴びました。これに反発した30以上の出展者が予定されていたフェスティバルへの参加を辞退しました。施設の外では抗議活動が行われ、ジャーナリストへの暴行容疑で警備員が起訴される事態となりました。施設側は後に会場の貸し出しが間違いであったと認め、コミュニティに謝罪しました。スタッフや主催者も深い失望を表明し、ボイコットを行うアーティストたちとの連帯を示しています。",
+        "ja_summary": "『バットマン：ダークナイト・リターンズ』や『シン・シティ』、『300』などの名作で知られる伝説的なコミック作家、フランク・ミラー氏が、ニューヨークの病院で動脈硬化性心血管疾患のため69歳で死去しました。ミラー氏は5歳で漫画家になることを決意し、19代でニューヨークへ進出した後、マーベルの『デアデビル』を大人向けの重厚な作風で刷新して大ヒットさせました。その革新的なストーリーテリングと視覚表現は映画界にも多大な影響を与えました。訃報を受け、ハリウッドの映画監督や仲間のクリエイターたちからその偉大な功績を称える追悼の声が相次いでいます。",
         "vocab": [
           {
-            "word": "backlash",
-            "meaning_ja": "強い反発、逆風",
-            "example_en": "A Brooklyn non-profit arts venue faced severe backlash after hosting a tech company holiday party."
+            "word": "renowned",
+            "meaning_ja": "著名な、名高い",
+            "example_en": "Renowned comic book creator Frank Miller has died at a hospital in New York at the age of 69."
           },
           {
-            "word": "exhibitors",
-            "meaning_ja": "出展者、出品者",
-            "example_en": "Over thirty exhibitors cancelled their participation in an upcoming festival due to this event."
+            "word": "pursue",
+            "meaning_ja": "（夢や職業などを）追求する、目指す",
+            "example_en": "After deciding to pursue comics at age five, he eventually achieved his career breakthrough with Marvel's Daredevil."
           },
           {
-            "word": "protesters",
-            "meaning_ja": "抗議者、デモ参加者",
-            "example_en": "Protesters gathered outside the building, and a security guard was charged with assaulting a journalist."
+            "word": "breakthrough",
+            "meaning_ja": "大きな進展、ブレイクスルー、躍進",
+            "example_en": "After deciding to pursue comics at age five, he eventually achieved his career breakthrough with Marvel's Daredevil."
           },
           {
-            "word": "apologized",
-            "meaning_ja": "謝罪した",
-            "example_en": "The venue later admitted the booking was a mistake and apologized to its community."
+            "word": "prominent",
+            "meaning_ja": "著名な、傑出した",
+            "example_en": "Prominent film directors and artists have paid tribute to his dynamic storytelling and massive influence on pop culture."
           },
           {
-            "word": "solidarity",
-            "meaning_ja": "連帯、結束",
-            "example_en": "Staff members and organizers expressed deep disappointment and solidarity with the boycotting artists."
+            "word": "legacy",
+            "meaning_ja": "遺産、後世に遺したもの",
+            "example_en": "His artistic legacy will continue to inspire creators across the entertainment industry for years to come."
           }
         ],
         "level": "B2",
-        "discussion_starter": "Should cultural institutions turn down rental income from controversial companies, or should art and business remain separate?"
+        "discussion_starter": "How have Frank Miller's dark and mature comic stories influenced the modern superhero movies we see today?"
       },
       {
-        "title": "Magnifica Humanitas by Pope Leo review – an urgent message on AI that everyone should hear",
-        "link": "https://www.theguardian.com/books/2026/dec/07/magnifica-humanitas-by-pope-leo-review-an-urgent-message-on-ai-that-everyone-should-hear",
-        "source": "Guardian Culture",
-        "published": "Mon, 07 Dec 2026 07:00:18 GMT",
-        "headline_ja": "人工知能に関するローマ教皇の文書が提起する喫緊の問い",
+        "title": "Household levy being considered for BBC funding, minister confirms",
+        "link": "https://www.bbc.co.uk/news/articles/cj93r6y2gkgyo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Entertainment & Arts",
+        "published": "Tue, 08 Dec 2026 16:29:45 GMT",
+        "headline_ja": "英政府、BBCの新たな財源として世帯一括課金などを検討と大臣が言及",
         "en_summary": [
-          "A papal document discusses the rapid development of artificial intelligence with caution.",
-          "Tech leaders often view advanced technology through extreme religious or apocalyptic metaphors.",
-          "The pope compares the current technological revolution to the challenges of the industrial era.",
-          "Unregulated digital tools might threaten vulnerable people and concentrate power in private hands.",
-          "The text criticizes the reckless haste with which companies are deploying these systems.",
-          "Ultimately, society must choose between collaborative caution and monolithic rushing."
+          "The UK government is considering introducing a household levy as one potential option to fund the BBC.",
+          "Culture Secretary Lisa Nandy confirmed that the current television licence model needs review before the charter ends in 2027.",
+          "Ministers have already ruled out general taxation and full-scale commercialisation to protect the broadcaster's independence.",
+          "BBC leaders warn that radical reforms are vital because 94% of adults use the service, yet only 80% of households pay.",
+          "Officials are also examining whether to charge consumers who exclusively use streaming services.",
+          "A formal white paper outlining the preferred funding proposal will be published before Christmas."
         ],
-        "ja_summary": "ローマ教皇による文書が、人工知能の急速な発展に対して慎重なアプローチを求めて議論を呼んでいます。テック業界のリーダーたちは高度な技術を極端な宗教的あるいは終末論的な比喩で表現しがちです。教皇は、現在の技術革新を産業革命時代の課題になぞらえています。規制されないデジタルツールは脆弱な人々を脅かし、少数の私企業に権力を集中させる恐れがあります。文書は企業がシステムを導入する際の無謀な早急さを批判しており、社会は協力的な慎重さか、あるいは圧倒的な急進主義かの選択を迫られています。",
+        "ja_summary": "英国のナンディ文化相は、BBCの新たな資金調達方法の一つとして、各世帯への課金制度（世帯税・賦課金）の導入を検討していることを明らかにしました。現行のBBC認可状は2027年12月に期限を迎えますが、政府は放送局の独立性を保つため、一般税の投入や完全な商業化は選択肢から除外しています。BBC側は成人の94％が毎月サービスを利用する一方で受信料の支払いは8割にとどまると指摘し、抜本的な改革がないと衰退に直面すると警告しています。配信サービスのみの利用者への課金も取り沙汰される中、政府はクリスマス前に優先的な方針を示す白書を発表する予定です。",
         "vocab": [
           {
-            "word": "caution",
-            "meaning_ja": "慎重さ、用心",
-            "example_en": "A papal document discusses the rapid development of artificial intelligence with caution."
+            "word": "levy",
+            "meaning_ja": "課徴金、賦課金、徴収",
+            "example_en": "The UK government is considering introducing a household levy as one potential option to fund the BBC."
           },
           {
-            "word": "revolution",
-            "meaning_ja": "革命、大変革",
-            "example_en": "The pope compares the current technological revolution to the challenges of the industrial era."
+            "word": "charter",
+            "meaning_ja": "（公的機関などの事業・組織）認可状、特許状",
+            "example_en": "Culture Secretary Lisa Nandy confirmed that the current television licence model needs review before the charter ends in 2027."
           },
           {
-            "word": "vulnerable",
-            "meaning_ja": "弱い立場にある、傷つきやすい",
-            "example_en": "Unregulated digital tools might threaten vulnerable people and concentrate power in private hands."
+            "word": "vital",
+            "meaning_ja": "不可欠な、極めて重要な",
+            "example_en": "BBC leaders warn that radical reforms are vital because 94% of adults use the service, yet only 80% of households pay."
           },
           {
-            "word": "reckless",
-            "meaning_ja": "無謀な、向こう見ずな",
-            "example_en": "The text criticizes the reckless haste with which companies are deploying these systems."
-          },
-          {
-            "word": "collaborative",
-            "meaning_ja": "協調的な、共同の",
-            "example_en": "Ultimately, society must choose between collaborative caution and monolithic rushing."
+            "word": "exclusively",
+            "meaning_ja": "〜限定で、もっぱら",
+            "example_en": "Officials are also examining whether to charge consumers who exclusively use streaming services."
           }
         ],
-        "level": "C1",
-        "discussion_starter": "How can society balance the rapid benefits of artificial intelligence with the need to protect vulnerable populations?"
+        "level": "B2",
+        "discussion_starter": "Do you think a flat household levy is a fair way to fund public broadcasting in an era dominated by on-demand streaming?"
       }
     ]
   }
