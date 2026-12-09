@@ -1,271 +1,266 @@
 {
-  "date": "2026-12-09",
-  "model": "gemini-3.8-flash",
+  "date": "2026-12-10",
+  "model": "gemini-3.5-flash-lite",
   "categories": {
     "business": [
       {
-        "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
-        "link": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Business",
-        "published": "Tue, 08 Dec 2026 18:58:15 GMT",
-        "headline_ja": "米司法省、NvidiaのAI半導体を中国へ不正流出させた容疑者を起訴",
+        "title": "The Federal Reserve raises key interest rate despite pressure from Trump to cut",
+        "link": "https://www.npr.org/2026/12/09/nx-s1-6068232/federal-reserve-trump-interest-rate-inflation",
+        "source": "NPR Business",
+        "published": "Wed, 09 Dec 2026 14:05:41 -0500",
+        "headline_ja": "米連邦準備制度、トランプ大統領の利下げ要求を退け追加利上げを決定",
         "en_summary": [
-          "The US Department of Justice has charged individuals connected to Singaporean firm Megaspeed with illegally sending Nvidia chips to China.",
-          "Prosecutors stated that Chinese national Shuwei Shao collaborated with two server company executives to divert massive amounts of technology.",
-          "Shao's own company reportedly supplies components for Chinese military radar and missile systems.",
-          "One server executive is currently awaiting trial in the US, while Shao and another manager remain fugitives.",
-          "The case contradicts statements by Nvidia CEO Jensen Huang, who previously testified to Congress that Megaspeed did not divert chips.",
-          "US officials argue that Megaspeed acted as a front to route export-controlled artificial intelligence technology into China."
+          "The Federal Reserve decided to raise its benchmark interest rate by a quarter percentage point.",
+          "Fed Chair Kevin Warsh and other committee members voted unanimously to implement this policy.",
+          "The central bank aims to control rising prices and cool down strong consumer demand.",
+          "President Trump publicly urged officials to lower borrowing costs instead.",
+          "U.S. economic growth remains strong despite ongoing geopolitical uncertainty.",
+          "Officials project that two additional rate increases will occur next year."
         ],
-        "ja_summary": "米司法省は、シンガポール企業メガスピードの関係者が米国の輸出規制に違反し、数十億ドル規模とされるNvidia製半導体を中国へ不正に流出させたとして起訴しました。中国人実業家のシャオ被告は、米サーバー製造会社の幹部らと共謀して調達や輸送を画策したとされています。同被告の別会社は中国軍のレーダーやミサイル部品を製造していると指摘されています。共謀者の元幹部は公判を待つ身ですが、シャオ被告らは逃亡中です。Nvidiaのジェンスン・フアンCEOは議会証言で不正流出を否定していましたが、米当局はメガスピードが迂回工作を担っていたと判断しています。",
+        "ja_summary": "米連邦準備制度（FRB）は、物価高を抑制するために基準金利を0.25パーセント引き上げる決定を下した。トランプ大統領やホワイトハウスからの利下げ要求があったものの、政策立案者らは全会一致でこれを退けた。背景には堅調な個人消費や人工知能分野への投資があり、米経済は急速な成長を維持している。委員会は、来年さらに2回の利上げを実施することを予想している。ウォルシュ議長らは価格の安定を取り戻す姿勢を示している。",
         "vocab": [
           {
-            "word": "divert",
-            "meaning_ja": "不正に流用する、迂回させる",
-            "example_en": "Prosecutors stated that Chinese national Shuwei Shao collaborated with two server company executives to divert massive amounts of technology."
+            "word": "interest rate",
+            "meaning_ja": "金利",
+            "example_en": "The Federal Reserve decided to raise its benchmark interest rate by a quarter percentage point."
           },
           {
-            "word": "component",
-            "meaning_ja": "部品、構成要素",
-            "example_en": "Shao's own company reportedly supplies components for Chinese military radar and missile systems."
+            "word": "benchmark",
+            "meaning_ja": "基準、指標",
+            "example_en": "The Federal Reserve decided to raise its benchmark interest rate by a quarter percentage point."
           },
           {
-            "word": "fugitive",
-            "meaning_ja": "逃亡者",
-            "example_en": "One server executive is currently awaiting trial in the US, while Shao and another manager remain fugitives."
+            "word": "policy",
+            "meaning_ja": "政策",
+            "example_en": "Fed Chair Kevin Warsh and other committee members voted unanimously to implement this policy."
           },
           {
-            "word": "contradict",
-            "meaning_ja": "〜と矛盾する、反対の主張をする",
-            "example_en": "The case contradicts statements by Nvidia CEO Jensen Huang, who previously testified to Congress that Megaspeed did not divert chips."
+            "word": "demand",
+            "meaning_ja": "需要",
+            "example_en": "The central bank aims to control rising prices and cool down strong consumer demand."
           },
           {
-            "word": "export-controlled",
-            "meaning_ja": "輸出規制対象の",
-            "example_en": "US officials argue that Megaspeed acted as a front to route export-controlled artificial intelligence technology into China."
+            "word": "growth",
+            "meaning_ja": "成長",
+            "example_en": "U.S. economic growth remains strong despite ongoing geopolitical uncertainty."
           }
         ],
         "level": "B2",
-        "discussion_starter": "How challenging do you think it is for global tech companies to ensure their products are not redirected to restricted markets?"
+        "discussion_starter": "How should a central bank balance political pressure with economic data when deciding on interest rates?"
       },
       {
-        "title": "Why 5 major U.S. stock exchanges are extending trading hours",
-        "link": "https://www.npr.org/2026/12/07/nx-s1-6065202/why-5-major-u-s-stock-exchanges-are-extending-trading-hours",
-        "source": "NPR Business",
-        "published": "Mon, 07 Dec 2026 04:43:47 -0500",
-        "headline_ja": "米主要5株式取引所が取引時間を拡大、週5日・1日23時間取引へ",
+        "title": "UK ‘robber baron’ takeover firm Melrose receives its own £8.8bn buyout bid",
+        "link": "https://www.theguardian.com/business/2026/dec/09/uk-takeover-firm-melrose-receives-buyout-bid",
+        "source": "Guardian Business",
+        "published": "Wed, 09 Dec 2026 13:50:44 GMT",
+        "headline_ja": "英航空宇宙グループのメルローズ、米ファンドから88億ポンドの買収提案を受理",
         "en_summary": [
-          "Five major US stock exchanges have started allowing equity trades for 23 hours a day, five days a week.",
-          "The shift aims to capture growing demand from international investors, particularly buyers in Asia who trade during American nighttime.",
-          "The exchanges also want to meet retail traders' increasing desire for continuous access, driven by cryptocurrency and prediction markets.",
-          "However, large institutional investors are hesitant to participate immediately due to the risks of thin liquidity.",
-          "Past data indicates that overnight activity represented only about one percent of total trading volume and was concentrated in a few stocks.",
-          "Experts warn that low trading volume overnight could cause price volatility and make market manipulation easier."
+          "Melrose Industries received a conditional cash buyout offer valued at nearly nine billion pounds.",
+          "The proposal was made by two American private equity firms, Advent and Bain.",
+          "Melrose shares jumped significantly following the announcement of the potential deal.",
+          "This aerospace and defence group previously faced major criticism during a hostile takeover.",
+          "The potential transaction represents another departure or loss for the FTSE 100.",
+          "Advent and Bain must announce a firm intention or walk away by early January."
         ],
-        "ja_summary": "ニューヨーク証券取引所やナスダックなど米国の主要5取引所が、週5日、1日23時間の株式取引を開始しました。この拡大は、米国株に関心が高いアジアなどの海外投資家を自国の昼間に取り込むことや、暗号資産取引に慣れた個人投資家の常時取引ニーズに応えることを目的としています。一方で、機関投資家は取引参加者が少ない「薄い流動性」を警戒し、慎重な姿勢を見せています。過去の夜間取引は全体の約1%に過ぎず、一部の銘柄に集中していました。流動性が乏しい時間帯は少額の取引でも株価が乱高下しやすく、市場操作のリスクも懸念されています。",
+        "ja_summary": "GKNエアロスペースを保有する英メルローズ・インダストリーズが、米国の投資ファンドであるアドベントとベインから約88億ポンドの買収提案を受けた。この発表を受けてメルローズの株価は急上昇し、取締役会は正式な提案があれば推奨する方針を示している。同社は過去に敵対的買収で批判を浴びた経緯がある。今回の取引が成立すれば、ロンドン証券取引所のFTSE 100にとってまた一つの大きな痛手となる。",
         "vocab": [
           {
-            "word": "shift",
-            "meaning_ja": "変化、移行",
-            "example_en": "The shift aims to capture growing demand from international investors, particularly buyers in Asia who trade during American nighttime."
+            "word": "offer",
+            "meaning_ja": "提案、申し出",
+            "example_en": "Melrose Industries received a conditional cash buyout offer valued at nearly nine billion pounds."
           },
           {
-            "word": "institutional investor",
-            "meaning_ja": "機関投資家",
-            "example_en": "However, large institutional investors are hesitant to participate immediately due to the risks of thin liquidity."
+            "word": "private equity",
+            "meaning_ja": "未公開株投資、プライベート・エクイティ",
+            "example_en": "The proposal was made by two American private equity firms, Advent and Bain."
           },
           {
-            "word": "thin liquidity",
-            "meaning_ja": "流動性の低さ（薄い流動性）",
-            "example_en": "However, large institutional investors are hesitant to participate immediately due to the risks of thin liquidity."
+            "word": "shares",
+            "meaning_ja": "株、株式",
+            "example_en": "Melrose shares jumped significantly following the announcement of the potential deal."
           },
           {
-            "word": "concentrate",
-            "meaning_ja": "集中させる、偏る",
-            "example_en": "Past data indicates that overnight activity represented only about one percent of total trading volume and was concentrated in a few stocks."
+            "word": "criticism",
+            "meaning_ja": "批判",
+            "example_en": "This aerospace and defence group previously faced major criticism during a hostile takeover."
           },
           {
-            "word": "manipulation",
-            "meaning_ja": "市場操作、不正操作",
-            "example_en": "Experts warn that low trading volume overnight could cause price volatility and make market manipulation easier."
+            "word": "transaction",
+            "meaning_ja": "取引",
+            "example_en": "The potential transaction represents another departure or loss for the FTSE 100."
           }
         ],
         "level": "B2",
-        "discussion_starter": "Do you believe 24-hour stock trading will benefit individual investors, or does it create too much unnecessary risk?"
+        "discussion_starter": "What are the implications for London's stock market when major UK companies are repeatedly acquired by foreign private equity firms?"
       }
     ],
     "lifestyle": [
       {
-        "title": "‘This is divorce court’: how pickleball is ruining marriages",
-        "link": "https://www.theguardian.com/wellness/2026/dec/08/pickleball-ruined-my-marriage",
-        "source": "Guardian Life & Style",
-        "published": "Tue, 08 Dec 2026 15:00:41 GMT",
-        "headline_ja": "急成長のピックルボール、夫婦ペアでのプレーが離婚危機を招く理由",
+        "title": "Jensen Huang didn't start the leather jacket trend, and he won't end it either",
+        "link": "https://www.npr.org/2026/12/09/nx-s1-6068124/leather-jacket-jensen-huang-nvidia",
+        "source": "NPR Arts & Life",
+        "published": "Wed, 09 Dec 2026 11:20:13 -0500",
+        "headline_ja": "ジェンセン・フアンと黒のレザージャケットの歴史的背景",
         "en_summary": [
-          "Pickleball is the fastest growing sport in the US, seeing a 500 percent surge over five years.",
-          "Many married couples start playing together because the court is small and beginner skill levels are often similar.",
-          "However, partners frequently get into intense arguments during matches rather than enjoying quality time together.",
-          "Spouses often complain about their partners dominating the court, creating toxic conflict instead of cooperation.",
-          "Some players and coaches now treat the court like a divorce venue, joking that couples should be banned from teaming up.",
-          "Online stories confirm that severe disputes over the game have pushed some couples to separate."
+          "Nvidia CEO Jensen Huang became famous for wearing black leather jackets in the tech industry.",
+          "The black leather jacket has a long history that began as practical motorbike gear over a century ago.",
+          "After World War II and a famous riot in California, the jacket became a symbol of rebellion.",
+          "Marlon Brando and punk bands like the Ramones later helped popularize this edgy look globally.",
+          "Silicon Valley leaders adopted these jackets because traditional business suits are rarely worn there.",
+          "Despite recent style changes by Huang, the leather jacket remains an enduring counterculture symbol."
         ],
-        "ja_summary": "米国で過去5年間に競技人口が500％増加し、急成長を遂げているピックルボールですが、夫婦で一緒にプレーすることで関係が悪化するケースが多発しています。コートが小さく初心者でも男女のレベル差がつきにくいため、夫婦で気軽に始めやすい一方、試合中にパートナーの一方がボールを独占するなどして口論が絶えなくなります。クラブの大会ではペアの崩壊や沈黙が目撃され、コーチから「離婚裁判所」と冗談交じりに例えられるほどです。ネット上でも腕前の差や過度な熱中を原因とした夫婦関係の悪化や破局が報告されており、家庭の平和を守るためには配偶者と組まないことが最善の策とされています。",
+        "ja_summary": "エヌビディアのCEOであるジェンセン・フアンが愛用する黒のレザージャケットは、テック界だけでなく長い反逆の歴史を持っています。元々はバイク用の実用的な衣類でしたが、第二次世界大戦後や映画の影響で反抗の象徴となりました。マーロン・ブランドやパンクバンドなどもこのスタイルを広める役割を果たしました。シリコンバレーのリーダーたちは、カジュアルなビジネス文化の一環としてこのスタイルを取り入れました。フアンが最近別の服装に変えたものの、レザージャケットの文化的価値と歴史が変わることはありません。",
         "vocab": [
           {
-            "word": "surge",
-            "meaning_ja": "急増、急激な上昇",
-            "example_en": "Pickleball is the fastest growing sport in the US, seeing a 500 percent surge over five years."
+            "word": "industry",
+            "meaning_ja": "業界",
+            "example_en": "Nvidia CEO Jensen Huang became famous for wearing black leather jackets in the tech industry."
           },
           {
-            "word": "toxic",
-            "meaning_ja": "有害な、人間関係を蝕むような",
-            "example_en": "Spouses often complain about their partners dominating the court, creating toxic conflict instead of cooperation."
+            "word": "practical",
+            "meaning_ja": "実用的な",
+            "example_en": "The black leather jacket has a long history that began as practical motorbike gear over a century ago."
           },
           {
-            "word": "venue",
-            "meaning_ja": "会場、場所",
-            "example_en": "Some players and coaches now treat the court like a divorce venue, joking that couples should be banned from teaming up."
+            "word": "symbol",
+            "meaning_ja": "象徴",
+            "example_en": "After World War II and a famous riot in California, the jacket became a symbol of rebellion."
           },
           {
-            "word": "dispute",
-            "meaning_ja": "論争、口論",
-            "example_en": "Online stories confirm that severe disputes over the game have pushed some couples to separate."
+            "word": "history",
+            "meaning_ja": "歴史",
+            "example_en": "The black leather jacket has a long history that began as practical motorbike gear over a century ago."
           }
         ],
         "level": "B2",
-        "discussion_starter": "Do you think playing competitive sports with a romantic partner or close family member is generally a good idea or a bad idea?"
+        "discussion_starter": "How does your company's dress code reflect its corporate culture?"
       },
       {
-        "title": "AI is helping people break up - and also driving couples apart: ‘Chat said, don’t cheat on your girlfriend’",
-        "link": "https://www.theguardian.com/technology/2026/dec/08/ai-chatgpt-relationships-break-up-advice",
+        "title": "‘They don’t embody the thick ideal’: why are so many Black women getting BBLs and lip filler?",
+        "link": "https://www.theguardian.com/news/2026/dec/09/why-black-women-bbls-lip-filler-cosmetic-surgery-treatments",
         "source": "Guardian Life & Style",
-        "published": "Tue, 08 Dec 2026 12:00:38 GMT",
-        "headline_ja": "AIを活用した別れ話が急増、人間関係の希薄化と対話能力の低下に懸念",
+        "published": "Wed, 09 Dec 2026 14:31:34 GMT",
+        "headline_ja": "黒人女性の間で広がる美容整形と理想の体型を巡るプレッシャー",
         "en_summary": [
-          "People are increasingly asking artificial intelligence chatbots to help manage difficult romantic situations.",
-          "One London-based actor discovered his dating partner ended their relationship using an unedited ChatGPT response.",
-          "Many users now outsource the heavy emotional burden of drafting sensitive messages to modern chatbots.",
-          "A controversial New York advertisement for an automated breakup service recently sparked intense public outrage.",
-          "Although that campaign was a promotional stunt, researchers say such technology is already believable today.",
-          "Experts warn that relying on digital tools for communication could cause human relationship skills to deteriorate."
+          "Many Black women are increasingly turning to cosmetic procedures like BBL surgery and lip fillers.",
+          "Research shows that body dissatisfaction often stems from failing to match a specific thick ideal.",
+          "Statistics reveal a significant rise in butt augmentation and lip filler procedures among Black patients.",
+          "This trend creates heavy social pressure for women to naturally possess exaggerated hourglass figures.",
+          "Experts note that society often appreciates Black culture without fully supporting Black people.",
+          "Ultimately, these beauty standards cause deep racial insecurity and complicated personal dilemmas."
         ],
-        "ja_summary": "人間関係の複雑な悩みをAIチャットボットに相談する人が増える中、AIに別れ話の作成を代行させる事例が注目されています。あるロンドン在住の男性は、交際相手からChatGPTのプロンプトが残ったままの別れのテキストを受け取り、深く傷つきました。多くの人が感情的負担をAIに肩代わりさせようとしており、最近ニューヨークでは「AIによる円満な別れ」を謳う架空アプリの広告が反発を呼びました。この広告は短編映画の宣伝でしたが、専門家は現実的に起こり得ると指摘します。難解な意思疎通をAIに過度に頼ることで、人間本来のコミュニケーション能力が衰退するリスクが懸念されています。",
+        "ja_summary": "多くの黒人女性の間で、BBL手術やリップフィラーなどの美容整形を受ける人が増加しています。調査によると、理想とされる「豊かな体型」に達していないという不満がこの背景にあります。統計では、黒人患者の間で豊尻手術やリップフィラーの需要が大幅に増加していることが示されています。この流行は、女性たちに対して誇張された砂時計型の体型を維持する大きなプレッシャーを与えています。専門家は、社会が黒人文化を好む一方で黒人自身を軽視している現状を指摘しています。結果として、これらの美の基準は深い人種的不安感を引き起こしています。",
         "vocab": [
           {
-            "word": "outsource",
-            "meaning_ja": "外部委託する、人に任せる",
-            "example_en": "Many users now outsource the heavy emotional burden of drafting sensitive messages to modern chatbots."
+            "word": "procedure",
+            "meaning_ja": "施術、手術",
+            "example_en": "Many Black women are increasingly turning to cosmetic procedures like BBL surgery and lip fillers."
           },
           {
-            "word": "burden",
-            "meaning_ja": "負担、重荷",
-            "example_en": "Many users now outsource the heavy emotional burden of drafting sensitive messages to modern chatbots."
+            "word": "research",
+            "meaning_ja": "研究、調査",
+            "example_en": "Research shows that body dissatisfaction often stems from failing to match a specific thick ideal."
           },
           {
-            "word": "outrage",
-            "meaning_ja": "激怒、強い反発",
-            "example_en": "A controversial New York advertisement for an automated breakup service recently sparked intense public outrage."
+            "word": "significant",
+            "meaning_ja": "重要な、かなりの",
+            "example_en": "Statistics reveal a significant rise in butt augmentation and lip filler procedures among Black patients."
           },
           {
-            "word": "stunt",
-            "meaning_ja": "人目を引くためのパフォーマンス、売名行為",
-            "example_en": "Although that campaign was a promotional stunt, researchers say such technology is already believable today."
+            "word": "pressure",
+            "meaning_ja": "プレッシャー、圧力",
+            "example_en": "This trend creates heavy social pressure for women to naturally possess exaggerated hourglass figures."
           },
           {
-            "word": "deteriorate",
-            "meaning_ja": "悪化する、衰退する",
-            "example_en": "Experts warn that relying on digital tools for communication could cause human relationship skills to deteriorate."
+            "word": "standard",
+            "meaning_ja": "基準",
+            "example_en": "Ultimately, these beauty standards cause deep racial insecurity and complicated personal dilemmas."
           }
         ],
         "level": "B2",
-        "discussion_starter": "How would you feel if you discovered that an important or sensitive personal message was generated by AI rather than written by the sender?"
+        "discussion_starter": "What impact do social media beauty standards have on people's self-esteem?"
       }
     ],
     "culture": [
       {
-        "title": "Frank Miller, comic book legend behind Daredevil, Batman and Sin City, dies aged 69",
-        "link": "https://www.theguardian.com/culture/2026/dec/08/frank-miller-comic-books-daredevil-batman-sin-city-dies",
+        "title": "‘Why am I doing your job for you?’ How the music industry is exploiting unpaid fans for their expertise",
+        "link": "https://www.theguardian.com/music/2026/dec/09/pop-fans-online-promotion-marketing-pages-accounts-unpaid-labour",
         "source": "Guardian Culture",
-        "published": "Tue, 08 Dec 2026 18:05:44 GMT",
-        "headline_ja": "『バットマン』や『シン・シティ』の伝説的漫画家フランク・ミラー氏が69歳で死去",
+        "published": "Wed, 09 Dec 2026 15:00:42 GMT",
+        "headline_ja": "音楽業界が熱心なファンを無給でマーケティングに利用している実態",
         "en_summary": [
-          "Renowned comic book creator Frank Miller has died at a hospital in New York at the age of 69.",
-          "His brother confirmed that he passed away from atherosclerotic cardiovascular disease on Sunday.",
-          "Miller was famous for creating celebrated works such as Batman: The Dark Knight Returns, Sin City, and 300.",
-          "After deciding to pursue comics at age five, he eventually achieved his career breakthrough with Marvel's Daredevil.",
-          "Prominent film directors and artists have paid tribute to his dynamic storytelling and massive influence on pop culture.",
-          "His artistic legacy will continue to inspire creators across the entertainment industry for years to come."
+          "Major record labels are increasingly exploiting dedicated fans who run popular social media fan pages without financial compensation.",
+          "Young fans often start these online communities simply to connect with peers who share similar musical tastes.",
+          "However, entertainment agencies frequently approach these individuals to moderate channels, share insights, and manage campaigns for free.",
+          "Industry experts argue that this practice mirrors the controversial unpaid internship culture within the broader creative sector.",
+          "Some major labels even pressure successful account runners to sign over control by threatening them with copyright lawsuits.",
+          "While creators feel grateful for official status, they end up spending full days managing content and collaborating with brands unpaid."
         ],
-        "ja_summary": "『バットマン：ダークナイト・リターンズ』や『シン・シティ』、『300』などの名作で知られる伝説的なコミック作家、フランク・ミラー氏が、ニューヨークの病院で動脈硬化性心血管疾患のため69歳で死去しました。ミラー氏は5歳で漫画家になることを決意し、19代でニューヨークへ進出した後、マーベルの『デアデビル』を大人向けの重厚な作風で刷新して大ヒットさせました。その革新的なストーリーテリングと視覚表現は映画界にも多大な影響を与えました。訃報を受け、ハリウッドの映画監督や仲間のクリエイターたちからその偉大な功績を称える追悼の声が相次いでいます。",
+        "ja_summary": "大手レコード会社が、人気のあるSNSファンページを運営する熱心なファンを無給で利用している実態が明らかになりました。若いファンたちは純粋な交流目的でコミュニティを始めますが、やがてレーベル側から無償での運営協力や市場調査への協力を求められます。専門家はこの手法を、クリエイティブ業界における問題ある無給インターン文化の再来だと批判しています。さらに、人気アカウントに対して著作権侵害の訴訟をちらつかせ、管理権の譲渡を迫るケースもあると指摘されています。公式のステータスを得て喜ぶファンもいますが、実際にはブランドとのタイアップやコンテンツ管理に長時間タダ働きさせられているのが現状です。",
         "vocab": [
           {
-            "word": "renowned",
-            "meaning_ja": "著名な、名高い",
-            "example_en": "Renowned comic book creator Frank Miller has died at a hospital in New York at the age of 69."
+            "word": "compensation",
+            "meaning_ja": "報酬、給与",
+            "example_en": "Major record labels are increasingly exploiting dedicated fans who run popular social media fan pages without financial compensation."
           },
           {
-            "word": "pursue",
-            "meaning_ja": "（夢や職業などを）追求する、目指す",
-            "example_en": "After deciding to pursue comics at age five, he eventually achieved his career breakthrough with Marvel's Daredevil."
+            "word": "campaigns",
+            "meaning_ja": "キャンペーン、宣伝活動",
+            "example_en": "However, entertainment agencies frequently approach these individuals to moderate channels, share insights, and manage campaigns for free."
           },
           {
-            "word": "breakthrough",
-            "meaning_ja": "大きな進展、ブレイクスルー、躍進",
-            "example_en": "After deciding to pursue comics at age five, he eventually achieved his career breakthrough with Marvel's Daredevil."
+            "word": "experts",
+            "meaning_ja": "専門家",
+            "example_en": "Industry experts argue that this practice mirrors the controversial unpaid internship culture within the broader creative sector."
           },
           {
-            "word": "prominent",
-            "meaning_ja": "著名な、傑出した",
-            "example_en": "Prominent film directors and artists have paid tribute to his dynamic storytelling and massive influence on pop culture."
-          },
-          {
-            "word": "legacy",
-            "meaning_ja": "遺産、後世に遺したもの",
-            "example_en": "His artistic legacy will continue to inspire creators across the entertainment industry for years to come."
+            "word": "control",
+            "meaning_ja": "管理権、支配",
+            "example_en": "Some major labels even pressure successful account runners to sign over control by threatening them with copyright lawsuits."
           }
         ],
         "level": "B2",
-        "discussion_starter": "How have Frank Miller's dark and mature comic stories influenced the modern superhero movies we see today?"
+        "discussion_starter": "Do you think companies should pay fans who help market products or artists on social media?"
       },
       {
-        "title": "Household levy being considered for BBC funding, minister confirms",
-        "link": "https://www.bbc.co.uk/news/articles/cj93r6y2gkgyo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Entertainment & Arts",
-        "published": "Tue, 08 Dec 2026 16:29:45 GMT",
-        "headline_ja": "英政府、BBCの新たな財源として世帯一括課金などを検討と大臣が言及",
+        "title": "Forget Barbenheimer! Brace yourself for Dunesday – and the $1,000 ticket",
+        "link": "https://www.theguardian.com/film/2026/dec/09/barbenheimer-dunesday-dune-part-three-avengers-doomsday-cinemaxxing",
+        "source": "Guardian Culture",
+        "published": "Wed, 09 Dec 2026 05:00:03 GMT",
+        "headline_ja": "映画業界の変化：大作の直接対決とプレミアム上映の時代",
         "en_summary": [
-          "The UK government is considering introducing a household levy as one potential option to fund the BBC.",
-          "Culture Secretary Lisa Nandy confirmed that the current television licence model needs review before the charter ends in 2027.",
-          "Ministers have already ruled out general taxation and full-scale commercialisation to protect the broadcaster's independence.",
-          "BBC leaders warn that radical reforms are vital because 94% of adults use the service, yet only 80% of households pay.",
-          "Officials are also examining whether to charge consumers who exclusively use streaming services.",
-          "A formal white paper outlining the preferred funding proposal will be published before Christmas."
+          "Two massive blockbuster movies are scheduled to open at the box office on the same weekend, sparking industry excitement.",
+          "Industry analysts suggest these two major films will not cannibalize each other because superfans will likely watch both.",
+          "Meanwhile, ticket prices for premium formats like IMAX have risen significantly compared to standard cinema admissions.",
+          "Despite a general decline in total audience numbers, theater chains are generating high revenues from dedicated moviegoers.",
+          "Cinemas are shifting their business model away from high-volume attendance toward premium pricing for committed fans.",
+          "This high-end approach marks a dramatic change from the origins of cheap entertainment during the early twentieth century."
         ],
-        "ja_summary": "英国のナンディ文化相は、BBCの新たな資金調達方法の一つとして、各世帯への課金制度（世帯税・賦課金）の導入を検討していることを明らかにしました。現行のBBC認可状は2027年12月に期限を迎えますが、政府は放送局の独立性を保つため、一般税の投入や完全な商業化は選択肢から除外しています。BBC側は成人の94％が毎月サービスを利用する一方で受信料の支払いは8割にとどまると指摘し、抜本的な改革がないと衰退に直面すると警告しています。配信サービスのみの利用者への課金も取り沙汰される中、政府はクリスマス前に優先的な方針を示す白書を発表する予定です。",
+        "ja_summary": "週末の興行収入で大作映画2本が同時に公開されることになり、業界で大きな話題となっています。アナリストらは、熱狂的なファンが両方の作品を観に行くため、客足を奪い合うことはないと予測しています。その一方で、IMAXをはじめとするプレミアムスクリーンのチケット価格は、通常の映画鑑賞料金に比べて大幅に上昇しています。全体の観客数が減少傾向にあるにもかかわらず、映画館側は熱心な映画ファンから高い収益を上げることに成功しています。このように、かつての大衆的な安価な娯楽から、少数のファンから高額な料金を得るプレミアム化へとビジネスモデルが大きく変化しています。",
         "vocab": [
           {
-            "word": "levy",
-            "meaning_ja": "課徴金、賦課金、徴収",
-            "example_en": "The UK government is considering introducing a household levy as one potential option to fund the BBC."
+            "word": "blockbuster",
+            "meaning_ja": "大ヒット作、超大作",
+            "example_en": "Two massive blockbuster movies are scheduled to open at the box office on the same weekend, sparking industry excitement."
           },
           {
-            "word": "charter",
-            "meaning_ja": "（公的機関などの事業・組織）認可状、特許状",
-            "example_en": "Culture Secretary Lisa Nandy confirmed that the current television licence model needs review before the charter ends in 2027."
+            "word": "analysts",
+            "meaning_ja": "アナリスト、分析家",
+            "example_en": "Industry analysts suggest these two major films will not cannibalize each other because superfans will likely watch both."
           },
           {
-            "word": "vital",
-            "meaning_ja": "不可欠な、極めて重要な",
-            "example_en": "BBC leaders warn that radical reforms are vital because 94% of adults use the service, yet only 80% of households pay."
+            "word": "ticket",
+            "meaning_ja": "切符、入場券",
+            "example_en": "Meanwhile, ticket prices for premium formats like IMAX have risen significantly compared to standard cinema admissions."
           },
           {
-            "word": "exclusively",
-            "meaning_ja": "〜限定で、もっぱら",
-            "example_en": "Officials are also examining whether to charge consumers who exclusively use streaming services."
+            "word": "model",
+            "meaning_ja": "モデル、方式",
+            "example_en": "Cinemas are shifting their business model away from high-volume attendance toward premium pricing for committed fans."
           }
         ],
         "level": "B2",
-        "discussion_starter": "Do you think a flat household levy is a fair way to fund public broadcasting in an era dominated by on-demand streaming?"
+        "discussion_starter": "Would you be willing to pay extra money for a premium cinematic experience like IMAX?"
       }
     ]
   }
