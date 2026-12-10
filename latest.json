@@ -1,266 +1,280 @@
 {
-  "date": "2026-12-10",
-  "model": "gemini-3.5-flash-lite",
+  "date": "2026-12-11",
+  "model": "gemini-3.6-flash",
   "categories": {
     "business": [
       {
-        "title": "The Federal Reserve raises key interest rate despite pressure from Trump to cut",
-        "link": "https://www.npr.org/2026/12/09/nx-s1-6068232/federal-reserve-trump-interest-rate-inflation",
-        "source": "NPR Business",
-        "published": "Wed, 09 Dec 2026 14:05:41 -0500",
-        "headline_ja": "米連邦準備制度、トランプ大統領の利下げ要求を退け追加利上げを決定",
+        "title": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
+        "link": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business",
+        "published": "Thu, 10 Dec 2026 21:17:19 GMT",
+        "headline_ja": "エヌビディアCEO、密輸対策で半導体販売モデルを刷新へ",
         "en_summary": [
-          "The Federal Reserve decided to raise its benchmark interest rate by a quarter percentage point.",
-          "Fed Chair Kevin Warsh and other committee members voted unanimously to implement this policy.",
-          "The central bank aims to control rising prices and cool down strong consumer demand.",
-          "President Trump publicly urged officials to lower borrowing costs instead.",
-          "U.S. economic growth remains strong despite ongoing geopolitical uncertainty.",
-          "Officials project that two additional rate increases will occur next year."
+          "Nvidia will change how it sells AI technology by keeping ownership of its computer systems.",
+          "Chief executive Jensen Huang announced this overhaul to prevent advanced chips from being smuggled into China.",
+          "Under the new plan, the firm will track where the equipment goes and share intelligence with the US government.",
+          "The move follows admissions that Nvidia products reached China through third-party intermediaries despite export restrictions.",
+          "Huang also offered an apology to lawmakers for a potential security breach involving his personal devices and an affair.",
+          "Lawmakers plan to intensify their scrutiny as congressional hearings continue next week."
         ],
-        "ja_summary": "米連邦準備制度（FRB）は、物価高を抑制するために基準金利を0.25パーセント引き上げる決定を下した。トランプ大統領やホワイトハウスからの利下げ要求があったものの、政策立案者らは全会一致でこれを退けた。背景には堅調な個人消費や人工知能分野への投資があり、米経済は急速な成長を維持している。委員会は、来年さらに2回の利上げを実施することを予想している。ウォルシュ議長らは価格の安定を取り戻す姿勢を示している。",
+        "ja_summary": "米エヌビディアのジェンスン・フアンCEOは、中国へのAI半導体の密輸を防ぐため、販売モデルを抜本的に刷新する方針を米議会で明らかにしました。新方式では完成したコンピューターシステムの所有権を自社で保持し、使用状況を監視して米政府と情報共有を行います。同社製半導体が仲介業者を通じて中国へ不正流出していたことが背景にあります。また、フアン氏は中国スパイ疑惑のある女性との不倫や、電子機器の管理に関する自身の判断ミスを謝罪しました。米議会による関連の追及は今後さらに強まる見通しです。",
         "vocab": [
           {
-            "word": "interest rate",
-            "meaning_ja": "金利",
-            "example_en": "The Federal Reserve decided to raise its benchmark interest rate by a quarter percentage point."
+            "word": "ownership",
+            "meaning_ja": "所有権",
+            "example_en": "Nvidia will change how it sells AI technology by keeping ownership of its computer systems."
           },
           {
-            "word": "benchmark",
-            "meaning_ja": "基準、指標",
-            "example_en": "The Federal Reserve decided to raise its benchmark interest rate by a quarter percentage point."
+            "word": "overhaul",
+            "meaning_ja": "全面的な見直し、刷新",
+            "example_en": "Chief executive Jensen Huang announced this overhaul to prevent advanced chips from being smuggled into China."
           },
           {
-            "word": "policy",
-            "meaning_ja": "政策",
-            "example_en": "Fed Chair Kevin Warsh and other committee members voted unanimously to implement this policy."
+            "word": "smuggle",
+            "meaning_ja": "密輸する",
+            "example_en": "Chief executive Jensen Huang announced this overhaul to prevent advanced chips from being smuggled into China."
           },
           {
-            "word": "demand",
-            "meaning_ja": "需要",
-            "example_en": "The central bank aims to control rising prices and cool down strong consumer demand."
+            "word": "apology",
+            "meaning_ja": "謝罪",
+            "example_en": "Huang also offered an apology to lawmakers for a potential security breach involving his personal devices and an affair."
           },
           {
-            "word": "growth",
-            "meaning_ja": "成長",
-            "example_en": "U.S. economic growth remains strong despite ongoing geopolitical uncertainty."
+            "word": "intensify",
+            "meaning_ja": "強める、激化させる",
+            "example_en": "Lawmakers plan to intensify their scrutiny as congressional hearings continue next week."
           }
         ],
         "level": "B2",
-        "discussion_starter": "How should a central bank balance political pressure with economic data when deciding on interest rates?"
+        "discussion_starter": "How effective do you think retaining ownership of AI hardware will be in preventing global smuggling and diversion?"
       },
       {
-        "title": "UK ‘robber baron’ takeover firm Melrose receives its own £8.8bn buyout bid",
-        "link": "https://www.theguardian.com/business/2026/dec/09/uk-takeover-firm-melrose-receives-buyout-bid",
-        "source": "Guardian Business",
-        "published": "Wed, 09 Dec 2026 13:50:44 GMT",
-        "headline_ja": "英航空宇宙グループのメルローズ、米ファンドから88億ポンドの買収提案を受理",
+        "title": "US inflation steady at 3.7% - here's what is happening with prices",
+        "link": "https://www.bbc.co.uk/news/articles/cwy8lx3pg4k2o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business",
+        "published": "Thu, 10 Dec 2026 14:37:50 GMT",
+        "headline_ja": "米インフレ率は3.7％で横ばい、ガソリン安が月次物価を抑制",
         "en_summary": [
-          "Melrose Industries received a conditional cash buyout offer valued at nearly nine billion pounds.",
-          "The proposal was made by two American private equity firms, Advent and Bain.",
-          "Melrose shares jumped significantly following the announcement of the potential deal.",
-          "This aerospace and defence group previously faced major criticism during a hostile takeover.",
-          "The potential transaction represents another departure or loss for the FTSE 100.",
-          "Advent and Bain must announce a firm intention or walk away by early January."
+          "United States consumer inflation stood at 3.7 percent over the year to November, matching the rate from September.",
+          "On a monthly basis, prices experienced a small decline because gasoline costs dropped substantially.",
+          "However, other expenses like food continued to rise, and overall inflation remains above the official target.",
+          "To cool down spending and bring rates lower, the Federal Reserve increased interest rates to between 4 and 4.25 percent.",
+          "Officials warned that earlier tariffs on global trading partners have also exerted upward pressure on prices.",
+          "The central bank plans to maintain higher borrowing costs until price growth slows to its two percent goal."
         ],
-        "ja_summary": "GKNエアロスペースを保有する英メルローズ・インダストリーズが、米国の投資ファンドであるアドベントとベインから約88億ポンドの買収提案を受けた。この発表を受けてメルローズの株価は急上昇し、取締役会は正式な提案があれば推奨する方針を示している。同社は過去に敵対的買収で批判を浴びた経緯がある。今回の取引が成立すれば、ロンドン証券取引所のFTSE 100にとってまた一つの大きな痛手となる。",
+        "ja_summary": "11月までの1年間の米インフレ率は3.7%となり、9月までの水準と同じ横ばいでした。月次ベースではガソリン価格が8.6%下落したことが寄与し、全体の物価は小幅なマイナスに転じました。しかし、食料品など他項目の価格は依然として上昇傾向にあります。インフレ率が目標の2%を上回る状態が続いているため、米連邦準備制度理事会（FRB）は政策金利を4〜4.25%に引き上げました。世界的な関税引き上げも物価上昇要因として指摘されており、FRBは目標達成に向けた対応を続ける姿勢です。",
         "vocab": [
           {
-            "word": "offer",
-            "meaning_ja": "提案、申し出",
-            "example_en": "Melrose Industries received a conditional cash buyout offer valued at nearly nine billion pounds."
+            "word": "substantially",
+            "meaning_ja": "大幅に、実質的に",
+            "example_en": "On a monthly basis, prices experienced a small decline because gasoline costs dropped substantially."
           },
           {
-            "word": "private equity",
-            "meaning_ja": "未公開株投資、プライベート・エクイティ",
-            "example_en": "The proposal was made by two American private equity firms, Advent and Bain."
+            "word": "expense",
+            "meaning_ja": "費用、出費",
+            "example_en": "However, other expenses like food continued to rise, and overall inflation remains above the official target."
           },
           {
-            "word": "shares",
-            "meaning_ja": "株、株式",
-            "example_en": "Melrose shares jumped significantly following the announcement of the potential deal."
+            "word": "target",
+            "meaning_ja": "目標",
+            "example_en": "However, other expenses like food continued to rise, and overall inflation remains above the official target."
           },
           {
-            "word": "criticism",
-            "meaning_ja": "批判",
-            "example_en": "This aerospace and defence group previously faced major criticism during a hostile takeover."
+            "word": "tariff",
+            "meaning_ja": "関税",
+            "example_en": "Officials warned that earlier tariffs on global trading partners have also exerted upward pressure on prices."
           },
           {
-            "word": "transaction",
-            "meaning_ja": "取引",
-            "example_en": "The potential transaction represents another departure or loss for the FTSE 100."
+            "word": "borrowing",
+            "meaning_ja": "借り入れ",
+            "example_en": "The central bank plans to maintain higher borrowing costs until price growth slows to its two percent goal."
           }
         ],
         "level": "B2",
-        "discussion_starter": "What are the implications for London's stock market when major UK companies are repeatedly acquired by foreign private equity firms?"
+        "discussion_starter": "Do you believe central banks should keep raising interest rates when energy prices are already falling?"
       }
     ],
     "lifestyle": [
       {
-        "title": "Jensen Huang didn't start the leather jacket trend, and he won't end it either",
-        "link": "https://www.npr.org/2026/12/09/nx-s1-6068124/leather-jacket-jensen-huang-nvidia",
-        "source": "NPR Arts & Life",
-        "published": "Wed, 09 Dec 2026 11:20:13 -0500",
-        "headline_ja": "ジェンセン・フアンと黒のレザージャケットの歴史的背景",
+        "title": "We diet and exercise to live longer. The biggest threat to our lifespans gets much less attention",
+        "link": "https://www.theguardian.com/wellness/ng-interactive/2026/dec/10/supplements-climate-crisis",
+        "source": "Guardian Life & Style",
+        "published": "Thu, 10 Dec 2026 12:00:28 GMT",
+        "headline_ja": "健康寿命を脅かす最大の要因：個人の努力では防げない気候変動の影",
         "en_summary": [
-          "Nvidia CEO Jensen Huang became famous for wearing black leather jackets in the tech industry.",
-          "The black leather jacket has a long history that began as practical motorbike gear over a century ago.",
-          "After World War II and a famous riot in California, the jacket became a symbol of rebellion.",
-          "Marlon Brando and punk bands like the Ramones later helped popularize this edgy look globally.",
-          "Silicon Valley leaders adopted these jackets because traditional business suits are rarely worn there.",
-          "Despite recent style changes by Huang, the leather jacket remains an enduring counterculture symbol."
+          "Many people focus on personal habits like diet and exercise to extend their lifespan.",
+          "However, experts warn that environmental problems like climate change strongly affect how we age.",
+          "Recent heatwaves, air pollution, and wildfire smoke threaten to reverse past gains in life expectancy.",
+          "Health researchers explain that extreme weather can cause biological stress and long-term health risks.",
+          "Climate change also disrupts access to food, clean water, and healthcare services.",
+          "To live longer and healthier lives, society must address environmental threats alongside personal health choices."
         ],
-        "ja_summary": "エヌビディアのCEOであるジェンセン・フアンが愛用する黒のレザージャケットは、テック界だけでなく長い反逆の歴史を持っています。元々はバイク用の実用的な衣類でしたが、第二次世界大戦後や映画の影響で反抗の象徴となりました。マーロン・ブランドやパンクバンドなどもこのスタイルを広める役割を果たしました。シリコンバレーのリーダーたちは、カジュアルなビジネス文化の一環としてこのスタイルを取り入れました。フアンが最近別の服装に変えたものの、レザージャケットの文化的価値と歴史が変わることはありません。",
+        "ja_summary": "長寿を目指す人々の多くは食事や運動といった個人の習慣に注目していますが、気候変動という大きな脅威が見落とされがちです。専門家によると、猛暑や森林火災による大気汚染などの環境危機は、過去100年間に達成された平均寿命の伸びを押し戻す可能性があります。極端な気象は細胞レベルでのストレスや深刻な健康問題を引き起こし、健康的な長寿の質を損ないます。さらに食料不安全や医療の混乱も悪影響を及ぼします。真の健康長寿を実現するには、個人の努力だけでなく社会全体の環境対策が不可欠です。",
         "vocab": [
           {
-            "word": "industry",
-            "meaning_ja": "業界",
-            "example_en": "Nvidia CEO Jensen Huang became famous for wearing black leather jackets in the tech industry."
+            "word": "habits",
+            "meaning_ja": "習慣、癖",
+            "example_en": "Many people focus on personal habits like diet and exercise to extend their lifespan."
           },
           {
-            "word": "practical",
-            "meaning_ja": "実用的な",
-            "example_en": "The black leather jacket has a long history that began as practical motorbike gear over a century ago."
+            "word": "reverse",
+            "meaning_ja": "〜を逆転させる、押し戻す",
+            "example_en": "Recent heatwaves, air pollution, and wildfire smoke threaten to reverse past gains in life expectancy."
           },
           {
-            "word": "symbol",
-            "meaning_ja": "象徴",
-            "example_en": "After World War II and a famous riot in California, the jacket became a symbol of rebellion."
+            "word": "biological",
+            "meaning_ja": "生物学的な、生体の",
+            "example_en": "Health researchers explain that extreme weather can cause biological stress and long-term health risks."
           },
           {
-            "word": "history",
-            "meaning_ja": "歴史",
-            "example_en": "The black leather jacket has a long history that began as practical motorbike gear over a century ago."
+            "word": "disrupts",
+            "meaning_ja": "〜を混乱させる、中断させる",
+            "example_en": "Climate change also disrupts access to food, clean water, and healthcare services."
+          },
+          {
+            "word": "address",
+            "meaning_ja": "（問題などに）取り組む、対処する",
+            "example_en": "To live longer and healthier lives, society must address environmental threats alongside personal health choices."
           }
         ],
         "level": "B2",
-        "discussion_starter": "How does your company's dress code reflect its corporate culture?"
+        "discussion_starter": "Do you think environmental issues like heatwaves affect your personal longevity goals, and what can companies do to protect employee health?"
       },
       {
-        "title": "‘They don’t embody the thick ideal’: why are so many Black women getting BBLs and lip filler?",
-        "link": "https://www.theguardian.com/news/2026/dec/09/why-black-women-bbls-lip-filler-cosmetic-surgery-treatments",
-        "source": "Guardian Life & Style",
-        "published": "Wed, 09 Dec 2026 14:31:34 GMT",
-        "headline_ja": "黒人女性の間で広がる美容整形と理想の体型を巡るプレッシャー",
+        "title": "Why Princess Diana's beloved revenge dress sold for $7.2 million",
+        "link": "https://www.npr.org/2026/12/10/nx-s1-6070767/princess-diana-revenge-dress-auction-sothebys",
+        "source": "NPR Arts & Life",
+        "published": "Thu, 10 Dec 2026 04:44:25 -0500",
+        "headline_ja": "ダイアナ元妃の「リベンジ・ドレス」が720万ドルで落札、衣類最高額の記録更新",
         "en_summary": [
-          "Many Black women are increasingly turning to cosmetic procedures like BBL surgery and lip fillers.",
-          "Research shows that body dissatisfaction often stems from failing to match a specific thick ideal.",
-          "Statistics reveal a significant rise in butt augmentation and lip filler procedures among Black patients.",
-          "This trend creates heavy social pressure for women to naturally possess exaggerated hourglass figures.",
-          "Experts note that society often appreciates Black culture without fully supporting Black people.",
-          "Ultimately, these beauty standards cause deep racial insecurity and complicated personal dilemmas."
+          "Princess Diana's iconic black dress sold at an auction for $7.2 million including fees.",
+          "This sale set a new world record for any fashion item sold at an auction.",
+          "Diana wore the famous dress in 1994 right after her husband publicly admitted to infidelity.",
+          "Fashion experts say this moment popularized the concept of revenge dressing after a breakup.",
+          "A museum in Chile acquired the dress and plans to display it in Paris in 2027.",
+          "The dress remains a powerful symbol of how Diana silently controlled her own public story."
         ],
-        "ja_summary": "多くの黒人女性の間で、BBL手術やリップフィラーなどの美容整形を受ける人が増加しています。調査によると、理想とされる「豊かな体型」に達していないという不満がこの背景にあります。統計では、黒人患者の間で豊尻手術やリップフィラーの需要が大幅に増加していることが示されています。この流行は、女性たちに対して誇張された砂時計型の体型を維持する大きなプレッシャーを与えています。専門家は、社会が黒人文化を好む一方で黒人自身を軽視している現状を指摘しています。結果として、これらの美の基準は深い人種的不安感を引き起こしています。",
+        "ja_summary": "ダイアナ元妃が着用した有名な黒の「リベンジ・ドレス」が、オークションで手数料込み720万ドル（約11億円）で落札され、衣料品としての世界最高額記録を更新しました。このドレスは1994年、当時のチャールズ皇太子がテレビで不貞を公表した直後に着用されたものです。専門家は、この出来事が破局後の洗練された服装を意味する「リベンジ・ドレッシング」という概念を広めたと指摘します。落札したチリの博物館は、2027年にパリで展示する予定です。ドレスは元妃が言葉を使わずに自身の物語を語った象徴として残っています。",
         "vocab": [
           {
-            "word": "procedure",
-            "meaning_ja": "施術、手術",
-            "example_en": "Many Black women are increasingly turning to cosmetic procedures like BBL surgery and lip fillers."
+            "word": "auction",
+            "meaning_ja": "オークション、競売",
+            "example_en": "Princess Diana's iconic black dress sold at an auction for $7.2 million including fees."
           },
           {
-            "word": "research",
-            "meaning_ja": "研究、調査",
-            "example_en": "Research shows that body dissatisfaction often stems from failing to match a specific thick ideal."
+            "word": "record",
+            "meaning_ja": "最高記録、実績",
+            "example_en": "This sale set a new world record for any fashion item sold at an auction."
           },
           {
-            "word": "significant",
-            "meaning_ja": "重要な、かなりの",
-            "example_en": "Statistics reveal a significant rise in butt augmentation and lip filler procedures among Black patients."
+            "word": "publicly",
+            "meaning_ja": "公に、表立って",
+            "example_en": "Diana wore the famous dress in 1994 right after her husband publicly admitted to infidelity."
           },
           {
-            "word": "pressure",
-            "meaning_ja": "プレッシャー、圧力",
-            "example_en": "This trend creates heavy social pressure for women to naturally possess exaggerated hourglass figures."
+            "word": "concept",
+            "meaning_ja": "概念、考え方",
+            "example_en": "Fashion experts say this moment popularized the concept of revenge dressing after a breakup."
           },
           {
-            "word": "standard",
-            "meaning_ja": "基準",
-            "example_en": "Ultimately, these beauty standards cause deep racial insecurity and complicated personal dilemmas."
+            "word": "acquired",
+            "meaning_ja": "〜を取得した、買い取った",
+            "example_en": "A museum in Chile acquired the dress and plans to display it in Paris in 2027."
           }
         ],
         "level": "B2",
-        "discussion_starter": "What impact do social media beauty standards have on people's self-esteem?"
+        "discussion_starter": "Why do you think iconic pop culture and fashion items command such high prices at public auctions?"
       }
     ],
     "culture": [
       {
-        "title": "‘Why am I doing your job for you?’ How the music industry is exploiting unpaid fans for their expertise",
-        "link": "https://www.theguardian.com/music/2026/dec/09/pop-fans-online-promotion-marketing-pages-accounts-unpaid-labour",
+        "title": "Don McLean, American Pie and Vincent singer-songwriter, dies aged 81",
+        "link": "https://www.theguardian.com/music/2026/dec/10/don-mclean-dies-american-pie",
         "source": "Guardian Culture",
-        "published": "Wed, 09 Dec 2026 15:00:42 GMT",
-        "headline_ja": "音楽業界が熱心なファンを無給でマーケティングに利用している実態",
+        "published": "Thu, 10 Dec 2026 21:33:07 GMT",
+        "headline_ja": "「アメリカン・パイ」の歌手ドン・マクリーン氏が81歳で死去",
         "en_summary": [
-          "Major record labels are increasingly exploiting dedicated fans who run popular social media fan pages without financial compensation.",
-          "Young fans often start these online communities simply to connect with peers who share similar musical tastes.",
-          "However, entertainment agencies frequently approach these individuals to moderate channels, share insights, and manage campaigns for free.",
-          "Industry experts argue that this practice mirrors the controversial unpaid internship culture within the broader creative sector.",
-          "Some major labels even pressure successful account runners to sign over control by threatening them with copyright lawsuits.",
-          "While creators feel grateful for official status, they end up spending full days managing content and collaborating with brands unpaid."
+          "Famous American singer-songwriter Don McLean has passed away at the age of 81.",
+          "He was best known for his 1971 hit song 'American Pie' as well as 'Vincent'.",
+          "His brand manager confirmed that he died of cardiac arrest in California.",
+          "The health issue was brought on by complications related to heart disease.",
+          "His manager praised him as a unique musical genius and a dedicated client."
         ],
-        "ja_summary": "大手レコード会社が、人気のあるSNSファンページを運営する熱心なファンを無給で利用している実態が明らかになりました。若いファンたちは純粋な交流目的でコミュニティを始めますが、やがてレーベル側から無償での運営協力や市場調査への協力を求められます。専門家はこの手法を、クリエイティブ業界における問題ある無給インターン文化の再来だと批判しています。さらに、人気アカウントに対して著作権侵害の訴訟をちらつかせ、管理権の譲渡を迫るケースもあると指摘されています。公式のステータスを得て喜ぶファンもいますが、実際にはブランドとのタイアップやコンテンツ管理に長時間タダ働きさせられているのが現状です。",
+        "ja_summary": "「アメリカン・パイ」や「ビンセント」などの名曲で知られるアメリカのシンガーソングライター、ドン・マクリーン氏が81歳で死去しました。心臓病の合併症による心停止が原因で、カリフォルニア州の医療センターで亡くなったことが発表されました。彼のブランドマネージャーであるカート・ウェブスター氏が訃報を確認し、マクリーン氏を比類なき音楽の天才であり、大切な友人かつクライアントであったと称賛し追悼しました。",
         "vocab": [
           {
-            "word": "compensation",
-            "meaning_ja": "報酬、給与",
-            "example_en": "Major record labels are increasingly exploiting dedicated fans who run popular social media fan pages without financial compensation."
+            "word": "singer-songwriter",
+            "meaning_ja": "シンガーソングライター",
+            "example_en": "Famous American singer-songwriter Don McLean has passed away at the age of 81."
           },
           {
-            "word": "campaigns",
-            "meaning_ja": "キャンペーン、宣伝活動",
-            "example_en": "However, entertainment agencies frequently approach these individuals to moderate channels, share insights, and manage campaigns for free."
+            "word": "cardiac arrest",
+            "meaning_ja": "心停止",
+            "example_en": "His brand manager confirmed that he died of cardiac arrest in California."
           },
           {
-            "word": "experts",
-            "meaning_ja": "専門家",
-            "example_en": "Industry experts argue that this practice mirrors the controversial unpaid internship culture within the broader creative sector."
+            "word": "complication",
+            "meaning_ja": "合併症",
+            "example_en": "The health issue was brought on by complications related to heart disease."
           },
           {
-            "word": "control",
-            "meaning_ja": "管理権、支配",
-            "example_en": "Some major labels even pressure successful account runners to sign over control by threatening them with copyright lawsuits."
+            "word": "brand manager",
+            "meaning_ja": "ブランドマネージャー",
+            "example_en": "His brand manager confirmed that he died of cardiac arrest in California."
+          },
+          {
+            "word": "genius",
+            "meaning_ja": "天才",
+            "example_en": "His manager praised him as a unique musical genius and a dedicated client."
           }
         ],
-        "level": "B2",
-        "discussion_starter": "Do you think companies should pay fans who help market products or artists on social media?"
+        "level": "B1",
+        "discussion_starter": "What is your favorite classic English song, and why does it leave a lasting impression on you?"
       },
       {
-        "title": "Forget Barbenheimer! Brace yourself for Dunesday – and the $1,000 ticket",
-        "link": "https://www.theguardian.com/film/2026/dec/09/barbenheimer-dunesday-dune-part-three-avengers-doomsday-cinemaxxing",
-        "source": "Guardian Culture",
-        "published": "Wed, 09 Dec 2026 05:00:03 GMT",
-        "headline_ja": "映画業界の変化：大作の直接対決とプレミアム上映の時代",
+        "title": "AI firms want Australia to change copyright laws - artists are crying foul",
+        "link": "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Entertainment & Arts",
+        "published": "Thu, 10 Dec 2026 19:28:58 GMT",
+        "headline_ja": "AI企業の著作権法改正要求にオーストラリアのアーティストらが猛反発",
         "en_summary": [
-          "Two massive blockbuster movies are scheduled to open at the box office on the same weekend, sparking industry excitement.",
-          "Industry analysts suggest these two major films will not cannibalize each other because superfans will likely watch both.",
-          "Meanwhile, ticket prices for premium formats like IMAX have risen significantly compared to standard cinema admissions.",
-          "Despite a general decline in total audience numbers, theater chains are generating high revenues from dedicated moviegoers.",
-          "Cinemas are shifting their business model away from high-volume attendance toward premium pricing for committed fans.",
-          "This high-end approach marks a dramatic change from the origins of cheap entertainment during the early twentieth century."
+          "Major artificial intelligence companies are asking Australia to modify its current copyright rules.",
+          "These proposed changes would allow tech firms to train AI models using creative works more easily.",
+          "In response, prominent musicians and authors have launched a strong campaign against the plan.",
+          "AI developers are offering large investments in Australian infrastructure to gain support from the government.",
+          "Critics fear the country could become a refuge where companies can take creative content without fair compensation.",
+          "Meanwhile, other nations have already rejected similar proposals following major opposition from local creators."
         ],
-        "ja_summary": "週末の興行収入で大作映画2本が同時に公開されることになり、業界で大きな話題となっています。アナリストらは、熱狂的なファンが両方の作品を観に行くため、客足を奪い合うことはないと予測しています。その一方で、IMAXをはじめとするプレミアムスクリーンのチケット価格は、通常の映画鑑賞料金に比べて大幅に上昇しています。全体の観客数が減少傾向にあるにもかかわらず、映画館側は熱心な映画ファンから高い収益を上げることに成功しています。このように、かつての大衆的な安価な娯楽から、少数のファンから高額な料金を得るプレミアム化へとビジネスモデルが大きく変化しています。",
+        "ja_summary": "OpenAIやAnthropicなどの大手AI企業が、著作権法の改正をオーストラリア政府に働きかけています。法改正が実現すれば、許可なく著作物を使ってAIモデルを学習させることが極めて容易になります。これに対し、エルトン・ジョン氏をはじめとする著名な音楽家や作家が猛反発し、反対運動を展開しています。AI企業は巨額のインフラ投資を提示していますが、批判派はオーストラリアが文化素材の不法利用地帯になりかねないと懸念しています。英国など他国はクリエイター側の反対を受けて同様の提案をすでに拒否しています。",
         "vocab": [
           {
-            "word": "blockbuster",
-            "meaning_ja": "大ヒット作、超大作",
-            "example_en": "Two massive blockbuster movies are scheduled to open at the box office on the same weekend, sparking industry excitement."
+            "word": "copyright",
+            "meaning_ja": "著作権",
+            "example_en": "Major artificial intelligence companies are asking Australia to modify its current copyright rules."
           },
           {
-            "word": "analysts",
-            "meaning_ja": "アナリスト、分析家",
-            "example_en": "Industry analysts suggest these two major films will not cannibalize each other because superfans will likely watch both."
+            "word": "train",
+            "meaning_ja": "（AIモデルなどを）学習させる",
+            "example_en": "These proposed changes would allow tech firms to train AI models using creative works more easily."
           },
           {
-            "word": "ticket",
-            "meaning_ja": "切符、入場券",
-            "example_en": "Meanwhile, ticket prices for premium formats like IMAX have risen significantly compared to standard cinema admissions."
+            "word": "campaign",
+            "meaning_ja": "反対運動、キャンペーン",
+            "example_en": "In response, prominent musicians and authors have launched a strong campaign against the plan."
           },
           {
-            "word": "model",
-            "meaning_ja": "モデル、方式",
-            "example_en": "Cinemas are shifting their business model away from high-volume attendance toward premium pricing for committed fans."
+            "word": "investment",
+            "meaning_ja": "投資",
+            "example_en": "AI developers are offering large investments in Australian infrastructure to gain support from the government."
+          },
+          {
+            "word": "compensation",
+            "meaning_ja": "対価、補償",
+            "example_en": "Critics fear the country could become a refuge where companies can take creative content without fair compensation."
           }
         ],
         "level": "B2",
-        "discussion_starter": "Would you be willing to pay extra money for a premium cinematic experience like IMAX?"
+        "discussion_starter": "Should tech companies be allowed to use copyrighted artistic works to train AI models without compensating creators?"
       }
     ]
   }
