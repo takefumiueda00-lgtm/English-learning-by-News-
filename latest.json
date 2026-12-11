@@ -1,280 +1,276 @@
 {
-  "date": "2026-12-11",
-  "model": "gemini-3.6-flash",
+  "date": "2026-12-12",
+  "model": "gemini-3.8-flash",
   "categories": {
     "business": [
       {
-        "title": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
-        "link": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
+        "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
+        "link": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss",
         "source": "BBC Business",
-        "published": "Thu, 10 Dec 2026 21:17:19 GMT",
-        "headline_ja": "エヌビディアCEO、密輸対策で半導体販売モデルを刷新へ",
+        "published": "Fri, 11 Dec 2026 13:53:36 GMT",
+        "headline_ja": "米イラン和平への期待から原油価格が8月以来の安値に下落",
         "en_summary": [
-          "Nvidia will change how it sells AI technology by keeping ownership of its computer systems.",
-          "Chief executive Jensen Huang announced this overhaul to prevent advanced chips from being smuggled into China.",
-          "Under the new plan, the firm will track where the equipment goes and share intelligence with the US government.",
-          "The move follows admissions that Nvidia products reached China through third-party intermediaries despite export restrictions.",
-          "Huang also offered an apology to lawmakers for a potential security breach involving his personal devices and an affair.",
-          "Lawmakers plan to intensify their scrutiny as congressional hearings continue next week."
+          "Oil prices dropped sharply to their lowest level since August, falling below 85 dollars per barrel.",
+          "The decline followed a US House resolution to curb military actions against Iran and the replacement of Israel's prime minister.",
+          "Market analysts believe the political changes might lead to a lasting peace deal and ease Middle East tensions.",
+          "Lower crude prices dragged down shares of major energy companies like BP and Shell in London.",
+          "Meanwhile, Asian stock markets suffered big losses due to growing anxiety over returns on artificial intelligence investments.",
+          "Investors are also worried about potential interest rate hikes from central banks, which could raise borrowing costs for tech firms."
         ],
-        "ja_summary": "米エヌビディアのジェンスン・フアンCEOは、中国へのAI半導体の密輸を防ぐため、販売モデルを抜本的に刷新する方針を米議会で明らかにしました。新方式では完成したコンピューターシステムの所有権を自社で保持し、使用状況を監視して米政府と情報共有を行います。同社製半導体が仲介業者を通じて中国へ不正流出していたことが背景にあります。また、フアン氏は中国スパイ疑惑のある女性との不倫や、電子機器の管理に関する自身の判断ミスを謝罪しました。米議会による関連の追及は今後さらに強まる見通しです。",
+        "ja_summary": "米イラン戦争の終結期待が高まったことで、原油価格が急落し8月以来の安値となる1バレル85ドル未満を記録しました。米下院が対イラン軍事行動を制限する決議案を可決したことや、イスラエルでネタニヤフ首相が退任したことが下落の背景にあります。この原油安によりBPやシェルなど大手エネルギー株が売られ、英市場を押し下げました。一方で、世界市場ではAI投資の収益性に対する不透明感からアジアを中心に株価が大幅下落しました。米英の中央銀行による追加利上げ観測も、借入負担の重いハイテク企業を中心に投資家の警戒感を高めています。",
         "vocab": [
           {
-            "word": "ownership",
-            "meaning_ja": "所有権",
-            "example_en": "Nvidia will change how it sells AI technology by keeping ownership of its computer systems."
+            "word": "curb",
+            "meaning_ja": "〜を抑制する、制限する",
+            "example_en": "The decline followed a US House resolution to curb military actions against Iran and the replacement of Israel's prime minister."
           },
           {
-            "word": "overhaul",
-            "meaning_ja": "全面的な見直し、刷新",
-            "example_en": "Chief executive Jensen Huang announced this overhaul to prevent advanced chips from being smuggled into China."
+            "word": "replacement",
+            "meaning_ja": "交代、後任",
+            "example_en": "The decline followed a US House resolution to curb military actions against Iran and the replacement of Israel's prime minister."
           },
           {
-            "word": "smuggle",
-            "meaning_ja": "密輸する",
-            "example_en": "Chief executive Jensen Huang announced this overhaul to prevent advanced chips from being smuggled into China."
+            "word": "lasting",
+            "meaning_ja": "永続的な、長続きする",
+            "example_en": "Market analysts believe the political changes might lead to a lasting peace deal and ease Middle East tensions."
           },
           {
-            "word": "apology",
-            "meaning_ja": "謝罪",
-            "example_en": "Huang also offered an apology to lawmakers for a potential security breach involving his personal devices and an affair."
-          },
-          {
-            "word": "intensify",
-            "meaning_ja": "強める、激化させる",
-            "example_en": "Lawmakers plan to intensify their scrutiny as congressional hearings continue next week."
+            "word": "borrowing costs",
+            "meaning_ja": "借入コスト、金利負担",
+            "example_en": "Investors are also worried about potential interest rate hikes from central banks, which could raise borrowing costs for tech firms."
           }
         ],
         "level": "B2",
-        "discussion_starter": "How effective do you think retaining ownership of AI hardware will be in preventing global smuggling and diversion?"
+        "discussion_starter": "How do you think lower oil prices and rising interest rates will impact your industry's business plans next year?"
       },
       {
-        "title": "US inflation steady at 3.7% - here's what is happening with prices",
-        "link": "https://www.bbc.co.uk/news/articles/cwy8lx3pg4k2o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Business",
-        "published": "Thu, 10 Dec 2026 14:37:50 GMT",
-        "headline_ja": "米インフレ率は3.7％で横ばい、ガソリン安が月次物価を抑制",
+        "title": "Stocks tumble as investors shift away from AI",
+        "link": "https://www.npr.org/2026/12/11/nx-s1-6072184/stocks-tumble-as-investors-shift-away-from-ai",
+        "source": "NPR Business",
+        "published": "Fri, 11 Dec 2026 04:41:03 -0500",
+        "headline_ja": "投資家がAIから資金を引き離し株価が急落、サイバーセキュリティへシフト",
         "en_summary": [
-          "United States consumer inflation stood at 3.7 percent over the year to November, matching the rate from September.",
-          "On a monthly basis, prices experienced a small decline because gasoline costs dropped substantially.",
-          "However, other expenses like food continued to rise, and overall inflation remains above the official target.",
-          "To cool down spending and bring rates lower, the Federal Reserve increased interest rates to between 4 and 4.25 percent.",
-          "Officials warned that earlier tariffs on global trading partners have also exerted upward pressure on prices.",
-          "The central bank plans to maintain higher borrowing costs until price growth slows to its two percent goal."
+          "Major US stock indexes tumbled on Thursday, with the Dow and Nasdaq both falling over three percent.",
+          "Higher core inflation and interest rate hikes by the Federal Reserve made risky market bets much more expensive.",
+          "Confidence in aggressive artificial intelligence investments has decreased due to financing struggles and recent industry scandals.",
+          "Consequently, investors are shifting capital toward cybersecurity companies to protect against rising AI-enabled cyberattacks.",
+          "Traditional consumer companies like Costco and Coca-Cola are also attracting investors who prefer safer and more boring assets.",
+          "Despite the recent downturn, long-term market trends remain positive after an exceptional four-year bull market."
         ],
-        "ja_summary": "11月までの1年間の米インフレ率は3.7%となり、9月までの水準と同じ横ばいでした。月次ベースではガソリン価格が8.6%下落したことが寄与し、全体の物価は小幅なマイナスに転じました。しかし、食料品など他項目の価格は依然として上昇傾向にあります。インフレ率が目標の2%を上回る状態が続いているため、米連邦準備制度理事会（FRB）は政策金利を4〜4.25%に引き上げました。世界的な関税引き上げも物価上昇要因として指摘されており、FRBは目標達成に向けた対応を続ける姿勢です。",
+        "ja_summary": "木曜日の米国株式市場で主要指数が急落し、ダウ平均とナスダックはともに3％超下落しました。コアインフレ率の上昇と米連邦準備制度理事会（FRB）の利上げにより、資金調達コストが増加しリスク投資が敬遠されています。また、データセンター建設の一時停止やエヌビディアを巡る問題から、成長期待先行のAI投資への信頼が低下しました。その結果、投資家はAI悪用型サイバー攻撃の急増に対応するサイバーセキュリティ企業や、コカ・コーラなど堅実なディフェンシブ株へ資金をシフトさせています。直近の相場は荒れているものの、長期的な強気相場の基調は維持されています。",
         "vocab": [
           {
-            "word": "substantially",
-            "meaning_ja": "大幅に、実質的に",
-            "example_en": "On a monthly basis, prices experienced a small decline because gasoline costs dropped substantially."
+            "word": "tumble",
+            "meaning_ja": "急落する、暴落する",
+            "example_en": "Major US stock indexes tumbled on Thursday, with the Dow and Nasdaq both falling over three percent."
           },
           {
-            "word": "expense",
-            "meaning_ja": "費用、出費",
-            "example_en": "However, other expenses like food continued to rise, and overall inflation remains above the official target."
+            "word": "aggressive",
+            "meaning_ja": "積極的な、攻めの",
+            "example_en": "Confidence in aggressive artificial intelligence investments has decreased due to financing struggles and recent industry scandals."
           },
           {
-            "word": "target",
-            "meaning_ja": "目標",
-            "example_en": "However, other expenses like food continued to rise, and overall inflation remains above the official target."
+            "word": "capital",
+            "meaning_ja": "資金、資本",
+            "example_en": "Consequently, investors are shifting capital toward cybersecurity companies to protect against rising AI-enabled cyberattacks."
           },
           {
-            "word": "tariff",
-            "meaning_ja": "関税",
-            "example_en": "Officials warned that earlier tariffs on global trading partners have also exerted upward pressure on prices."
+            "word": "downturn",
+            "meaning_ja": "下落、低迷、後退",
+            "example_en": "Despite the recent downturn, long-term market trends remain positive after an exceptional four-year bull market."
           },
           {
-            "word": "borrowing",
-            "meaning_ja": "借り入れ",
-            "example_en": "The central bank plans to maintain higher borrowing costs until price growth slows to its two percent goal."
+            "word": "exceptional",
+            "meaning_ja": "並外れた、異例の",
+            "example_en": "Despite the recent downturn, long-term market trends remain positive after an exceptional four-year bull market."
           }
         ],
         "level": "B2",
-        "discussion_starter": "Do you believe central banks should keep raising interest rates when energy prices are already falling?"
+        "discussion_starter": "Do you agree with the strategy of shifting investment from AI tech leaders to defensive sectors like cybersecurity?"
       }
     ],
     "lifestyle": [
       {
-        "title": "We diet and exercise to live longer. The biggest threat to our lifespans gets much less attention",
-        "link": "https://www.theguardian.com/wellness/ng-interactive/2026/dec/10/supplements-climate-crisis",
+        "title": "The secrets to living a long and healthy life",
+        "link": "https://www.theguardian.com/lifeandstyle/2026/dec/11/secrets-to-living-long-healthy-life",
         "source": "Guardian Life & Style",
-        "published": "Thu, 10 Dec 2026 12:00:28 GMT",
-        "headline_ja": "健康寿命を脅かす最大の要因：個人の努力では防げない気候変動の影",
+        "published": "Fri, 11 Dec 2026 15:00:08 GMT",
+        "headline_ja": "健康長寿ビジネスの誇大広告と科学的真実",
         "en_summary": [
-          "Many people focus on personal habits like diet and exercise to extend their lifespan.",
-          "However, experts warn that environmental problems like climate change strongly affect how we age.",
-          "Recent heatwaves, air pollution, and wildfire smoke threaten to reverse past gains in life expectancy.",
-          "Health researchers explain that extreme weather can cause biological stress and long-term health risks.",
-          "Climate change also disrupts access to food, clean water, and healthcare services.",
-          "To live longer and healthier lives, society must address environmental threats alongside personal health choices."
+          "The longevity industry has grown rapidly, offering expensive treatments and promising longer lifespans.",
+          "However, scientific experts warn that there is very little proof that supplements actually extend human life.",
+          "Researchers point out that proper clinical trials for human longevity are extremely difficult to complete.",
+          "Popular ideas such as blue zones have faced serious skepticism due to record-keeping errors.",
+          "Scientists also caution that commercial tests claiming to measure biological age lack official regulatory approval.",
+          "Instead, experts emphasize that a major portion of lifespan depends on environmental factors outside individual control."
         ],
-        "ja_summary": "長寿を目指す人々の多くは食事や運動といった個人の習慣に注目していますが、気候変動という大きな脅威が見落とされがちです。専門家によると、猛暑や森林火災による大気汚染などの環境危機は、過去100年間に達成された平均寿命の伸びを押し戻す可能性があります。極端な気象は細胞レベルでのストレスや深刻な健康問題を引き起こし、健康的な長寿の質を損ないます。さらに食料不安全や医療の混乱も悪影響を及ぼします。真の健康長寿を実現するには、個人の努力だけでなく社会全体の環境対策が不可欠です。",
+        "ja_summary": "急成長する長寿産業では高額な治療やサプリメントが宣伝されていますが、専門家は科学的根拠が乏しいと指摘しています。人間の寿命を調べる臨床試験には何十年もかかるため、効果の実証は極めて困難です。また、長寿地域とされる「ブルーゾーン」の信憑性も記録不備などから疑問視されています。生物学的年齢を測定すると謳う検査も公的な承認基準がありません。専門家によると、寿命の最大8割は水質や大気汚染といった個人の努力だけでは制御できない環境要因（エクスポソーム）に左右されると強調されています。",
         "vocab": [
           {
-            "word": "habits",
-            "meaning_ja": "習慣、癖",
-            "example_en": "Many people focus on personal habits like diet and exercise to extend their lifespan."
+            "word": "longevity",
+            "meaning_ja": "寿命、長寿",
+            "example_en": "The longevity industry has grown rapidly, offering expensive treatments and promising longer lifespans."
           },
           {
-            "word": "reverse",
-            "meaning_ja": "〜を逆転させる、押し戻す",
-            "example_en": "Recent heatwaves, air pollution, and wildfire smoke threaten to reverse past gains in life expectancy."
+            "word": "proof",
+            "meaning_ja": "証拠、証明",
+            "example_en": "However, scientific experts warn that there is very little proof that supplements actually extend human life."
           },
           {
-            "word": "biological",
-            "meaning_ja": "生物学的な、生体の",
-            "example_en": "Health researchers explain that extreme weather can cause biological stress and long-term health risks."
+            "word": "skepticism",
+            "meaning_ja": "懐疑的な見方、疑念",
+            "example_en": "Popular ideas such as blue zones have faced serious skepticism due to record-keeping errors."
           },
           {
-            "word": "disrupts",
-            "meaning_ja": "〜を混乱させる、中断させる",
-            "example_en": "Climate change also disrupts access to food, clean water, and healthcare services."
+            "word": "caution",
+            "meaning_ja": "警告する、注意を促す",
+            "example_en": "Scientists also caution that commercial tests claiming to measure biological age lack official regulatory approval."
           },
           {
-            "word": "address",
-            "meaning_ja": "（問題などに）取り組む、対処する",
-            "example_en": "To live longer and healthier lives, society must address environmental threats alongside personal health choices."
+            "word": "emphasize",
+            "meaning_ja": "強調する",
+            "example_en": "Instead, experts emphasize that a major portion of lifespan depends on environmental factors outside individual control."
           }
         ],
         "level": "B2",
-        "discussion_starter": "Do you think environmental issues like heatwaves affect your personal longevity goals, and what can companies do to protect employee health?"
+        "discussion_starter": "Do you believe that personal wellness investments are worth the high cost, or is health mostly determined by external factors?"
       },
       {
-        "title": "Why Princess Diana's beloved revenge dress sold for $7.2 million",
-        "link": "https://www.npr.org/2026/12/10/nx-s1-6070767/princess-diana-revenge-dress-auction-sothebys",
+        "title": "Guggenheim Abu Dhabi opens, casting a light on global pop art",
+        "link": "https://www.npr.org/2026/12/11/g-s1-158936/abu-dhabi-guggenheim-uae-art",
         "source": "NPR Arts & Life",
-        "published": "Thu, 10 Dec 2026 04:44:25 -0500",
-        "headline_ja": "ダイアナ元妃の「リベンジ・ドレス」が720万ドルで落札、衣類最高額の記録更新",
+        "published": "Fri, 11 Dec 2026 13:26:52 -0500",
+        "headline_ja": "グッゲンハイム・アブダビが開館、世界的ポップアートと地域作品を融合",
         "en_summary": [
-          "Princess Diana's iconic black dress sold at an auction for $7.2 million including fees.",
-          "This sale set a new world record for any fashion item sold at an auction.",
-          "Diana wore the famous dress in 1994 right after her husband publicly admitted to infidelity.",
-          "Fashion experts say this moment popularized the concept of revenge dressing after a breakup.",
-          "A museum in Chile acquired the dress and plans to display it in Paris in 2027.",
-          "The dress remains a powerful symbol of how Diana silently controlled her own public story."
+          "The Guggenheim Abu Dhabi has officially opened to the public twenty years after its original conception.",
+          "The massive museum was designed by the late renowned architect Frank Gehry and dwarfs its New York counterpart.",
+          "The structure features huge cones inspired by traditional regional wind towers to manage airflow and natural light.",
+          "Inside, the institution displays famous Western masterpieces by artists like Andy Warhol and Roy Lichtenstein.",
+          "Curators deliberately placed these famous pieces alongside works by contemporary Arab, African, and Asian artists.",
+          "This diverse display aims to challenge traditional Western art history and represent a broader global perspective."
         ],
-        "ja_summary": "ダイアナ元妃が着用した有名な黒の「リベンジ・ドレス」が、オークションで手数料込み720万ドル（約11億円）で落札され、衣料品としての世界最高額記録を更新しました。このドレスは1994年、当時のチャールズ皇太子がテレビで不貞を公表した直後に着用されたものです。専門家は、この出来事が破局後の洗練された服装を意味する「リベンジ・ドレッシング」という概念を広めたと指摘します。落札したチリの博物館は、2027年にパリで展示する予定です。ドレスは元妃が言葉を使わずに自身の物語を語った象徴として残っています。",
+        "ja_summary": "構想から20年を経て、グッゲンハイム・アブダビ美術館が一般公開されました。故フランク・ゲーリーが設計した建物はニューヨークの美術館を大幅に上回る規模で、伝統的な風の塔に着想を得た円錐形の巨大な構造が特徴です。館内にはアンディ・ウォーホルやロイ・リキテンスタインなどの欧米の名作が展示されています。同時にアラブ、アフリカ、アジアの現代作家の作品も同等の扱いで並べられており、従来の西洋中心の美術史を解体し、多様なグローバルな視点を提示することを目指しています。",
         "vocab": [
           {
-            "word": "auction",
-            "meaning_ja": "オークション、競売",
-            "example_en": "Princess Diana's iconic black dress sold at an auction for $7.2 million including fees."
+            "word": "conception",
+            "meaning_ja": "構想、発案",
+            "example_en": "The Guggenheim Abu Dhabi has officially opened to the public twenty years after its original conception."
           },
           {
-            "word": "record",
-            "meaning_ja": "最高記録、実績",
-            "example_en": "This sale set a new world record for any fashion item sold at an auction."
+            "word": "renowned",
+            "meaning_ja": "高名な、有名な",
+            "example_en": "The massive museum was designed by the late renowned architect Frank Gehry and dwarfs its New York counterpart."
           },
           {
-            "word": "publicly",
-            "meaning_ja": "公に、表立って",
-            "example_en": "Diana wore the famous dress in 1994 right after her husband publicly admitted to infidelity."
+            "word": "masterpiece",
+            "meaning_ja": "傑作、名作",
+            "example_en": "Inside, the institution displays famous Western masterpieces by artists like Andy Warhol and Roy Lichtenstein."
           },
           {
-            "word": "concept",
-            "meaning_ja": "概念、考え方",
-            "example_en": "Fashion experts say this moment popularized the concept of revenge dressing after a breakup."
+            "word": "deliberately",
+            "meaning_ja": "意図的に、計画的に",
+            "example_en": "Curators deliberately placed these famous pieces alongside works by contemporary Arab, African, and Asian artists."
           },
           {
-            "word": "acquired",
-            "meaning_ja": "〜を取得した、買い取った",
-            "example_en": "A museum in Chile acquired the dress and plans to display it in Paris in 2027."
+            "word": "perspective",
+            "meaning_ja": "視点、観点",
+            "example_en": "This diverse display aims to challenge traditional Western art history and represent a broader global perspective."
           }
         ],
         "level": "B2",
-        "discussion_starter": "Why do you think iconic pop culture and fashion items command such high prices at public auctions?"
+        "discussion_starter": "How do you think displaying non-Western art alongside famous Western masterpieces changes the global art market?"
       }
     ],
     "culture": [
       {
-        "title": "Don McLean, American Pie and Vincent singer-songwriter, dies aged 81",
-        "link": "https://www.theguardian.com/music/2026/dec/10/don-mclean-dies-american-pie",
+        "title": "Gotye sues Doechii for $10m, claiming uncleared sampling in Anxiety",
+        "link": "https://www.theguardian.com/music/2026/dec/11/gotye-sues-doechii-sampling-anxiety",
         "source": "Guardian Culture",
-        "published": "Thu, 10 Dec 2026 21:33:07 GMT",
-        "headline_ja": "「アメリカン・パイ」の歌手ドン・マクリーン氏が81歳で死去",
+        "published": "Fri, 11 Dec 2026 20:24:34 GMT",
+        "headline_ja": "歌手ゴティエ、楽曲の無断サンプリングを巡りドーチーを1000万ドルで提訴",
         "en_summary": [
-          "Famous American singer-songwriter Don McLean has passed away at the age of 81.",
-          "He was best known for his 1971 hit song 'American Pie' as well as 'Vincent'.",
-          "His brand manager confirmed that he died of cardiac arrest in California.",
-          "The health issue was brought on by complications related to heart disease.",
-          "His manager praised him as a unique musical genius and a dedicated client."
+          "Musician Gotye has filed a lawsuit against rapper Doechii and her record labels for ten million dollars.",
+          "He claims that her 2025 hit song Anxiety used a major sample of his famous 2011 track without permission.",
+          "Although Doechii publicly thanked Gotye and credited him as a songwriter, he says he never approved the deal.",
+          "The two sides held negotiations before and after the release, but they failed to reach an agreement on royalty payments.",
+          "Gotye's legal team states that the record company released the track anyway and falsely claimed a deal was already finalized.",
+          "Because Gotye has not received any money from the successful release, he is now asking the court for compensation."
         ],
-        "ja_summary": "「アメリカン・パイ」や「ビンセント」などの名曲で知られるアメリカのシンガーソングライター、ドン・マクリーン氏が81歳で死去しました。心臓病の合併症による心停止が原因で、カリフォルニア州の医療センターで亡くなったことが発表されました。彼のブランドマネージャーであるカート・ウェブスター氏が訃報を確認し、マクリーン氏を比類なき音楽の天才であり、大切な友人かつクライアントであったと称賛し追悼しました。",
+        "ja_summary": "ミュージシャンのゴティエが、自身の代表曲の音源を無断でサンプリングされたとして、ラッパーのドーチーと所属レーベルを相手取り1000万ドルの訴訟を起こしました。問題となっているのはドーチーの2025年のヒット曲「Anxiety」で、ゴティエの2011年の世界的ヒット曲の音源が大きく使われています。ドーチー側はクレジット表記を行い公の場で感謝を述べていましたが、ゴティエ側は利用許諾を出しておらず、収益も一切受け取っていないと主張しています。公式リリース前後の交渉で印税配分を巡る合意に至りませんでしたが、レーベル側は無許可のまま楽曲を発売したとされています。ゴティエ側は裁判で正当な支払いを求めています。",
         "vocab": [
           {
-            "word": "singer-songwriter",
-            "meaning_ja": "シンガーソングライター",
-            "example_en": "Famous American singer-songwriter Don McLean has passed away at the age of 81."
+            "word": "lawsuit",
+            "meaning_ja": "訴訟",
+            "example_en": "Musician Gotye has filed a lawsuit against rapper Doechii and her record labels for ten million dollars."
           },
           {
-            "word": "cardiac arrest",
-            "meaning_ja": "心停止",
-            "example_en": "His brand manager confirmed that he died of cardiac arrest in California."
+            "word": "permission",
+            "meaning_ja": "許可、許諾",
+            "example_en": "He claims that her 2025 hit song Anxiety used a major sample of his famous 2011 track without permission."
           },
           {
-            "word": "complication",
-            "meaning_ja": "合併症",
-            "example_en": "The health issue was brought on by complications related to heart disease."
+            "word": "negotiations",
+            "meaning_ja": "交渉",
+            "example_en": "The two sides held negotiations before and after the release, but they failed to reach an agreement on royalty payments."
           },
           {
-            "word": "brand manager",
-            "meaning_ja": "ブランドマネージャー",
-            "example_en": "His brand manager confirmed that he died of cardiac arrest in California."
-          },
-          {
-            "word": "genius",
-            "meaning_ja": "天才",
-            "example_en": "His manager praised him as a unique musical genius and a dedicated client."
-          }
-        ],
-        "level": "B1",
-        "discussion_starter": "What is your favorite classic English song, and why does it leave a lasting impression on you?"
-      },
-      {
-        "title": "AI firms want Australia to change copyright laws - artists are crying foul",
-        "link": "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Entertainment & Arts",
-        "published": "Thu, 10 Dec 2026 19:28:58 GMT",
-        "headline_ja": "AI企業の著作権法改正要求にオーストラリアのアーティストらが猛反発",
-        "en_summary": [
-          "Major artificial intelligence companies are asking Australia to modify its current copyright rules.",
-          "These proposed changes would allow tech firms to train AI models using creative works more easily.",
-          "In response, prominent musicians and authors have launched a strong campaign against the plan.",
-          "AI developers are offering large investments in Australian infrastructure to gain support from the government.",
-          "Critics fear the country could become a refuge where companies can take creative content without fair compensation.",
-          "Meanwhile, other nations have already rejected similar proposals following major opposition from local creators."
-        ],
-        "ja_summary": "OpenAIやAnthropicなどの大手AI企業が、著作権法の改正をオーストラリア政府に働きかけています。法改正が実現すれば、許可なく著作物を使ってAIモデルを学習させることが極めて容易になります。これに対し、エルトン・ジョン氏をはじめとする著名な音楽家や作家が猛反発し、反対運動を展開しています。AI企業は巨額のインフラ投資を提示していますが、批判派はオーストラリアが文化素材の不法利用地帯になりかねないと懸念しています。英国など他国はクリエイター側の反対を受けて同様の提案をすでに拒否しています。",
-        "vocab": [
-          {
-            "word": "copyright",
-            "meaning_ja": "著作権",
-            "example_en": "Major artificial intelligence companies are asking Australia to modify its current copyright rules."
-          },
-          {
-            "word": "train",
-            "meaning_ja": "（AIモデルなどを）学習させる",
-            "example_en": "These proposed changes would allow tech firms to train AI models using creative works more easily."
-          },
-          {
-            "word": "campaign",
-            "meaning_ja": "反対運動、キャンペーン",
-            "example_en": "In response, prominent musicians and authors have launched a strong campaign against the plan."
-          },
-          {
-            "word": "investment",
-            "meaning_ja": "投資",
-            "example_en": "AI developers are offering large investments in Australian infrastructure to gain support from the government."
+            "word": "finalized",
+            "meaning_ja": "最終決定された、締結された",
+            "example_en": "Gotye's legal team states that the record company released the track anyway and falsely claimed a deal was already finalized."
           },
           {
             "word": "compensation",
-            "meaning_ja": "対価、補償",
-            "example_en": "Critics fear the country could become a refuge where companies can take creative content without fair compensation."
+            "meaning_ja": "補償、賠償金",
+            "example_en": "Because Gotye has not received any money from the successful release, he is now asking the court for compensation."
           }
         ],
         "level": "B2",
-        "discussion_starter": "Should tech companies be allowed to use copyrighted artistic works to train AI models without compensating creators?"
+        "discussion_starter": "How do you think music labels should balance fast-paced viral releases on social media with strict copyright clearance procedures?"
+      },
+      {
+        "title": "Unpublished John le Carré Smiley novel discovered",
+        "link": "https://www.bbc.co.uk/news/articles/cm93r2v42xd6o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Entertainment & Arts",
+        "published": "Fri, 11 Dec 2026 11:38:48 GMT",
+        "headline_ja": "作家ジョン・ル・カレの未発表小説を発見、名スパイ「スマイリー」登場作",
+        "en_summary": [
+          "An academic has discovered a previously unpublished novella written by famous spy author John le Carré.",
+          "The work, titled The End of the Line, was written in 1968 and features his iconic character George Smiley.",
+          "The manuscript was found by chance in the author's extensive archives at Oxford University.",
+          "The story shows Smiley using his compassion and interrogation skills to uncover the truth during the Cold War era.",
+          "Le Carré's family and literary agent expressed great excitement, calling the completed text a wonderful and unexpected find.",
+          "Penguin Random House plans to officially publish the newly discovered book in October 2027."
+        ],
+        "ja_summary": "スパイ小説の巨匠ジョン・ル・カレが約60年前に執筆した未発表の中編小説が発見されました。タイトルは『The End of the Line』で、名スパイのジョージ・スマイリーが登場する1968年の作品です。オックスフォード大学ボドリアン図書館にある膨大な資料群の中から、ある研究者が偶然発見しました。この物語では、冷戦期を舞台にスマイリーが独自の尋問技術を用いて真相に迫る姿が描かれています。遺族や文芸エージェントはこの貴重な発見を絶賛しており、ペンギン・ランダムハウスから2027年10月に正式出版される予定です。",
+        "vocab": [
+          {
+            "word": "academic",
+            "meaning_ja": "研究者、大学教授",
+            "example_en": "An academic has discovered a previously unpublished novella written by famous spy author John le Carré."
+          },
+          {
+            "word": "iconic",
+            "meaning_ja": "象徴的な、代表的な",
+            "example_en": "The work, titled The End of the Line, was written in 1968 and features his iconic character George Smiley."
+          },
+          {
+            "word": "archives",
+            "meaning_ja": "記録保管所、公文書資料",
+            "example_en": "The manuscript was found by chance in the author's extensive archives at Oxford University."
+          },
+          {
+            "word": "interrogation",
+            "meaning_ja": "尋問、取り調べ",
+            "example_en": "The story shows Smiley using his compassion and interrogation skills to uncover the truth during the Cold War era."
+          },
+          {
+            "word": "unexpected",
+            "meaning_ja": "思いがけない、予期せぬ",
+            "example_en": "Le Carré's family and literary agent expressed great excitement, calling the completed text a wonderful and unexpected find."
+          }
+        ],
+        "level": "B2",
+        "discussion_starter": "Why do you think classic espionage stories and characters like George Smiley continue to attract readers decades after they were written?"
       }
     ]
   }
