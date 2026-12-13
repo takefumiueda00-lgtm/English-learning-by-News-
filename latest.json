@@ -1,276 +1,281 @@
 {
-  "date": "2026-12-13",
-  "model": "gemini-3.8-flash",
+  "date": "2026-12-14",
+  "model": "gemini-3.6-flash",
   "categories": {
     "business": [
       {
-        "title": "Can Jensen Huang survive as Nvidia CEO?",
-        "link": "https://www.npr.org/2026/12/11/nx-s1-6070727/can-jensen-huang-survive-as-nvidia-ceo",
-        "source": "NPR Business",
-        "published": "Fri, 11 Dec 2026 15:51:38 -0500",
-        "headline_ja": "エヌビディアのフアンCEO、議会証言や時価総額2.5兆ドル消失で去就に注目",
+        "title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
+        "link": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business",
+        "published": "Fri, 11 Dec 2026 21:49:15 GMT",
+        "headline_ja": "エヌビディアCEO、機密保持資格を巡る曖昧な認識で米議員から追及",
         "en_summary": [
-          "Nvidia CEO Jensen Huang is facing intense political pressure after tough congressional hearings.",
-          "He previously resigned over personal scandals and chip diversion to China, but the board quickly reinstated him.",
-          "Critics argue that Huang has lost his credibility and become a major liability for the chipmaker.",
-          "However, prominent supporters in the tech industry highlight his unique leadership and deep relationships with key suppliers.",
-          "The company's recent troubles have caused its market value to plunge by almost $2.5 trillion.",
-          "Analysts suggest Huang might survive as CEO if he can successfully put the company back on track."
+          "Nvidia chief executive Jensen Huang recently faced tough questioning from United States lawmakers.",
+          "The scrutiny began after his secret relationship with a tech executive suspected of spying was revealed.",
+          "Lawmakers worry that vital American technology may have illegally reached China through this personal scandal.",
+          "Huang claimed he could not remember the thorough process required to obtain his security clearance.",
+          "Security experts expressed deep skepticism because high-level clearances involve extensive checks and annual compliance training.",
+          "Following the incident, Nvidia reduced Huang's pay to one dollar while the company faces potential fines."
         ],
-        "ja_summary": "米半導体大手エヌビディアのジェンスン・フアンCEOが、米議会での厳しい追及や不祥事を受けて進退の危機に直面しています。同氏は不倫疑惑や中国への半導体不正転売疑惑で一度辞任したものの、取締役会によって直ちに復職しました。批判派は同氏が信頼を失い会社の重荷になっていると指摘しますが、テック界にはサプライヤーをまとめる同氏の手腕を高く評価する擁護論も根強くあります。一連の混乱により、同社の時価総額は約2.5兆ドルも消失しました。専門家は、フアン氏が会社を再び成長軌道に戻せるかどうかが、トップとして生き残る鍵になると分析しています。",
+        "ja_summary": "エヌビディアのジェンスン・フアンCEOは、スパイ疑惑のある女性幹部との不倫関係を巡り、米議会で厳しい追及を受けました。この問題により、米国の安全保障に不可欠な半導体技術が中国へ流出した懸念が高まっています。最高機密レベルの資格保持が報じられる一方、フアン氏は自身が機密保持資格を持っていたか記憶にないと証言しました。しかし専門家は、資格取得には極めて厳格な審査や研修が伴うため、認識していないはずがないと疑問視しています。騒動を受け、同社はフアン氏の給与を1ドルに削減し、制裁金のリスクにも直面しています。",
         "vocab": [
           {
-            "word": "reinstated",
-            "meaning_ja": "復職させた、元の地位に戻した",
-            "example_en": "He previously resigned over personal scandals and chip diversion to China, but the board quickly reinstated him."
+            "word": "scrutiny",
+            "meaning_ja": "綿密な調査、厳しい視線",
+            "example_en": "The scrutiny began after his secret relationship with a tech executive suspected of spying was revealed."
           },
           {
-            "word": "credibility",
-            "meaning_ja": "信用、信頼性",
-            "example_en": "Critics argue that Huang has lost his credibility and become a major liability for the chipmaker."
+            "word": "vital",
+            "meaning_ja": "極めて重要な、不可欠な",
+            "example_en": "Lawmakers worry that vital American technology may have illegally reached China through this personal scandal."
           },
           {
-            "word": "liability",
-            "meaning_ja": "お荷物、不利になる要因（または負債）",
-            "example_en": "Critics argue that Huang has lost his credibility and become a major liability for the chipmaker."
+            "word": "thorough",
+            "meaning_ja": "徹底的な、綿密な",
+            "example_en": "Huang claimed he could not remember the thorough process required to obtain his security clearance."
           },
           {
-            "word": "prominent",
-            "meaning_ja": "著名な、有力な",
-            "example_en": "However, prominent supporters in the tech industry highlight his unique leadership and deep relationships with key suppliers."
+            "word": "obtain",
+            "meaning_ja": "取得する、手に入れる",
+            "example_en": "Huang claimed he could not remember the thorough process required to obtain his security clearance."
           },
           {
-            "word": "plunge",
-            "meaning_ja": "急落する",
-            "example_en": "The company's recent troubles have caused its market value to plunge by almost $2.5 trillion."
+            "word": "skepticism",
+            "meaning_ja": "懐疑的な態度、疑念",
+            "example_en": "Security experts expressed deep skepticism because high-level clearances involve extensive checks and annual compliance training."
           }
         ],
         "level": "B2",
-        "discussion_starter": "Do you think a CEO's strong personal ties with suppliers can outweigh serious personal or political scandals?"
+        "discussion_starter": "How should high-profile tech executives balance their personal privacy with national security responsibilities?"
       },
       {
-        "title": "£90bn of water firms’ debts could be reclassified as UK government’s",
-        "link": "https://www.theguardian.com/business/2026/dec/12/90bn-of-water-firms-debts-could-be-reclassified-as-uk-governments",
-        "source": "Guardian Business",
-        "published": "Sat, 12 Dec 2026 13:30:47 GMT",
-        "headline_ja": "英水道会社の負債900億ポンド超、政府債務への算入検討で国有化論再燃か",
+        "title": "For nine days, millions of Americans have been locked out of their retirement accounts",
+        "link": "https://www.npr.org/2026/12/11/nx-s1-6076340/principal-retirement-accounts-outage",
+        "source": "NPR Business",
+        "published": "Fri, 11 Dec 2026 17:58:14 -0500",
+        "headline_ja": "米金融大手でシステム停止、数百万人が9日間にわたり退職金口座にアクセス不能",
         "en_summary": [
-          "The UK statistics agency is deciding whether to classify over £90 billion of water company debt as public debt.",
-          "Campaigners argue that this potential move weakens the government's justification for avoiding full nationalisation of the water sector.",
-          "A decision is expected in early 2027 following increased government regulation of English and Welsh water firms.",
-          "Budget forecasters estimate that this change could add roughly £78 billion to official government debt.",
-          "Business groups warn that placing these liabilities on the public balance sheet exposes taxpayers to financial risks.",
-          "Experts emphasize that the sector will still require massive future borrowing to rebuild crumbling infrastructure regardless of ownership."
+          "Millions of Americans have been unable to access their retirement accounts for nine straight days.",
+          "Principal Financial Group disabled customer access after detecting suspicious activity within its computer system.",
+          "The firm manages over 625 billion dollars in assets for about 11.3 million retirement plan participants.",
+          "The company stated that underlying funds are secure, but critics condemned the lack of transparency about the outage.",
+          "Consumer advocates are frustrated because people facing financial emergencies cannot withdraw their own money.",
+          "Employers and lawmakers are now demanding clearer explanations regarding the ongoing service disruption."
         ],
-        "ja_summary": "英国の国家統計局は、イングランドとウェールズの水道会社が抱える900億ポンド以上の負債を公的債務に再分類するか検討しています。決定は2027年初頭に見込まれており、規制強化によって政府の関与が強まったことが背景にあります。これにより政府債務が実質約780億ポンド増加すると試算されており、完全国有化を避ける根拠が崩れるとの指摘が出ています。一方で経済界からは、負債を公的部門に移せば納税者が直接リスクを負うことになるとの懸念も示されています。老朽化したインフラの改修には今後も巨額の投資が必要とされており、水道事業の所有形態を巡る議論が激しさを増しています。",
+        "ja_summary": "米金融大手プリンシパル・ファイナンシャル・グループでシステム障害が発生し、数百万人の利用者が9日間にわたり自身の退職金口座にアクセスできない状態が続いています。同社はシステム内で不審なアクティビティを検知したため、顧客向けシステムを停止しました。約1130万人分の資産6250億ドル以上を管理する同社は、資産自体は安全だと説明していますが、詳細な原因を明かしていません。急な出費を抱える加入者から不満が噴出しており、消費者団体や企業、議員らから情報開示と原因究明を求める声が高まっています。",
         "vocab": [
           {
-            "word": "justification",
-            "meaning_ja": "正当な理由、根拠",
-            "example_en": "Campaigners argue that this potential move weakens the government's justification for avoiding full nationalisation of the water sector."
+            "word": "detect",
+            "meaning_ja": "検知する、発見する",
+            "example_en": "Principal Financial Group disabled customer access after detecting suspicious activity within its computer system."
           },
           {
-            "word": "nationalisation",
-            "meaning_ja": "国有化",
-            "example_en": "Campaigners argue that this potential move weakens the government's justification for avoiding full nationalisation of the water sector."
+            "word": "underlying",
+            "meaning_ja": "根本的な、基礎となる",
+            "example_en": "The company stated that underlying funds are secure, but critics condemned the lack of transparency about the outage."
           },
           {
-            "word": "liabilities",
-            "meaning_ja": "負債、債務",
-            "example_en": "Business groups warn that placing these liabilities on the public balance sheet exposes taxpayers to financial risks."
+            "word": "transparency",
+            "meaning_ja": "透明性、明確さ",
+            "example_en": "The company stated that underlying funds are secure, but critics condemned the lack of transparency about the outage."
           },
           {
-            "word": "exposes",
-            "meaning_ja": "さらす",
-            "example_en": "Business groups warn that placing these liabilities on the public balance sheet exposes taxpayers to financial risks."
+            "word": "outage",
+            "meaning_ja": "機能停止、システム停止期間",
+            "example_en": "The company stated that underlying funds are secure, but critics condemned the lack of transparency about the outage."
           },
           {
-            "word": "crumbling",
-            "meaning_ja": "老朽化している、崩壊しかけている",
-            "example_en": "Experts emphasize that the sector will still require massive future borrowing to rebuild crumbling infrastructure regardless of ownership."
+            "word": "disruption",
+            "meaning_ja": "混乱、中断",
+            "example_en": "Employers and lawmakers are now demanding clearer explanations regarding the ongoing service disruption."
           }
         ],
         "level": "B2",
-        "discussion_starter": "Should governments take full ownership of essential public utilities like water, even if it adds huge debts to public finances?"
+        "discussion_starter": "What steps should financial institutions take to maintain customer trust when dealing with prolonged technical outages?"
       }
     ],
     "lifestyle": [
       {
-        "title": "Data centers are eyesores. Better design could help more than just their looks",
-        "link": "https://www.npr.org/2026/12/12/nx-s1-6068166/ai-data-center-design-architecture",
-        "source": "NPR Arts & Life",
-        "published": "Sat, 12 Dec 2026 07:00:00 -0500",
-        "headline_ja": "外観が不評なデータセンター、機能だけでなく設計の改善が求められる理由",
+        "title": "‘Equal parts comfort and cool’: how jeans returned to the fashion limelight",
+        "link": "https://www.theguardian.com/fashion/2026/dec/13/how-jeans-returned-to-fashion-limelight",
+        "source": "Guardian Life & Style",
+        "published": "Sun, 13 Dec 2026 14:00:06 GMT",
+        "headline_ja": "「快適さと格好良さの両立」：ジーンズが再びファッション界の主役に復帰",
         "en_summary": [
-          "Data centers have rapidly spread across the United States due to the artificial intelligence boom.",
-          "These enormous buildings are often considered eyesores that ruin scenic trails and residential views.",
-          "Critics complain about their impersonal appearance as well as issues like noise and heavy energy use.",
-          "Architecture experts argue that good design must go far beyond simple cosmetic upgrades.",
-          "However, developers usually prioritize fast construction to cash in quickly rather than investing in thoughtful architecture.",
-          "Designing these lucrative structures remains very profitable for leading architecture firms as demand continues to rise."
+          "Jeans are making a major comeback in the fashion limelight after losing popularity to athleisure during lockdowns.",
+          "The upcoming Met Gala and its museum exhibition will highlight elevated versions of everyday clothing such as denim.",
+          "Luxury brands like Chanel, Dior, and Miu Miu are now offering expensive denim designs for formal evening occasions.",
+          "Market data shows strong consumer interest, with Levi's reporting a 170 percent jump in barrel-leg jean sales over the past year.",
+          "Fashion experts explain that denim appeals to designers because it blends a sense of ease with a historic spirit of rebellion.",
+          "While some stylists welcome high-end jeans on red carpets, others caution against extreme trends such as denim gowns."
         ],
-        "ja_summary": "AIブームに伴い、米国各地で巨大なデータセンターが急増しています。しかし、景観を損ねる無機質で巨大な外観に加え、騒音や大量の電力消費といった問題から、周辺住民や専門家の間で批判が高まっています。壁の色を変えるなどの表面的な装飾だけでなく、より配慮の行き届いた建築設計が求められています。一方で、開発企業は利益を早く回収するために建設スピードを最優先しており、設計の質が後回しにされがちです。需要増により建築設計事務所の関連収益は急伸していますが、インフラとしてのデザイン価値をどう高めるかが課題となっています。",
+        "ja_summary": "コロナ禍の外出制限中に部屋着やアスレジャーへ移行した反動を経て、ジーンズが再びファッション界の注目を集めています。次のメットガラとその展示会では日常着の再解釈がテーマとなり、デニムの存在感が高まる見込みです。現在、ミュウミュウやシャネル、ディオールなどの高級ブランドが夜のフォーマル向けデニムを展開しており、リーバイスでも特定モデルの売上が170%増を記録しました。専門家は、作業着由来の反骨精神とリラックス感を兼ね備えている点が人気の理由だと分析しています。レッドカーペットでの着用を歓迎する声がある一方、過激なデザイン展開に懸念を示す意見もあります。",
         "vocab": [
           {
-            "word": "eyesore",
-            "meaning_ja": "目障りなもの、見苦しい建築物",
-            "example_en": "These enormous buildings are often considered eyesores that ruin scenic trails and residential views."
+            "word": "limelight",
+            "meaning_ja": "脚光、注目の的",
+            "example_en": "Jeans are making a major comeback in the fashion limelight after losing popularity to athleisure during lockdowns."
           },
           {
-            "word": "cosmetic",
-            "meaning_ja": "表面的な、見せかけの",
-            "example_en": "Architecture experts argue that good design must go far beyond simple cosmetic upgrades."
+            "word": "elevated",
+            "meaning_ja": "高尚な、洗練された、格上げされた",
+            "example_en": "The upcoming Met Gala and its museum exhibition will highlight elevated versions of everyday clothing such as denim."
           },
           {
-            "word": "prioritize",
-            "meaning_ja": "優先する",
-            "example_en": "However, developers usually prioritize fast construction to cash in quickly rather than investing in thoughtful architecture."
+            "word": "formal",
+            "meaning_ja": "正式な、フォーマルな",
+            "example_en": "Luxury brands like Chanel, Dior, and Miu Miu are now offering expensive denim designs for formal evening occasions."
           },
           {
-            "word": "cash in",
-            "meaning_ja": "利益を得る、便乗して儲ける",
-            "example_en": "However, developers usually prioritize fast construction to cash in quickly rather than investing in thoughtful architecture."
+            "word": "rebellion",
+            "meaning_ja": "反抗、反乱",
+            "example_en": "Fashion experts explain that denim appeals to designers because it blends a sense of ease with a historic spirit of rebellion."
           },
           {
-            "word": "lucrative",
-            "meaning_ja": "収益性の高い、儲かる",
-            "example_en": "Designing these lucrative structures remains very profitable for leading architecture firms as demand continues to rise."
+            "word": "caution",
+            "meaning_ja": "警告する、注意を促す",
+            "example_en": "While some stylists welcome high-end jeans on red carpets, others caution against extreme trends such as denim gowns."
           }
         ],
         "level": "B2",
-        "discussion_starter": "Do you think tech companies should be required to spend more money on making data centers look appealing to local communities?"
+        "discussion_starter": "Do you think expensive designer jeans are appropriate for formal business or evening events, or should traditional dress codes remain?"
       },
       {
-        "title": "Sports romance is scoring big right now — and real-life teams are trying to cash in",
-        "link": "https://www.npr.org/2026/12/11/nx-s1-6060359/sports-romance-books",
-        "source": "NPR Arts & Life",
-        "published": "Fri, 11 Dec 2026 14:02:25 -0500",
-        "headline_ja": "男子プロスポーツ界で「恋愛小説」コラボが人気、女性ファンの獲得を狙う",
+        "title": "Falls can be fatal. Here is how to reduce your risks – however late you’ve left it",
+        "link": "https://www.theguardian.com/lifeandstyle/2026/dec/13/falls-can-be-fatal-here-is-how-to-reduce-your-risks-however-late-youve-left-it",
+        "source": "Guardian Life & Style",
+        "published": "Sun, 13 Dec 2026 14:00:06 GMT",
+        "headline_ja": "転倒は致命的になり得る：高齢者のリスクを減らすための予防法",
         "en_summary": [
-          "Professional men's sports teams are collaborating with romance authors to attract new spectators.",
-          "Recent promotions at minor league hockey and other sports games feature book signings and author panels.",
-          "At a Syracuse Crunch hockey game, an estimated 10% of ticket holders attended specifically for the romance tie-in.",
-          "This trend is fueled by huge fandoms on social media and successful streaming shows adapted from novels.",
-          "Teams are making a concerted effort to broaden their demographics and bring more women into the stands.",
-          "Sports economists and organizers still wonder whether these new attendees will convert into permanent sports fans."
+          "Falls are an extremely common and dangerous threat, causing over 840,000 accidental deaths globally in 2023.",
+          "The risk of experiencing a severe injury from a fall rises significantly as people advance into their sixties and beyond.",
+          "In the UK, about a third of older people fall annually, resulting in more than 11,000 deaths in 2024.",
+          "Everyday domestic items like loose rugs, bad footwear, and pets on stairs frequently act as dangerous physical hazards.",
+          "Outside the house, small pavement differences of just two centimeters can easily trigger serious accidents.",
+          "Medical conditions such as dementia, stroke, and sensory impairments also greatly increase a person's vulnerability to falling."
         ],
-        "ja_summary": "米国の男子プロスポーツチームが、新たなファン層や収益の獲得を目指し、ロマンス小説とのタイアップイベントを相次いで開催しています。マイナーリーグのアイスホッケーチームの試合では、作家のサイン会などを実施し、チケット購入者の推定1割が小説を目当てに来場しました。背景には、SNSでの読書コミュニティの盛り上がりや、小説の実写ドラマ化による人気があります。成熟したスポーツ業界として、特に女性ファンの開拓に向けた戦略的な取り組みが進む一方、イベント後も継続して試合に足を運ぶファンとして定着するかどうかが今後の注目点です。",
+        "ja_summary": "転倒は極めて身近で危険な事故であり、2023年には世界で84万人以上が命を落とすなど、交通事故に次ぐ不慮の事故死因となっています。特に60代以降は転倒リスクが急増し、英国では65歳以上の約3人に1人が年1回以上転倒し、2024年には1万人以上が死亡しました。家庭内では固定されていない敷物や脱げやすい履物、ペットなどが危険要因となります。また、屋外のわずか2センチの段差でもつまずきを引き起こします。さらに、認知症や脳卒中、視力・聴力の低下といった健康上の問題も、転倒の危険性を大きく高める要因として指摘されています。",
         "vocab": [
           {
-            "word": "tie-in",
-            "meaning_ja": "抱き合わせの企画、提携（キャンペーン）",
-            "example_en": "At a Syracuse Crunch hockey game, an estimated 10% of ticket holders attended specifically for the romance tie-in."
+            "word": "severe",
+            "meaning_ja": "深刻な、重度の",
+            "example_en": "The risk of experiencing a severe injury from a fall rises significantly as people advance into their sixties and beyond."
           },
           {
-            "word": "concerted",
-            "meaning_ja": "協調した、一致団結した",
-            "example_en": "Teams are making a concerted effort to broaden their demographics and bring more women into the stands."
+            "word": "annually",
+            "meaning_ja": "毎年、年に一度",
+            "example_en": "In the UK, about a third of older people fall annually, resulting in more than 11,000 deaths in 2024."
           },
           {
-            "word": "demographics",
-            "meaning_ja": "人口統計学的属性、顧客層",
-            "example_en": "Teams are making a concerted effort to broaden their demographics and bring more women into the stands."
+            "word": "hazard",
+            "meaning_ja": "危険要素、障害物",
+            "example_en": "Everyday domestic items like loose rugs, bad footwear, and pets on stairs frequently act as dangerous physical hazards."
           },
           {
-            "word": "convert",
-            "meaning_ja": "転換する、（別の状態に）変わる",
-            "example_en": "Sports economists and organizers still wonder whether these new attendees will convert into permanent sports fans."
+            "word": "trigger",
+            "meaning_ja": "引き起こす、誘発する",
+            "example_en": "Outside the house, small pavement differences of just two centimeters can easily trigger serious accidents."
+          },
+          {
+            "word": "vulnerability",
+            "meaning_ja": "脆弱性、傷つきやすさ",
+            "example_en": "Medical conditions such as dementia, stroke, and sensory impairments also greatly increase a person's vulnerability to falling."
           }
         ],
         "level": "B2",
-        "discussion_starter": "What creative marketing strategies could other traditional industries use to attract younger or different demographic groups?"
+        "discussion_starter": "What simple changes could communities or families make inside homes and on streets to protect older people from falling?"
       }
     ],
     "culture": [
       {
-        "title": "JK Rowling to skip world premiere of Harry Potter TV series amid backlash",
-        "link": "https://www.theguardian.com/tv-and-radio/2026/dec/11/jk-rowling-harry-potter-tv-series-premiere",
-        "source": "Guardian Culture",
-        "published": "Fri, 11 Dec 2026 19:00:39 GMT",
-        "headline_ja": "JKローリング氏、反発の中でハリー・ポッター新ドラマの世界プレミアを欠席へ",
-        "en_summary": [
-          "Author JK Rowling will not attend the upcoming London premiere of the new Harry Potter television series.",
-          "Although no official reason was given, the decision follows ongoing backlash over her controversial views on transgender issues.",
-          "Rowling serves as an executive producer and adviser for this ambitious, multi-season adaptation by HBO.",
-          "Her past comments have caused protests at live events and drawn criticism from the original film actors.",
-          "Cast members of the new series have recently been asked to clarify their own stances regarding the debate.",
-          "The first two episodes of the anticipated show are scheduled to launch on HBO this Christmas Day."
-        ],
-        "ja_summary": "作家のJ・K・ローリング氏が、ロンドンで開催される米HBOの新作ドラマ『ハリー・ポッター』の世界初公開イベントを欠席することが明らかになりました。公式な理由は発表されていないものの、トランスジェンダー問題に関する同氏の主張に対する抗議活動や反発が続いていることが背景にあるとみられています。ローリング氏は製作総指揮兼アドバイザーを務めており、キャスト陣も自身の立場について見解を求められる事態となっていました。過去の映画シリーズ俳優からも批判の声が上がる中、本作の最初の2話はクリスマス当日に配信が開始される予定です。",
-        "vocab": [
-          {
-            "word": "premiere",
-            "meaning_ja": "初演、初公開",
-            "example_en": "Author JK Rowling will not attend the upcoming London premiere of the new Harry Potter television series."
-          },
-          {
-            "word": "backlash",
-            "meaning_ja": "激しい反発、反動",
-            "example_en": "Although no official reason was given, the decision follows ongoing backlash over her controversial views on transgender issues."
-          },
-          {
-            "word": "controversial",
-            "meaning_ja": "議論を呼ぶ、物議を醸す",
-            "example_en": "Although no official reason was given, the decision follows ongoing backlash over her controversial views on transgender issues."
-          },
-          {
-            "word": "adaptation",
-            "meaning_ja": "（小説などの）映像化、翻案作品",
-            "example_en": "Rowling serves as an executive producer and adviser for this ambitious, multi-season adaptation by HBO."
-          },
-          {
-            "word": "clarify",
-            "meaning_ja": "明確にする、明らかにする",
-            "example_en": "Cast members of the new series have recently been asked to clarify their own stances regarding the debate."
-          }
-        ],
-        "level": "B2",
-        "discussion_starter": "How should entertainment companies manage publicity when a key creator holds views that divide the public?"
-      },
-      {
-        "title": "BBC's enemies 'very strong', says former boss as he urges 'reasoned debate' on funding",
-        "link": "https://www.bbc.co.uk/news/articles/cvwy0lxn91ljo?at_medium=RSS&at_campaign=rss",
+        "title": "Merit in BBC being funded by everyone but council tax idea not 'great', director general says",
+        "link": "https://www.bbc.co.uk/news/articles/cw8r7n7xzx0go?at_medium=RSS&at_campaign=rss",
         "source": "BBC Entertainment & Arts",
-        "published": "Sat, 12 Dec 2026 18:40:53 GMT",
-        "headline_ja": "元BBC会長、組織の「強力な敵」を警告し冷静な受信料議論を呼びかけ",
+        "published": "Sun, 13 Dec 2026 17:44:26 GMT",
+        "headline_ja": "BBC全世帯負担案に賛意も地方税連携には難色＝最高責任者",
         "en_summary": [
-          "Former BBC leader Lord Hall warned that the broadcaster faces very strong and loud opponents.",
-          "He called for a calm and reasoned debate regarding why the national public media company matters.",
-          "The British government is considering how to replace the current licence fee before the charter expires in 2027.",
-          "One reported option involves adding a general household levy to council tax bills while reducing the overall cost.",
-          "However, opposition politicians have heavily criticized the proposal, arguing that non-viewers should not be forced to pay.",
-          "The prime minister wants to finalize the new funding plan before the upcoming Christmas parliamentary break."
+          "BBC Director General Matt Brittin discussed options for the broadcaster's future funding model.",
+          "He backed a universal system where everyone pays, but disliked linking fees to council tax.",
+          "The government is exploring a household levy or fees on popular streaming services.",
+          "Brittin urged quick action since the current BBC charter expires at the end of 2027.",
+          "He warned that global competitors and AI pose serious threats to trusted news media.",
+          "The government plans to reveal its official funding proposal next week."
         ],
-        "ja_summary": "元BBC会長のトニー・ホール卿は、BBCに対する反対派の勢力が非常に強く声も大きいと指摘し、同局の存在意義について冷静で理性的な議論を行うよう求めました。英政府は現行のBBC認可期間が2027年末に切れるのを見据え、テレビ受信料の改定案を検討しています。検討中の案には、現行の受信料を減額した上で自治体税に世帯税として上乗せする方式が含まれていますが、野党側は利用しない層への課税だと強く反発しています。政府内でも混乱への不満が広がる中、首相はクリスマス前の決着を目指しています。",
+        "ja_summary": "BBCのマット・ブリティン最高責任者は、全国民が広く負担する事業モデルの意義を認めつつも、地方税（カウンシル・タックス）と連動した徴収案には難色を示しました。英国政府は全世帯を対象とした徴収金や、動画配信サービスへの課税など新たな資金調達方法を検討しています。現行のBBC事業憲章は2027年末に期限を迎えるため、ブリティン氏は早期の決定を求めています。また、AIの台頭や海外メディアの拡大が信頼性の高いニュースに大きな脅威となっていると警告しました。政府は来週にも今後の具体的な資金方針を公表する予定です。",
         "vocab": [
           {
-            "word": "opponent",
-            "meaning_ja": "反対者、敵",
-            "example_en": "Former BBC leader Lord Hall warned that the broadcaster faces very strong and loud opponents."
-          },
-          {
-            "word": "reasoned",
-            "meaning_ja": "理路整然とした、理性的な",
-            "example_en": "He called for a calm and reasoned debate regarding why the national public media company matters."
-          },
-          {
-            "word": "charter",
-            "meaning_ja": "（公認）規約、特許状",
-            "example_en": "The British government is considering how to replace the current licence fee before the charter expires in 2027."
+            "word": "universal",
+            "meaning_ja": "普遍的な、全員を対象とした",
+            "example_en": "He backed a universal system where everyone pays, but disliked linking fees to council tax."
           },
           {
             "word": "levy",
             "meaning_ja": "徴収金、課税",
-            "example_en": "One reported option involves adding a general household levy to council tax bills while reducing the overall cost."
+            "example_en": "The government is exploring a household levy or fees on popular streaming services."
           },
           {
-            "word": "proposal",
-            "meaning_ja": "提案、案",
-            "example_en": "However, opposition politicians have heavily criticized the proposal, arguing that non-viewers should not be forced to pay."
+            "word": "expires",
+            "meaning_ja": "期限が切れる、失効する",
+            "example_en": "Brittin urged quick action since the current BBC charter expires at the end of 2027."
+          },
+          {
+            "word": "threats",
+            "meaning_ja": "脅威、危険",
+            "example_en": "He warned that global competitors and AI pose serious threats to trusted news media."
+          },
+          {
+            "word": "reveal",
+            "meaning_ja": "明らかにする、発表する",
+            "example_en": "The government plans to reveal its official funding proposal next week."
           }
         ],
         "level": "B2",
-        "discussion_starter": "What do you think is the fairest funding model for public broadcasters in the streaming era?"
+        "discussion_starter": "Do you think public broadcasters should be funded by all households, or only by people who choose to use their services?"
+      },
+      {
+        "title": "Pride and Prejudice fans fired-up over 'feminist' scene - how far is too far when reinventing a classic?",
+        "link": "https://www.bbc.co.uk/news/articles/cmr4gpre6pxxo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Entertainment & Arts",
+        "published": "Sun, 13 Dec 2026 02:21:28 GMT",
+        "headline_ja": "『高慢と偏見』新作の「フェミニズム演出」を巡りファンが議論",
+        "en_summary": [
+          "Netflix recently released a new adaptation of Jane Austen's famous novel Pride and Prejudice.",
+          "The show sparked intense debate among viewers about how much modern versions should change classic stories.",
+          "A controversial new scene shows Mrs Bennet delivering a feminist speech regarding her family's money troubles.",
+          "Some scholars appreciated this fresh depth, but purists felt it ruined her original comedic character.",
+          "Critics also questioned the new portrayal of Mr Darcy, calling him awkward rather than proud.",
+          "The reaction highlights the difficult balance between modernizing classic literature and preserving its original spirit."
+        ],
+        "ja_summary": "Netflixが新たに公開した名作小説『高慢と偏見』のドラマ化作品が、原作からの改変を巡り大きな議論を呼んでいます。特に原作にないベネット夫人のフェミニズム的な長台詞に対し、娘たちの切実な状況を描いていると評価する声がある一方、原作特有の喜劇的な魅力が損なわれたと反発するファンも多く存在します。また、ダーシーの描かれ方についても従来の高慢さや複雑さが不足していると批判されました。本作は、古典文学を現代向けにリメイクする際の、伝統の維持と新たな解釈の調和の難しさを浮き彫りにしています。",
+        "vocab": [
+          {
+            "word": "adaptation",
+            "meaning_ja": "脚色作品、ドラマ化（映画化）作品",
+            "example_en": "Netflix recently released a new adaptation of Jane Austen's famous novel Pride and Prejudice."
+          },
+          {
+            "word": "sparked",
+            "meaning_ja": "（議論や感情を）引き起こした、火をつけた",
+            "example_en": "The show sparked intense debate among viewers about how much modern versions should change classic stories."
+          },
+          {
+            "word": "controversial",
+            "meaning_ja": "物議を醸す、議論を呼ぶ",
+            "example_en": "A controversial new scene shows Mrs Bennet delivering a feminist speech regarding her family's money troubles."
+          },
+          {
+            "word": "purists",
+            "meaning_ja": "伝統主義者、原作重視派",
+            "example_en": "Some scholars appreciated this fresh depth, but purists felt it ruined her original comedic character."
+          },
+          {
+            "word": "preserving",
+            "meaning_ja": "保存すること、維持すること",
+            "example_en": "The reaction highlights the difficult balance between modernizing classic literature and preserving its original spirit."
+          }
+        ],
+        "level": "B2",
+        "discussion_starter": "How much freedom should directors have when updating classic books or movies for modern audiences?"
       }
     ]
   }
