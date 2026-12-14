@@ -1,281 +1,276 @@
 {
-  "date": "2026-12-14",
-  "model": "gemini-3.6-flash",
+  "date": "2026-12-15",
+  "model": "gemini-3.8-flash",
   "categories": {
     "business": [
       {
-        "title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
-        "link": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss",
+        "title": "BP agrees $3.6bn deal to exit North Sea after 60 years",
+        "link": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss",
         "source": "BBC Business",
-        "published": "Fri, 11 Dec 2026 21:49:15 GMT",
-        "headline_ja": "エヌビディアCEO、機密保持資格を巡る曖昧な認識で米議員から追及",
+        "published": "Mon, 14 Dec 2026 12:31:22 GMT",
+        "headline_ja": "英BP、北海事業から完全撤退へ　36億ドルでセリカ社に資産売却",
         "en_summary": [
-          "Nvidia chief executive Jensen Huang recently faced tough questioning from United States lawmakers.",
-          "The scrutiny began after his secret relationship with a tech executive suspected of spying was revealed.",
-          "Lawmakers worry that vital American technology may have illegally reached China through this personal scandal.",
-          "Huang claimed he could not remember the thorough process required to obtain his security clearance.",
-          "Security experts expressed deep skepticism because high-level clearances involve extensive checks and annual compliance training.",
-          "Following the incident, Nvidia reduced Huang's pay to one dollar while the company faces potential fines."
+          "BP has agreed to sell its remaining North Sea oil and gas assets to Serica Energy for 3.6 billion dollars.",
+          "This major deal will end more than sixty years of BP's operations in British waters by late next year.",
+          "Chief executive Meg O'Neill stated that the North Sea assets no longer compete effectively for the company's capital.",
+          "In addition, high taxes and a government ban on new exploration have made the region challenging for energy companies.",
+          "While Serica Energy views the acquisition as transformational, BP's departure is sparking fresh debates regarding UK energy security.",
+          "Looking forward, the transaction is expected to conclude before BP stops its final local oil production in 2027."
         ],
-        "ja_summary": "エヌビディアのジェンスン・フアンCEOは、スパイ疑惑のある女性幹部との不倫関係を巡り、米議会で厳しい追及を受けました。この問題により、米国の安全保障に不可欠な半導体技術が中国へ流出した懸念が高まっています。最高機密レベルの資格保持が報じられる一方、フアン氏は自身が機密保持資格を持っていたか記憶にないと証言しました。しかし専門家は、資格取得には極めて厳格な審査や研修が伴うため、認識していないはずがないと疑問視しています。騒動を受け、同社はフアン氏の給与を1ドルに削減し、制裁金のリスクにも直面しています。",
+        "ja_summary": "英石油大手BPは、北海に残る石油・天然ガス資産を36億ドルで英セリカ・エナジー社に売却することで合意しました。これにより、BPは60年以上にわたる北海での事業から完全に撤退することになります。メグ・オニール最高経営責任者は、世界的な投資ポートフォリオにおいて北海事業への投資優先順位が低下したと説明しています。背景には、高額な課税措置や労働党政権による新規探査ライセンスの禁止があり、企業にとって厳しい事業環境が続いていました。セリカ社はこの買収を変革的な機会と位置づけていますが、BPの撤退は英国のエネルギー安全保障や今後の産業戦略を巡る議論を再び過熱させています。",
         "vocab": [
           {
-            "word": "scrutiny",
-            "meaning_ja": "綿密な調査、厳しい視線",
-            "example_en": "The scrutiny began after his secret relationship with a tech executive suspected of spying was revealed."
+            "word": "compete",
+            "meaning_ja": "競合する、競い合う",
+            "example_en": "Chief executive Meg O'Neill stated that the North Sea assets no longer compete effectively for the company's capital."
           },
           {
-            "word": "vital",
-            "meaning_ja": "極めて重要な、不可欠な",
-            "example_en": "Lawmakers worry that vital American technology may have illegally reached China through this personal scandal."
+            "word": "exploration",
+            "meaning_ja": "探査、探鉱",
+            "example_en": "In addition, high taxes and a government ban on new exploration have made the region challenging for energy companies."
           },
           {
-            "word": "thorough",
-            "meaning_ja": "徹底的な、綿密な",
-            "example_en": "Huang claimed he could not remember the thorough process required to obtain his security clearance."
+            "word": "challenging",
+            "meaning_ja": "困難な、厳しい",
+            "example_en": "In addition, high taxes and a government ban on new exploration have made the region challenging for energy companies."
           },
           {
-            "word": "obtain",
-            "meaning_ja": "取得する、手に入れる",
-            "example_en": "Huang claimed he could not remember the thorough process required to obtain his security clearance."
+            "word": "transformational",
+            "meaning_ja": "変革をもたらす、大きな変化を生む",
+            "example_en": "While Serica Energy views the acquisition as transformational, BP's departure is sparking fresh debates regarding UK energy security."
           },
           {
-            "word": "skepticism",
-            "meaning_ja": "懐疑的な態度、疑念",
-            "example_en": "Security experts expressed deep skepticism because high-level clearances involve extensive checks and annual compliance training."
+            "word": "spark",
+            "meaning_ja": "（議論や論争を）引き起こす、誘発する",
+            "example_en": "While Serica Energy views the acquisition as transformational, BP's departure is sparking fresh debates regarding UK energy security."
           }
         ],
         "level": "B2",
-        "discussion_starter": "How should high-profile tech executives balance their personal privacy with national security responsibilities?"
+        "discussion_starter": "What factors should governments balance between imposing windfall taxes on energy firms and ensuring long-term domestic energy investment?"
       },
       {
-        "title": "For nine days, millions of Americans have been locked out of their retirement accounts",
-        "link": "https://www.npr.org/2026/12/11/nx-s1-6076340/principal-retirement-accounts-outage",
-        "source": "NPR Business",
-        "published": "Fri, 11 Dec 2026 17:58:14 -0500",
-        "headline_ja": "米金融大手でシステム停止、数百万人が9日間にわたり退職金口座にアクセス不能",
+        "title": "White House holds hearing on Lisa Cook in latest effort to oust Fed governor",
+        "link": "https://www.theguardian.com/business/2026/dec/14/white-house-hearing-lisa-cook-firing",
+        "source": "Guardian Business",
+        "published": "Mon, 14 Dec 2026 17:21:14 GMT",
+        "headline_ja": "米政権、FRBクック理事の解任手続きを推進　非公開聴聞会を実施",
         "en_summary": [
-          "Millions of Americans have been unable to access their retirement accounts for nine straight days.",
-          "Principal Financial Group disabled customer access after detecting suspicious activity within its computer system.",
-          "The firm manages over 625 billion dollars in assets for about 11.3 million retirement plan participants.",
-          "The company stated that underlying funds are secure, but critics condemned the lack of transparency about the outage.",
-          "Consumer advocates are frustrated because people facing financial emergencies cannot withdraw their own money.",
-          "Employers and lawmakers are now demanding clearer explanations regarding the ongoing service disruption."
+          "The White House conducted a closed-door hearing on Monday as part of ongoing efforts to remove Federal Reserve governor Lisa Cook.",
+          "President Donald Trump previously tried to fire Cook over mortgage fraud claims, but the Supreme Court ruled that action illegal.",
+          "Cook chose not to participate in the hearing, arguing through her lawyer that the administration lacks legal grounds to oust her.",
+          "Furthermore, officials admitted that the Department of Justice is not actively conducting a criminal investigation into her conduct.",
+          "Tensions have intensified because Trump repeatedly demanded interest rate cuts, while the Fed voted to hike rates due to rising inflation.",
+          "Critics like Senator Elizabeth Warren argue that the hearing is an unconstitutional move to intimidate the central bank and undermine its independence."
         ],
-        "ja_summary": "米金融大手プリンシパル・ファイナンシャル・グループでシステム障害が発生し、数百万人の利用者が9日間にわたり自身の退職金口座にアクセスできない状態が続いています。同社はシステム内で不審なアクティビティを検知したため、顧客向けシステムを停止しました。約1130万人分の資産6250億ドル以上を管理する同社は、資産自体は安全だと説明していますが、詳細な原因を明かしていません。急な出費を抱える加入者から不満が噴出しており、消費者団体や企業、議員らから情報開示と原因究明を求める声が高まっています。",
+        "ja_summary": "米ホワイトハウスは、連邦準備制度理事会（FRB）のリサ・クック理事の解任に向けた非公開の聴聞会を開催しました。トランプ大統領は住宅ローン不正疑惑を理由に彼女の解任を試みてきましたが、最高裁判所は適正手続きを欠いていたとしてこれを違法と判断していました。司法省による積極的な犯罪捜査が行われていないことから、クック氏側の弁護士は解任に向けた法的根拠がないとして聴聞会を欠席しました。背景には、イラン戦争によるインフレを受けて利上げを続けるFRBに対し、利下げを要求するトランプ政権との対立があります。野党議員らは、今回の動きを金融政策の投票に対する脅迫であり、中央銀行の独立性を脅かす行為だと批判しています。",
         "vocab": [
           {
-            "word": "detect",
-            "meaning_ja": "検知する、発見する",
-            "example_en": "Principal Financial Group disabled customer access after detecting suspicious activity within its computer system."
+            "word": "conduct",
+            "meaning_ja": "（調査や会議などを）行う、実施する",
+            "example_en": "The White House conducted a closed-door hearing on Monday as part of ongoing efforts to remove Federal Reserve governor Lisa Cook."
           },
           {
-            "word": "underlying",
-            "meaning_ja": "根本的な、基礎となる",
-            "example_en": "The company stated that underlying funds are secure, but critics condemned the lack of transparency about the outage."
+            "word": "oust",
+            "meaning_ja": "（地位や役職から）追い出す、解任する",
+            "example_en": "Cook chose not to participate in the hearing, arguing through her lawyer that the administration lacks legal grounds to oust her."
           },
           {
-            "word": "transparency",
-            "meaning_ja": "透明性、明確さ",
-            "example_en": "The company stated that underlying funds are secure, but critics condemned the lack of transparency about the outage."
+            "word": "grounds",
+            "meaning_ja": "根拠、正当な理由",
+            "example_en": "Cook chose not to participate in the hearing, arguing through her lawyer that the administration lacks legal grounds to oust her."
           },
           {
-            "word": "outage",
-            "meaning_ja": "機能停止、システム停止期間",
-            "example_en": "The company stated that underlying funds are secure, but critics condemned the lack of transparency about the outage."
-          },
-          {
-            "word": "disruption",
-            "meaning_ja": "混乱、中断",
-            "example_en": "Employers and lawmakers are now demanding clearer explanations regarding the ongoing service disruption."
+            "word": "undermine",
+            "meaning_ja": "損なう、弱体化させる",
+            "example_en": "Critics like Senator Elizabeth Warren argue that the hearing is an unconstitutional move to intimidate the central bank and undermine its independence."
           }
         ],
         "level": "B2",
-        "discussion_starter": "What steps should financial institutions take to maintain customer trust when dealing with prolonged technical outages?"
+        "discussion_starter": "How important is central bank independence for economic stability, and how should institutions protect it from political pressure?"
       }
     ],
     "lifestyle": [
       {
-        "title": "‘Equal parts comfort and cool’: how jeans returned to the fashion limelight",
-        "link": "https://www.theguardian.com/fashion/2026/dec/13/how-jeans-returned-to-fashion-limelight",
+        "title": "Experts warn against pausing weight-loss jabs over Christmas",
+        "link": "https://www.theguardian.com/science/2026/dec/14/experts-warn-against-pausing-weight-loss-jabs-over-christmas",
         "source": "Guardian Life & Style",
-        "published": "Sun, 13 Dec 2026 14:00:06 GMT",
-        "headline_ja": "「快適さと格好良さの両立」：ジーンズが再びファッション界の主役に復帰",
+        "published": "Mon, 14 Dec 2026 15:02:51 GMT",
+        "headline_ja": "専門家が警鐘：クリスマス期間中の肥満治療薬の中断は避けるべき",
         "en_summary": [
-          "Jeans are making a major comeback in the fashion limelight after losing popularity to athleisure during lockdowns.",
-          "The upcoming Met Gala and its museum exhibition will highlight elevated versions of everyday clothing such as denim.",
-          "Luxury brands like Chanel, Dior, and Miu Miu are now offering expensive denim designs for formal evening occasions.",
-          "Market data shows strong consumer interest, with Levi's reporting a 170 percent jump in barrel-leg jean sales over the past year.",
-          "Fashion experts explain that denim appeals to designers because it blends a sense of ease with a historic spirit of rebellion.",
-          "While some stylists welcome high-end jeans on red carpets, others caution against extreme trends such as denim gowns."
+          "Many people using GLP-1 weight-loss injections are considering pausing their treatment during the Christmas holidays.",
+          "Surveys reveal that roughly 18% to 24% of users plan to pause or reduce their doses so they can eat freely.",
+          "However, medical experts warn that interrupting medication can cause appetite and strong cravings to return quickly.",
+          "Skipping doses during festive feasts may also trigger unpleasant digestive side effects and rapid weight gain.",
+          "Furthermore, stopping the drug for several weeks might force patients to restart at a lower dose.",
+          "Doctors advise talking to a specialist rather than halting treatment on your own if side effects bother you."
         ],
-        "ja_summary": "コロナ禍の外出制限中に部屋着やアスレジャーへ移行した反動を経て、ジーンズが再びファッション界の注目を集めています。次のメットガラとその展示会では日常着の再解釈がテーマとなり、デニムの存在感が高まる見込みです。現在、ミュウミュウやシャネル、ディオールなどの高級ブランドが夜のフォーマル向けデニムを展開しており、リーバイスでも特定モデルの売上が170%増を記録しました。専門家は、作業着由来の反骨精神とリラックス感を兼ね備えている点が人気の理由だと分析しています。レッドカーペットでの着用を歓迎する声がある一方、過激なデザイン展開に懸念を示す意見もあります。",
+        "ja_summary": "クリスマス休暇中にGLP-1受容体作動薬などの肥満治療薬を一時中断しようと考える利用者が増えています。調査によると、食事を自由に楽しむために約18〜24%の利用者が休薬や減量を計画しています。しかし専門家は、中断によって食欲や強い渇望がぶり返し、急激な体重増加を招く恐れがあると警告しています。ごちそうを食べる時期に投薬をやめると消化器系の不調を引き起こすリスクもあり、数週間休むと低用量から再開しなければならない不便さも生じます。専門家は自己判断で薬を中止せず、不快な副作用などがあれば医師に相談して投与量を再検討するよう促しています。",
         "vocab": [
           {
-            "word": "limelight",
-            "meaning_ja": "脚光、注目の的",
-            "example_en": "Jeans are making a major comeback in the fashion limelight after losing popularity to athleisure during lockdowns."
+            "word": "pause",
+            "meaning_ja": "一時中断する、休止する",
+            "example_en": "Surveys reveal that roughly 18% to 24% of users plan to pause or reduce their doses so they can eat freely."
           },
           {
-            "word": "elevated",
-            "meaning_ja": "高尚な、洗練された、格上げされた",
-            "example_en": "The upcoming Met Gala and its museum exhibition will highlight elevated versions of everyday clothing such as denim."
+            "word": "cravings",
+            "meaning_ja": "（特定の食べ物などへの）強い欲求、渇望",
+            "example_en": "However, medical experts warn that interrupting medication can cause appetite and strong cravings to return quickly."
           },
           {
-            "word": "formal",
-            "meaning_ja": "正式な、フォーマルな",
-            "example_en": "Luxury brands like Chanel, Dior, and Miu Miu are now offering expensive denim designs for formal evening occasions."
+            "word": "digestive",
+            "meaning_ja": "消化の、消化に関する",
+            "example_en": "Skipping doses during festive feasts may also trigger unpleasant digestive side effects and rapid weight gain."
           },
           {
-            "word": "rebellion",
-            "meaning_ja": "反抗、反乱",
-            "example_en": "Fashion experts explain that denim appeals to designers because it blends a sense of ease with a historic spirit of rebellion."
+            "word": "restart",
+            "meaning_ja": "再開する",
+            "example_en": "Furthermore, stopping the drug for several weeks might force patients to restart at a lower dose."
           },
           {
-            "word": "caution",
-            "meaning_ja": "警告する、注意を促す",
-            "example_en": "While some stylists welcome high-end jeans on red carpets, others caution against extreme trends such as denim gowns."
+            "word": "halting",
+            "meaning_ja": "停止させること、中断すること",
+            "example_en": "Doctors advise talking to a specialist rather than halting treatment on your own if side effects bother you."
           }
         ],
         "level": "B2",
-        "discussion_starter": "Do you think expensive designer jeans are appropriate for formal business or evening events, or should traditional dress codes remain?"
+        "discussion_starter": "Why do you think people find it so difficult to maintain health treatments during holiday seasons, and how can they overcome that challenge?"
       },
       {
-        "title": "Falls can be fatal. Here is how to reduce your risks – however late you’ve left it",
-        "link": "https://www.theguardian.com/lifeandstyle/2026/dec/13/falls-can-be-fatal-here-is-how-to-reduce-your-risks-however-late-youve-left-it",
+        "title": "Is it true that … you can bank sleep?",
+        "link": "https://www.theguardian.com/lifeandstyle/2026/dec/14/is-it-true-that-you-can-bank-sleep",
         "source": "Guardian Life & Style",
-        "published": "Sun, 13 Dec 2026 14:00:06 GMT",
-        "headline_ja": "転倒は致命的になり得る：高齢者のリスクを減らすための予防法",
+        "published": "Mon, 14 Dec 2026 08:00:29 GMT",
+        "headline_ja": "睡眠の「先取り貯金」は可能か？専門家が語る睡眠負債の真実",
         "en_summary": [
-          "Falls are an extremely common and dangerous threat, causing over 840,000 accidental deaths globally in 2023.",
-          "The risk of experiencing a severe injury from a fall rises significantly as people advance into their sixties and beyond.",
-          "In the UK, about a third of older people fall annually, resulting in more than 11,000 deaths in 2024.",
-          "Everyday domestic items like loose rugs, bad footwear, and pets on stairs frequently act as dangerous physical hazards.",
-          "Outside the house, small pavement differences of just two centimeters can easily trigger serious accidents.",
-          "Medical conditions such as dementia, stroke, and sensory impairments also greatly increase a person's vulnerability to falling."
+          "Many people believe they can store extra sleep at the weekend to prepare for busy workdays.",
+          "According to a sleep expert, sleeping longer on weekends mostly pays off existing debt rather than creating a surplus.",
+          "Scientific evidence suggests humans can theoretically bank sleep benefits to cushion against future exhaustion.",
+          "Building these brain reserves, however, requires at least ten hours of uninterrupted sleep for seven straight nights.",
+          "Because this strict routine is unrealistic for most working adults, perfect sleep banking remains difficult to achieve.",
+          "Nevertheless, getting additional rest before busy periods can eliminate your debt and help you start fresh."
         ],
-        "ja_summary": "転倒は極めて身近で危険な事故であり、2023年には世界で84万人以上が命を落とすなど、交通事故に次ぐ不慮の事故死因となっています。特に60代以降は転倒リスクが急増し、英国では65歳以上の約3人に1人が年1回以上転倒し、2024年には1万人以上が死亡しました。家庭内では固定されていない敷物や脱げやすい履物、ペットなどが危険要因となります。また、屋外のわずか2センチの段差でもつまずきを引き起こします。さらに、認知症や脳卒中、視力・聴力の低下といった健康上の問題も、転倒の危険性を大きく高める要因として指摘されています。",
+        "ja_summary": "平日の忙しさに備えて週末に寝だめをしようと考える人は多いですが、専門家によると週末に長く寝る行為の多くは、単に蓄積した「睡眠負債」を返済しているにすぎません。理論上は、事前に余分な睡眠をとることで脳の老廃物を排出し、将来の睡眠不足を緩和する効果を蓄えることが可能だと示されています。しかし、その恩恵を得るには7日連続で10時間の途切れない睡眠が必要であり、働く大人にとって現実的ではありません。それでも、忙しい時期を迎える前に追加の休息をとることは、事前の負債を解消し、疲労を軽減するのに役立ちます。",
         "vocab": [
           {
-            "word": "severe",
-            "meaning_ja": "深刻な、重度の",
-            "example_en": "The risk of experiencing a severe injury from a fall rises significantly as people advance into their sixties and beyond."
+            "word": "surplus",
+            "meaning_ja": "余剰、余分",
+            "example_en": "According to a sleep expert, sleeping longer on weekends mostly pays off existing debt rather than creating a surplus."
           },
           {
-            "word": "annually",
-            "meaning_ja": "毎年、年に一度",
-            "example_en": "In the UK, about a third of older people fall annually, resulting in more than 11,000 deaths in 2024."
+            "word": "cushion",
+            "meaning_ja": "（衝撃などを）和らげる、緩和する",
+            "example_en": "Scientific evidence suggests humans can theoretically bank sleep benefits to cushion against future exhaustion."
           },
           {
-            "word": "hazard",
-            "meaning_ja": "危険要素、障害物",
-            "example_en": "Everyday domestic items like loose rugs, bad footwear, and pets on stairs frequently act as dangerous physical hazards."
+            "word": "uninterrupted",
+            "meaning_ja": "中断のない、途切れない",
+            "example_en": "Building these brain reserves, however, requires at least ten hours of uninterrupted sleep for seven straight nights."
           },
           {
-            "word": "trigger",
-            "meaning_ja": "引き起こす、誘発する",
-            "example_en": "Outside the house, small pavement differences of just two centimeters can easily trigger serious accidents."
+            "word": "unrealistic",
+            "meaning_ja": "非現実的な",
+            "example_en": "Because this strict routine is unrealistic for most working adults, perfect sleep banking remains difficult to achieve."
           },
           {
-            "word": "vulnerability",
-            "meaning_ja": "脆弱性、傷つきやすさ",
-            "example_en": "Medical conditions such as dementia, stroke, and sensory impairments also greatly increase a person's vulnerability to falling."
+            "word": "eliminate",
+            "meaning_ja": "取り除く、解消する",
+            "example_en": "Nevertheless, getting additional rest before busy periods can eliminate your debt and help you start fresh."
           }
         ],
         "level": "B2",
-        "discussion_starter": "What simple changes could communities or families make inside homes and on streets to protect older people from falling?"
+        "discussion_starter": "Do you usually change your sleeping habits during weekends, and how does it affect your energy on Monday morning?"
       }
     ],
     "culture": [
       {
-        "title": "Merit in BBC being funded by everyone but council tax idea not 'great', director general says",
-        "link": "https://www.bbc.co.uk/news/articles/cw8r7n7xzx0go?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Entertainment & Arts",
-        "published": "Sun, 13 Dec 2026 17:44:26 GMT",
-        "headline_ja": "BBC全世帯負担案に賛意も地方税連携には難色＝最高責任者",
+        "title": "The Lord of the Rings: The Hunt for Gollum first trailer takes us back to Middle-earth",
+        "link": "https://www.theguardian.com/film/2026/dec/14/lord-of-the-rings-the-hunt-for-gollum-first-movie-trailer",
+        "source": "Guardian Culture",
+        "published": "Mon, 14 Dec 2026 18:18:35 GMT",
+        "headline_ja": "『ロード・オブ・ザ・リング』新作映画の初予告編が公開、ゴラムの心理に迫る",
         "en_summary": [
-          "BBC Director General Matt Brittin discussed options for the broadcaster's future funding model.",
-          "He backed a universal system where everyone pays, but disliked linking fees to council tax.",
-          "The government is exploring a household levy or fees on popular streaming services.",
-          "Brittin urged quick action since the current BBC charter expires at the end of 2027.",
-          "He warned that global competitors and AI pose serious threats to trusted news media.",
-          "The government plans to reveal its official funding proposal next week."
+          "Warner Bros has revealed the first teaser trailer for the upcoming movie The Lord of the Rings: The Hunt for Gollum.",
+          "The project is directed by Andy Serkis, who will also reprise his famous role as Gollum.",
+          "Set between the events of The Hobbit and the original film trilogy, the story follows Gandalf and Aragorn as they hunt for Gollum.",
+          "Original stars Ian McKellen and Elijah Wood return, joined by newcomers such as Jamie Dornan and Kate Winslet.",
+          "Serkis explained that the film offers a deep exploration into Gollum's past psyche before Sauron's forces can reach him.",
+          "Production is scheduled to commence in New Zealand in September 2025 ahead of a December 2027 release."
         ],
-        "ja_summary": "BBCのマット・ブリティン最高責任者は、全国民が広く負担する事業モデルの意義を認めつつも、地方税（カウンシル・タックス）と連動した徴収案には難色を示しました。英国政府は全世帯を対象とした徴収金や、動画配信サービスへの課税など新たな資金調達方法を検討しています。現行のBBC事業憲章は2027年末に期限を迎えるため、ブリティン氏は早期の決定を求めています。また、AIの台頭や海外メディアの拡大が信頼性の高いニュースに大きな脅威となっていると警告しました。政府は来週にも今後の具体的な資金方針を公表する予定です。",
+        "ja_summary": "ワーナー・ブラザースは新作映画『The Lord of the Rings: The Hunt for Gollum』の初予告編を公開しました。本作はアンディ・サーキスが監督を務め、自身もゴラム役を再演します。物語は『ホビット』と映画『ロード・オブ・ザ・リング』3部作の間の時代を舞台に、冥王サウロンの手が伸びる前にゴラムを追跡するガンダルフやアラゴルンの姿を描きます。イアン・マッケランやイライジャ・ウッドが復帰するほか、ジェイミー・ドーナンやケイト・ウィンスレットら新キャストも参加します。撮影は2025年9月にニュージーランドで開始され、2027年12月17日の劇場公開が予定されています。",
         "vocab": [
           {
-            "word": "universal",
-            "meaning_ja": "普遍的な、全員を対象とした",
-            "example_en": "He backed a universal system where everyone pays, but disliked linking fees to council tax."
+            "word": "teaser",
+            "meaning_ja": "ティーザー、予告広告",
+            "example_en": "Warner Bros has revealed the first teaser trailer for the upcoming movie The Lord of the Rings: The Hunt for Gollum."
           },
           {
-            "word": "levy",
-            "meaning_ja": "徴収金、課税",
-            "example_en": "The government is exploring a household levy or fees on popular streaming services."
+            "word": "reprise",
+            "meaning_ja": "（以前演じた役を）再演する",
+            "example_en": "The project is directed by Andy Serkis, who will also reprise his famous role as Gollum."
           },
           {
-            "word": "expires",
-            "meaning_ja": "期限が切れる、失効する",
-            "example_en": "Brittin urged quick action since the current BBC charter expires at the end of 2027."
+            "word": "exploration",
+            "meaning_ja": "探求、掘り下げ",
+            "example_en": "Serkis explained that the film offers a deep exploration into Gollum's past psyche before Sauron's forces can reach him."
           },
           {
-            "word": "threats",
-            "meaning_ja": "脅威、危険",
-            "example_en": "He warned that global competitors and AI pose serious threats to trusted news media."
+            "word": "psyche",
+            "meaning_ja": "精神、心理",
+            "example_en": "Serkis explained that the film offers a deep exploration into Gollum's past psyche before Sauron's forces can reach him."
           },
           {
-            "word": "reveal",
-            "meaning_ja": "明らかにする、発表する",
-            "example_en": "The government plans to reveal its official funding proposal next week."
+            "word": "commence",
+            "meaning_ja": "始まる、開始する",
+            "example_en": "Production is scheduled to commence in New Zealand in September 2025 ahead of a December 2027 release."
           }
         ],
         "level": "B2",
-        "discussion_starter": "Do you think public broadcasters should be funded by all households, or only by people who choose to use their services?"
+        "discussion_starter": "Why do you think major movie studios continue to return to established franchises rather than creating entirely new fantasy stories?"
       },
       {
-        "title": "Pride and Prejudice fans fired-up over 'feminist' scene - how far is too far when reinventing a classic?",
-        "link": "https://www.bbc.co.uk/news/articles/cmr4gpre6pxxo?at_medium=RSS&at_campaign=rss",
+        "title": "Lost Henry VIII portrait goes on display",
+        "link": "https://www.bbc.co.uk/news/articles/cwd018y104r8o?at_medium=RSS&at_campaign=rss",
         "source": "BBC Entertainment & Arts",
-        "published": "Sun, 13 Dec 2026 02:21:28 GMT",
-        "headline_ja": "『高慢と偏見』新作の「フェミニズム演出」を巡りファンが議論",
+        "published": "Mon, 14 Dec 2026 13:03:02 GMT",
+        "headline_ja": "失われたヘンリー8世の肖像画が再発見され、英ウォリックで常設展示へ",
         "en_summary": [
-          "Netflix recently released a new adaptation of Jane Austen's famous novel Pride and Prejudice.",
-          "The show sparked intense debate among viewers about how much modern versions should change classic stories.",
-          "A controversial new scene shows Mrs Bennet delivering a feminist speech regarding her family's money troubles.",
-          "Some scholars appreciated this fresh depth, but purists felt it ruined her original comedic character.",
-          "Critics also questioned the new portrayal of Mr Darcy, calling him awkward rather than proud.",
-          "The reaction highlights the difficult balance between modernizing classic literature and preserving its original spirit."
+          "A long-lost portrait of King Henry VIII has now been placed on permanent display at a local museum in Warwick.",
+          "The artwork was previously thought to be merely an 18th-century copy within the local council's art collection.",
+          "However, an art historian investigated the piece after a social media post and authenticated it as a genuine 16th-century painting.",
+          "The piece originally belonged to a 22-work Tudor collection, of which only ten are known to survive today.",
+          "Staff cleaned and restored the painting before presenting it alongside other historical items that visitors can explore.",
+          "Local officials hope this remarkable historic treasure will attract visitors to the free exhibition for years to come."
         ],
-        "ja_summary": "Netflixが新たに公開した名作小説『高慢と偏見』のドラマ化作品が、原作からの改変を巡り大きな議論を呼んでいます。特に原作にないベネット夫人のフェミニズム的な長台詞に対し、娘たちの切実な状況を描いていると評価する声がある一方、原作特有の喜劇的な魅力が損なわれたと反発するファンも多く存在します。また、ダーシーの描かれ方についても従来の高慢さや複雑さが不足していると批判されました。本作は、古典文学を現代向けにリメイクする際の、伝統の維持と新たな解釈の調和の難しさを浮き彫りにしています。",
+        "ja_summary": "ソーシャルメディアの投稿をきっかけに再発見されたヘンリー8世の肖像画が、英国ウォリックのマーケット・ホール博物館で常設展示されることになりました。本作はウォリックシャー・カウンティ・カウンシルの所蔵品で、長年18世紀の模写と考えられていましたが、美術史家の調査により16世紀の貴重な原画であることが確認されました。かつてラルフ・シェルドンが所有していた22点からなるコレクションの一つで、現存が確認されているのは10点のみです。洗浄・修復作業を経て、五感でチューダー朝の生活を体験できる展示物とともに、入場料無料で一般公開されています。",
         "vocab": [
           {
-            "word": "adaptation",
-            "meaning_ja": "脚色作品、ドラマ化（映画化）作品",
-            "example_en": "Netflix recently released a new adaptation of Jane Austen's famous novel Pride and Prejudice."
+            "word": "permanent",
+            "meaning_ja": "常設の、永続的な",
+            "example_en": "A long-lost portrait of King Henry VIII has now been placed on permanent display at a local museum in Warwick."
           },
           {
-            "word": "sparked",
-            "meaning_ja": "（議論や感情を）引き起こした、火をつけた",
-            "example_en": "The show sparked intense debate among viewers about how much modern versions should change classic stories."
+            "word": "merely",
+            "meaning_ja": "単に、ただの",
+            "example_en": "The artwork was previously thought to be merely an 18th-century copy within the local council's art collection."
           },
           {
-            "word": "controversial",
-            "meaning_ja": "物議を醸す、議論を呼ぶ",
-            "example_en": "A controversial new scene shows Mrs Bennet delivering a feminist speech regarding her family's money troubles."
+            "word": "authenticate",
+            "meaning_ja": "〜を本物であると証明・鑑定する",
+            "example_en": "However, an art historian investigated the piece after a social media post and authenticated it as a genuine 16th-century painting."
           },
           {
-            "word": "purists",
-            "meaning_ja": "伝統主義者、原作重視派",
-            "example_en": "Some scholars appreciated this fresh depth, but purists felt it ruined her original comedic character."
+            "word": "genuine",
+            "meaning_ja": "本物の、真正の",
+            "example_en": "However, an art historian investigated the piece after a social media post and authenticated it as a genuine 16th-century painting."
           },
           {
-            "word": "preserving",
-            "meaning_ja": "保存すること、維持すること",
-            "example_en": "The reaction highlights the difficult balance between modernizing classic literature and preserving its original spirit."
+            "word": "remarkable",
+            "meaning_ja": "注目すべき、驚くべき",
+            "example_en": "Local officials hope this remarkable historic treasure will attract visitors to the free exhibition for years to come."
           }
         ],
         "level": "B2",
-        "discussion_starter": "How much freedom should directors have when updating classic books or movies for modern audiences?"
+        "discussion_starter": "How do you think social media and modern technology are changing the way we discover and preserve historical art?"
       }
     ]
   }
