@@ -1,276 +1,276 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "model": "gemini-3.8-flash",
   "categories": {
     "business": [
       {
-        "title": "BP agrees $3.6bn deal to exit North Sea after 60 years",
-        "link": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Business",
-        "published": "Mon, 14 Dec 2026 12:31:22 GMT",
-        "headline_ja": "英BP、北海事業から完全撤退へ　36億ドルでセリカ社に資産売却",
+        "title": "‘Total embarrassment’: FCA ditches £9.1bn car finance compensation scheme",
+        "link": "https://www.theguardian.com/business/2026/dec/15/uk-motor-finance-compensation-scheme-ditched-fca",
+        "source": "Guardian Business",
+        "published": "Tue, 15 Dec 2026 16:06:15 GMT",
+        "headline_ja": "英金融行動監視機構、計算ミスを受け91億ポンドの自動車融資補償制度を断念",
         "en_summary": [
-          "BP has agreed to sell its remaining North Sea oil and gas assets to Serica Energy for 3.6 billion dollars.",
-          "This major deal will end more than sixty years of BP's operations in British waters by late next year.",
-          "Chief executive Meg O'Neill stated that the North Sea assets no longer compete effectively for the company's capital.",
-          "In addition, high taxes and a government ban on new exploration have made the region challenging for energy companies.",
-          "While Serica Energy views the acquisition as transformational, BP's departure is sparking fresh debates regarding UK energy security.",
-          "Looking forward, the transaction is expected to conclude before BP stops its final local oil production in 2027."
+          "The UK financial regulator has abandoned a planned 9.1-billion-pound compensation scheme for drivers who were overcharged on car loans.",
+          "This decision came after officials admitted there were data calculation errors in their payout model.",
+          "The Financial Conduct Authority confirmed it will not defend the plan against legal challenges from auto lenders.",
+          "Critics and consumer advocates quickly condemned the move as an embarrassing failure for the watchdog.",
+          "Instead of a unified system, individual lenders will now handle consumer complaints and settlement terms separately.",
+          "Many affected drivers might also take their disputes directly to the financial ombudsman or the court system."
         ],
-        "ja_summary": "英石油大手BPは、北海に残る石油・天然ガス資産を36億ドルで英セリカ・エナジー社に売却することで合意しました。これにより、BPは60年以上にわたる北海での事業から完全に撤退することになります。メグ・オニール最高経営責任者は、世界的な投資ポートフォリオにおいて北海事業への投資優先順位が低下したと説明しています。背景には、高額な課税措置や労働党政権による新規探査ライセンスの禁止があり、企業にとって厳しい事業環境が続いていました。セリカ社はこの買収を変革的な機会と位置づけていますが、BPの撤退は英国のエネルギー安全保障や今後の産業戦略を巡る議論を再び過熱させています。",
+        "ja_summary": "英国の金融行動監視機構（FCA）は、自動車ローンで過剰請求されたドライバー向けの91億ポンド規模の補償枠組みを白紙撤回しました。貸し手側の法的手続きに対応する中で、賠償額の算出データに誤りや不整合が見つかったことが理由です。約3年と2,500万ポンド以上を投じた制度の破棄に対し、議員や消費者団体からは激しい批判が寄せられています。FCAは新たな統一案を策定せず、各金融機関と個別に補償策を合意する方針へ転換しました。今後は個別対応やオンブズマン、裁判所へ申し立てが集中する懸念が生じています。",
         "vocab": [
           {
-            "word": "compete",
-            "meaning_ja": "競合する、競い合う",
-            "example_en": "Chief executive Meg O'Neill stated that the North Sea assets no longer compete effectively for the company's capital."
+            "word": "abandon",
+            "meaning_ja": "断念する、放棄する",
+            "example_en": "The UK financial regulator has abandoned a planned 9.1-billion-pound compensation scheme for drivers who were overcharged on car loans."
           },
           {
-            "word": "exploration",
-            "meaning_ja": "探査、探鉱",
-            "example_en": "In addition, high taxes and a government ban on new exploration have made the region challenging for energy companies."
+            "word": "overcharge",
+            "meaning_ja": "過剰請求する",
+            "example_en": "The UK financial regulator has abandoned a planned 9.1-billion-pound compensation scheme for drivers who were overcharged on car loans."
           },
           {
-            "word": "challenging",
-            "meaning_ja": "困難な、厳しい",
-            "example_en": "In addition, high taxes and a government ban on new exploration have made the region challenging for energy companies."
+            "word": "advocate",
+            "meaning_ja": "擁護者、提唱者",
+            "example_en": "Critics and consumer advocates quickly condemned the move as an embarrassing failure for the watchdog."
           },
           {
-            "word": "transformational",
-            "meaning_ja": "変革をもたらす、大きな変化を生む",
-            "example_en": "While Serica Energy views the acquisition as transformational, BP's departure is sparking fresh debates regarding UK energy security."
+            "word": "unified",
+            "meaning_ja": "統一された、一元的な",
+            "example_en": "Instead of a unified system, individual lenders will now handle consumer complaints and settlement terms separately."
           },
           {
-            "word": "spark",
-            "meaning_ja": "（議論や論争を）引き起こす、誘発する",
-            "example_en": "While Serica Energy views the acquisition as transformational, BP's departure is sparking fresh debates regarding UK energy security."
+            "word": "dispute",
+            "meaning_ja": "紛争、争議、異議申し立て",
+            "example_en": "Many affected drivers might also take their disputes directly to the financial ombudsman or the court system."
           }
         ],
         "level": "B2",
-        "discussion_starter": "What factors should governments balance between imposing windfall taxes on energy firms and ensuring long-term domestic energy investment?"
+        "discussion_starter": "How do you think regulatory failures like this affect public trust in financial authorities?"
       },
       {
-        "title": "White House holds hearing on Lisa Cook in latest effort to oust Fed governor",
-        "link": "https://www.theguardian.com/business/2026/dec/14/white-house-hearing-lisa-cook-firing",
+        "title": "AstraZeneca to buy US obesity drugmaker Rhythm in $11.2bn deal",
+        "link": "https://www.theguardian.com/business/2026/dec/15/astrazeneca-buy-us-obesity-drugmaker-rhythm-pharmaceuticals",
         "source": "Guardian Business",
-        "published": "Mon, 14 Dec 2026 17:21:14 GMT",
-        "headline_ja": "米政権、FRBクック理事の解任手続きを推進　非公開聴聞会を実施",
+        "published": "Tue, 15 Dec 2026 08:24:43 GMT",
+        "headline_ja": "アストラゼネカ、米希少肥満症薬メーカーのリズムを112億ドルで買収",
         "en_summary": [
-          "The White House conducted a closed-door hearing on Monday as part of ongoing efforts to remove Federal Reserve governor Lisa Cook.",
-          "President Donald Trump previously tried to fire Cook over mortgage fraud claims, but the Supreme Court ruled that action illegal.",
-          "Cook chose not to participate in the hearing, arguing through her lawyer that the administration lacks legal grounds to oust her.",
-          "Furthermore, officials admitted that the Department of Justice is not actively conducting a criminal investigation into her conduct.",
-          "Tensions have intensified because Trump repeatedly demanded interest rate cuts, while the Fed voted to hike rates due to rising inflation.",
-          "Critics like Senator Elizabeth Warren argue that the hearing is an unconstitutional move to intimidate the central bank and undermine its independence."
+          "AstraZeneca has agreed to buy the American biotechnology company Rhythm Pharmaceuticals in an 11.2-billion-dollar deal.",
+          "Rhythm develops specialized treatments for rare genetic and acquired conditions that trigger uncontrollable hunger.",
+          "The acquisition expands AstraZeneca's rare disease business, which operates under its Alexion brand.",
+          "Unlike mass-market weight-loss medications, Rhythm's key approved drug targets specific brain pathways affecting appetite.",
+          "AstraZeneca will pay most of the purchase price upfront in cash, with extra funds tied to future milestones.",
+          "The transaction helps the British drugmaker advance its long-term revenue targets through innovative rare disease therapies."
         ],
-        "ja_summary": "米ホワイトハウスは、連邦準備制度理事会（FRB）のリサ・クック理事の解任に向けた非公開の聴聞会を開催しました。トランプ大統領は住宅ローン不正疑惑を理由に彼女の解任を試みてきましたが、最高裁判所は適正手続きを欠いていたとしてこれを違法と判断していました。司法省による積極的な犯罪捜査が行われていないことから、クック氏側の弁護士は解任に向けた法的根拠がないとして聴聞会を欠席しました。背景には、イラン戦争によるインフレを受けて利上げを続けるFRBに対し、利下げを要求するトランプ政権との対立があります。野党議員らは、今回の動きを金融政策の投票に対する脅迫であり、中央銀行の独立性を脅かす行為だと批判しています。",
+        "ja_summary": "英製薬大手アストラゼネカは、米バイオ企業リズム・ファーマシューティカルズを最大112億ドルで買収することで合意しました。リズム社は脳の受容体に働きかけ、激しい空腹感や重度の肥満を引き起こす希少疾患の治療薬を手掛けています。一般的なGLP-1肥満治療薬とは異なり、希少疾患分野に特化している点が特徴です。アストラゼネカはこの買収により、傘下のアレクシオンが担う希少疾患ポートフォリオを強化します。支払いは現金101億ドルと開発目標達成に応じた追加金で構成され、同社の長期的な収益目標の達成を後押しする見込みです。",
         "vocab": [
           {
-            "word": "conduct",
-            "meaning_ja": "（調査や会議などを）行う、実施する",
-            "example_en": "The White House conducted a closed-door hearing on Monday as part of ongoing efforts to remove Federal Reserve governor Lisa Cook."
+            "word": "uncontrollable",
+            "meaning_ja": "制御できない、抑えきれない",
+            "example_en": "Rhythm develops specialized treatments for rare genetic and acquired conditions that trigger uncontrollable hunger."
           },
           {
-            "word": "oust",
-            "meaning_ja": "（地位や役職から）追い出す、解任する",
-            "example_en": "Cook chose not to participate in the hearing, arguing through her lawyer that the administration lacks legal grounds to oust her."
+            "word": "acquisition",
+            "meaning_ja": "買収、獲得",
+            "example_en": "The acquisition expands AstraZeneca's rare disease business, which operates under its Alexion brand."
           },
           {
-            "word": "grounds",
-            "meaning_ja": "根拠、正当な理由",
-            "example_en": "Cook chose not to participate in the hearing, arguing through her lawyer that the administration lacks legal grounds to oust her."
+            "word": "appetite",
+            "meaning_ja": "食欲",
+            "example_en": "Unlike mass-market weight-loss medications, Rhythm's key approved drug targets specific brain pathways affecting appetite."
           },
           {
-            "word": "undermine",
-            "meaning_ja": "損なう、弱体化させる",
-            "example_en": "Critics like Senator Elizabeth Warren argue that the hearing is an unconstitutional move to intimidate the central bank and undermine its independence."
+            "word": "upfront",
+            "meaning_ja": "前払いで、前もって",
+            "example_en": "AstraZeneca will pay most of the purchase price upfront in cash, with extra funds tied to future milestones."
+          },
+          {
+            "word": "transaction",
+            "meaning_ja": "取引、買収案件",
+            "example_en": "The transaction helps the British drugmaker advance its long-term revenue targets through innovative rare disease therapies."
           }
         ],
         "level": "B2",
-        "discussion_starter": "How important is central bank independence for economic stability, and how should institutions protect it from political pressure?"
+        "discussion_starter": "Why might major pharmaceutical companies prefer acquiring rare disease specialists rather than only pursuing popular mass-market drugs?"
       }
     ],
     "lifestyle": [
       {
-        "title": "Experts warn against pausing weight-loss jabs over Christmas",
-        "link": "https://www.theguardian.com/science/2026/dec/14/experts-warn-against-pausing-weight-loss-jabs-over-christmas",
+        "title": "Worried about AI? Don’t be! Dario Amodei is taking advice from his pet horse | Arwa Mahdawi",
+        "link": "https://www.theguardian.com/commentisfree/2026/dec/15/worried-about-ai-dont-be-dario-amodei-is-taking-advice-from-his-pet-horse",
         "source": "Guardian Life & Style",
-        "published": "Mon, 14 Dec 2026 15:02:51 GMT",
-        "headline_ja": "専門家が警鐘：クリスマス期間中の肥満治療薬の中断は避けるべき",
+        "published": "Tue, 15 Dec 2026 16:00:52 GMT",
+        "headline_ja": "AI大手アンソロピックのCEO、愛馬に経営判断を相談していると告白",
         "en_summary": [
-          "Many people using GLP-1 weight-loss injections are considering pausing their treatment during the Christmas holidays.",
-          "Surveys reveal that roughly 18% to 24% of users plan to pause or reduce their doses so they can eat freely.",
-          "However, medical experts warn that interrupting medication can cause appetite and strong cravings to return quickly.",
-          "Skipping doses during festive feasts may also trigger unpleasant digestive side effects and rapid weight gain.",
-          "Furthermore, stopping the drug for several weeks might force patients to restart at a lower dose.",
-          "Doctors advise talking to a specialist rather than halting treatment on your own if side effects bother you."
+          "Time named Anthropic CEO Dario Amodei its Person of the Year because his company is leading artificial intelligence development.",
+          "Amodei revealed that he discusses major business choices with his horse, Calypso, while relaxing at his Italian home.",
+          "He explained that talking to horses helps reduce his stress and effectively clear his thoughts.",
+          "However, critics question whether consulting a horse is sensible when people worry about AI risks and massive wealth inequality.",
+          "Other famous politicians have also used unusual guides, such as astrologers, deceased pets, or imaginary voters.",
+          "Observers wonder how the public will react to such unconventional leadership methods in a high-stakes industry."
         ],
-        "ja_summary": "クリスマス休暇中にGLP-1受容体作動薬などの肥満治療薬を一時中断しようと考える利用者が増えています。調査によると、食事を自由に楽しむために約18〜24%の利用者が休薬や減量を計画しています。しかし専門家は、中断によって食欲や強い渇望がぶり返し、急激な体重増加を招く恐れがあると警告しています。ごちそうを食べる時期に投薬をやめると消化器系の不調を引き起こすリスクもあり、数週間休むと低用量から再開しなければならない不便さも生じます。専門家は自己判断で薬を中止せず、不快な副作用などがあれば医師に相談して投与量を再検討するよう促しています。",
+        "ja_summary": "米誌タイムの「今年の人」に選ばれたAI企業アンソロピックのCEO、ダリオ・アモデイ氏が、イタリアの別荘で愛馬「カリプソ」に重要な経営判断を相談していると明かしました。同氏によれば、馬と話すことで心拍数が落ち着き、冷静に思考を整理できると説明しています。しかし、AIによる失業やリスクへの懸念、また上場後の莫大な富の格差が議論される中、愛馬の表情を頼りに意思決定を行う姿勢には疑問や冷笑の声も上がっています。過去にも占星術師や架空の人物に助言を求めた指導者は存在しますが、重要産業を率いるトップの特異な手法が注目を集めています。",
         "vocab": [
           {
-            "word": "pause",
-            "meaning_ja": "一時中断する、休止する",
-            "example_en": "Surveys reveal that roughly 18% to 24% of users plan to pause or reduce their doses so they can eat freely."
+            "word": "artificial intelligence",
+            "meaning_ja": "人工知能 (AI)",
+            "example_en": "Time named Anthropic CEO Dario Amodei its Person of the Year because his company is leading artificial intelligence development."
           },
           {
-            "word": "cravings",
-            "meaning_ja": "（特定の食べ物などへの）強い欲求、渇望",
-            "example_en": "However, medical experts warn that interrupting medication can cause appetite and strong cravings to return quickly."
+            "word": "effectively",
+            "meaning_ja": "効果的に",
+            "example_en": "He explained that talking to horses helps reduce his stress and effectively clear his thoughts."
           },
           {
-            "word": "digestive",
-            "meaning_ja": "消化の、消化に関する",
-            "example_en": "Skipping doses during festive feasts may also trigger unpleasant digestive side effects and rapid weight gain."
+            "word": "inequality",
+            "meaning_ja": "不平等、格差",
+            "example_en": "However, critics question whether consulting a horse is sensible when people worry about AI risks and massive wealth inequality."
           },
           {
-            "word": "restart",
-            "meaning_ja": "再開する",
-            "example_en": "Furthermore, stopping the drug for several weeks might force patients to restart at a lower dose."
+            "word": "imaginary",
+            "meaning_ja": "架空の、想像上の",
+            "example_en": "Other famous politicians have also used unusual guides, such as astrologers, deceased pets, or imaginary voters."
           },
           {
-            "word": "halting",
-            "meaning_ja": "停止させること、中断すること",
-            "example_en": "Doctors advise talking to a specialist rather than halting treatment on your own if side effects bother you."
+            "word": "unconventional",
+            "meaning_ja": "型破りな、伝統にとらわれない",
+            "example_en": "Observers wonder how the public will react to such unconventional leadership methods in a high-stakes industry."
           }
         ],
         "level": "B2",
-        "discussion_starter": "Why do you think people find it so difficult to maintain health treatments during holiday seasons, and how can they overcome that challenge?"
+        "discussion_starter": "How would you react if an executive at your company admitted to using an unconventional method, like consulting an animal, for business decisions?"
       },
       {
-        "title": "Is it true that … you can bank sleep?",
-        "link": "https://www.theguardian.com/lifeandstyle/2026/dec/14/is-it-true-that-you-can-bank-sleep",
-        "source": "Guardian Life & Style",
-        "published": "Mon, 14 Dec 2026 08:00:29 GMT",
-        "headline_ja": "睡眠の「先取り貯金」は可能か？専門家が語る睡眠負債の真実",
+        "title": "Uncrustables are in high demand. Should parents worry about a shortage?",
+        "link": "https://www.npr.org/2026/12/15/nx-s1-6078272/uncrustables-high-demand-smucker-peanut-butter-jelly",
+        "source": "NPR Arts & Life",
+        "published": "Tue, 15 Dec 2026 04:15:26 -0500",
+        "headline_ja": "冷凍サンド「アンクラスタブルズ」が大人気、品薄懸念もメーカーは増産へ",
         "en_summary": [
-          "Many people believe they can store extra sleep at the weekend to prepare for busy workdays.",
-          "According to a sleep expert, sleeping longer on weekends mostly pays off existing debt rather than creating a surplus.",
-          "Scientific evidence suggests humans can theoretically bank sleep benefits to cushion against future exhaustion.",
-          "Building these brain reserves, however, requires at least ten hours of uninterrupted sleep for seven straight nights.",
-          "Because this strict routine is unrealistic for most working adults, perfect sleep banking remains difficult to achieve.",
-          "Nevertheless, getting additional rest before busy periods can eliminate your debt and help you start fresh."
+          "Sales of Uncrustables, the crustless peanut butter and jelly sandwiches made by J.M. Smucker, reached $1 billion in 2026.",
+          "The frozen ready-made snack has become widely popular with families and even professional athletes.",
+          "Its clever design keeps bread from getting soggy by placing jelly between two layers of peanut butter.",
+          "Because demand has jumped drastically, the maker is currently facing manufacturing constraints.",
+          "The company clarified that there is no total shortage, although some specific flavors might be harder to find on store shelves.",
+          "Smucker is expanding production capacity at its facility in Alabama to meet the growing consumer demand."
         ],
-        "ja_summary": "平日の忙しさに備えて週末に寝だめをしようと考える人は多いですが、専門家によると週末に長く寝る行為の多くは、単に蓄積した「睡眠負債」を返済しているにすぎません。理論上は、事前に余分な睡眠をとることで脳の老廃物を排出し、将来の睡眠不足を緩和する効果を蓄えることが可能だと示されています。しかし、その恩恵を得るには7日連続で10時間の途切れない睡眠が必要であり、働く大人にとって現実的ではありません。それでも、忙しい時期を迎える前に追加の休息をとることは、事前の負債を解消し、疲労を軽減するのに役立ちます。",
+        "ja_summary": "米食品大手J.M.スマッカーが製造する耳なし冷凍ピーナッツバター＆ジェリーサンド「アンクラスタブルズ」の売上高が、2026年度に10億ドルに達しました。パンが湿気ないようピーナッツバターの間にジャムを挟む工夫が施されており、一般家庭だけでなくプロスポーツ選手の間でも大人気となっています。急激な需要増により一部のフレーバーが入手しづらくなっており、品薄の懸念が広がりましたが、完全な欠品ではないと同社は説明しています。現在、同社はアラバマ州の工場で生産能力を増強しており、供給の安定化を図っています。",
         "vocab": [
           {
-            "word": "surplus",
-            "meaning_ja": "余剰、余分",
-            "example_en": "According to a sleep expert, sleeping longer on weekends mostly pays off existing debt rather than creating a surplus."
+            "word": "ready-made",
+            "meaning_ja": "既製の、調理済みの",
+            "example_en": "The frozen ready-made snack has become widely popular with families and even professional athletes."
           },
           {
-            "word": "cushion",
-            "meaning_ja": "（衝撃などを）和らげる、緩和する",
-            "example_en": "Scientific evidence suggests humans can theoretically bank sleep benefits to cushion against future exhaustion."
+            "word": "soggy",
+            "meaning_ja": "（水分を含んで）湿った、ふやけた",
+            "example_en": "Its clever design keeps bread from getting soggy by placing jelly between two layers of peanut butter."
           },
           {
-            "word": "uninterrupted",
-            "meaning_ja": "中断のない、途切れない",
-            "example_en": "Building these brain reserves, however, requires at least ten hours of uninterrupted sleep for seven straight nights."
+            "word": "constraint",
+            "meaning_ja": "制約、制限",
+            "example_en": "Because demand has jumped drastically, the maker is currently facing manufacturing constraints."
           },
           {
-            "word": "unrealistic",
-            "meaning_ja": "非現実的な",
-            "example_en": "Because this strict routine is unrealistic for most working adults, perfect sleep banking remains difficult to achieve."
+            "word": "shortage",
+            "meaning_ja": "不足、品薄",
+            "example_en": "The company clarified that there is no total shortage, although some specific flavors might be harder to find on store shelves."
           },
           {
-            "word": "eliminate",
-            "meaning_ja": "取り除く、解消する",
-            "example_en": "Nevertheless, getting additional rest before busy periods can eliminate your debt and help you start fresh."
+            "word": "capacity",
+            "meaning_ja": "（生産）能力、収容力",
+            "example_en": "Smucker is expanding production capacity at its facility in Alabama to meet the growing consumer demand."
           }
         ],
         "level": "B2",
-        "discussion_starter": "Do you usually change your sleeping habits during weekends, and how does it affect your energy on Monday morning?"
+        "discussion_starter": "What strategies can food manufacturers use to prevent supply chain bottlenecks when a product suddenly goes viral?"
       }
     ],
     "culture": [
       {
-        "title": "The Lord of the Rings: The Hunt for Gollum first trailer takes us back to Middle-earth",
-        "link": "https://www.theguardian.com/film/2026/dec/14/lord-of-the-rings-the-hunt-for-gollum-first-movie-trailer",
+        "title": "Dionne Warwick, 86, announces retirement from performing: ‘My feet are getting a little tired’",
+        "link": "https://www.theguardian.com/music/2026/dec/15/dionne-warwick-announces-retirement-from-performing",
         "source": "Guardian Culture",
-        "published": "Mon, 14 Dec 2026 18:18:35 GMT",
-        "headline_ja": "『ロード・オブ・ザ・リング』新作映画の初予告編が公開、ゴラムの心理に迫る",
+        "published": "Tue, 15 Dec 2026 08:40:55 GMT",
+        "headline_ja": "米歌手ディオンヌ・ワーウィック、60年以上の公演活動から引退を発表",
         "en_summary": [
-          "Warner Bros has revealed the first teaser trailer for the upcoming movie The Lord of the Rings: The Hunt for Gollum.",
-          "The project is directed by Andy Serkis, who will also reprise his famous role as Gollum.",
-          "Set between the events of The Hobbit and the original film trilogy, the story follows Gandalf and Aragorn as they hunt for Gollum.",
-          "Original stars Ian McKellen and Elijah Wood return, joined by newcomers such as Jamie Dornan and Kate Winslet.",
-          "Serkis explained that the film offers a deep exploration into Gollum's past psyche before Sauron's forces can reach him.",
-          "Production is scheduled to commence in New Zealand in September 2025 ahead of a December 2027 release."
+          "Legendary singer Dionne Warwick has announced that she is retiring from live performances.",
+          "The eighty-six-year-old artist shared the farewell news with her fans on social media.",
+          "She explained that her feet were getting tired after spending nearly sixty-six years on stage.",
+          "Warwick had to cancel a concert in October due to pain that prevented her from standing or walking.",
+          "Her remarkable career featured forty studio albums and multiple famous hits composed by Burt Bacharach.",
+          "Warwick stated that she will only return to the stage in the future to present awards."
         ],
-        "ja_summary": "ワーナー・ブラザースは新作映画『The Lord of the Rings: The Hunt for Gollum』の初予告編を公開しました。本作はアンディ・サーキスが監督を務め、自身もゴラム役を再演します。物語は『ホビット』と映画『ロード・オブ・ザ・リング』3部作の間の時代を舞台に、冥王サウロンの手が伸びる前にゴラムを追跡するガンダルフやアラゴルンの姿を描きます。イアン・マッケランやイライジャ・ウッドが復帰するほか、ジェイミー・ドーナンやケイト・ウィンスレットら新キャストも参加します。撮影は2025年9月にニュージーランドで開始され、2027年12月17日の劇場公開が予定されています。",
+        "ja_summary": "米国の伝説的歌手ディオンヌ・ワーウィック（86）が、60年以上にわたるライブ活動からの引退をSNSで発表しました。彼女は約66年間ステージに立ち続けて足が疲れてきたと心境を明かし、長年のファンの支援に感謝の意を伝えました。今年10月には足の痛みでニューヨークのコンサートを中止するなど、体調面の課題を抱えていました。バート・バカラックとの名曲群や40枚のスタジオアルバムなど輝かしい実績を残した彼女は、今後は誰かに賞などを授与する目的以外ではステージに立たない意向を示しています。",
         "vocab": [
           {
-            "word": "teaser",
-            "meaning_ja": "ティーザー、予告広告",
-            "example_en": "Warner Bros has revealed the first teaser trailer for the upcoming movie The Lord of the Rings: The Hunt for Gollum."
+            "word": "farewell",
+            "meaning_ja": "別れの、送別の",
+            "example_en": "The eighty-six-year-old artist shared the farewell news with her fans on social media."
           },
           {
-            "word": "reprise",
-            "meaning_ja": "（以前演じた役を）再演する",
-            "example_en": "The project is directed by Andy Serkis, who will also reprise his famous role as Gollum."
-          },
-          {
-            "word": "exploration",
-            "meaning_ja": "探求、掘り下げ",
-            "example_en": "Serkis explained that the film offers a deep exploration into Gollum's past psyche before Sauron's forces can reach him."
-          },
-          {
-            "word": "psyche",
-            "meaning_ja": "精神、心理",
-            "example_en": "Serkis explained that the film offers a deep exploration into Gollum's past psyche before Sauron's forces can reach him."
-          },
-          {
-            "word": "commence",
-            "meaning_ja": "始まる、開始する",
-            "example_en": "Production is scheduled to commence in New Zealand in September 2025 ahead of a December 2027 release."
-          }
-        ],
-        "level": "B2",
-        "discussion_starter": "Why do you think major movie studios continue to return to established franchises rather than creating entirely new fantasy stories?"
-      },
-      {
-        "title": "Lost Henry VIII portrait goes on display",
-        "link": "https://www.bbc.co.uk/news/articles/cwd018y104r8o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Entertainment & Arts",
-        "published": "Mon, 14 Dec 2026 13:03:02 GMT",
-        "headline_ja": "失われたヘンリー8世の肖像画が再発見され、英ウォリックで常設展示へ",
-        "en_summary": [
-          "A long-lost portrait of King Henry VIII has now been placed on permanent display at a local museum in Warwick.",
-          "The artwork was previously thought to be merely an 18th-century copy within the local council's art collection.",
-          "However, an art historian investigated the piece after a social media post and authenticated it as a genuine 16th-century painting.",
-          "The piece originally belonged to a 22-work Tudor collection, of which only ten are known to survive today.",
-          "Staff cleaned and restored the painting before presenting it alongside other historical items that visitors can explore.",
-          "Local officials hope this remarkable historic treasure will attract visitors to the free exhibition for years to come."
-        ],
-        "ja_summary": "ソーシャルメディアの投稿をきっかけに再発見されたヘンリー8世の肖像画が、英国ウォリックのマーケット・ホール博物館で常設展示されることになりました。本作はウォリックシャー・カウンティ・カウンシルの所蔵品で、長年18世紀の模写と考えられていましたが、美術史家の調査により16世紀の貴重な原画であることが確認されました。かつてラルフ・シェルドンが所有していた22点からなるコレクションの一つで、現存が確認されているのは10点のみです。洗浄・修復作業を経て、五感でチューダー朝の生活を体験できる展示物とともに、入場料無料で一般公開されています。",
-        "vocab": [
-          {
-            "word": "permanent",
-            "meaning_ja": "常設の、永続的な",
-            "example_en": "A long-lost portrait of King Henry VIII has now been placed on permanent display at a local museum in Warwick."
-          },
-          {
-            "word": "merely",
-            "meaning_ja": "単に、ただの",
-            "example_en": "The artwork was previously thought to be merely an 18th-century copy within the local council's art collection."
-          },
-          {
-            "word": "authenticate",
-            "meaning_ja": "〜を本物であると証明・鑑定する",
-            "example_en": "However, an art historian investigated the piece after a social media post and authenticated it as a genuine 16th-century painting."
-          },
-          {
-            "word": "genuine",
-            "meaning_ja": "本物の、真正の",
-            "example_en": "However, an art historian investigated the piece after a social media post and authenticated it as a genuine 16th-century painting."
+            "word": "prevent",
+            "meaning_ja": "防ぐ、阻む",
+            "example_en": "Warwick had to cancel a concert in October due to pain that prevented her from standing or walking."
           },
           {
             "word": "remarkable",
-            "meaning_ja": "注目すべき、驚くべき",
-            "example_en": "Local officials hope this remarkable historic treasure will attract visitors to the free exhibition for years to come."
+            "meaning_ja": "素晴らしい、際立った",
+            "example_en": "Her remarkable career featured forty studio albums and multiple famous hits composed by Burt Bacharach."
+          },
+          {
+            "word": "present",
+            "meaning_ja": "贈呈する、提示する",
+            "example_en": "Warwick stated that she will only return to the stage in the future to present awards."
+          }
+        ],
+        "level": "B1",
+        "discussion_starter": "Why do you think some legendary artists choose to perform into their eighties instead of retiring earlier?"
+      },
+      {
+        "title": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
+        "link": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Entertainment & Arts",
+        "published": "Tue, 15 Dec 2026 18:22:58 GMT",
+        "headline_ja": "トランプ米大統領、BBCに対する名誉毀損訴訟で宣誓証言に応じることで合意",
+        "en_summary": [
+          "Donald Trump has agreed to answer legal questions under oath on January 19.",
+          "The testimony is part of his ten-billion-dollar defamation lawsuit against the BBC.",
+          "Trump sued the British broadcaster over an edited speech broadcast before the 2021 Capitol riot.",
+          "According to a judicial order, his deposition will last for seven hours split over two days.",
+          "The BBC tried to have the case dismissed, but courts rejected its attempts.",
+          "Both parties must finalize all remaining logistics for the questioning by January 5."
+        ],
+        "ja_summary": "ドナルド・トランプ米大統領は、英BBCを相手取った100億ドルの名誉毀損訴訟において、1月19日に宣誓の下で質問に答えることに合意しました。トランプ氏は、2021年の米連邦議会暴動前の演説を不当に編集して放送されたとして提訴しています。裁判官の命令によると、宣誓証言は2日間に分けて計7時間行われる予定です。BBC側は訴訟の棄却を求めて上訴していましたが、裁判所に退けられました。両陣営は、証言の実施に関する詳細な調整を1月5日までに完了させる必要があります。",
+        "vocab": [
+          {
+            "word": "under oath",
+            "meaning_ja": "宣誓の下で",
+            "example_en": "Donald Trump has agreed to answer legal questions under oath on January 19."
+          },
+          {
+            "word": "defamation",
+            "meaning_ja": "名誉毀損",
+            "example_en": "The testimony is part of his ten-billion-dollar defamation lawsuit against the BBC."
+          },
+          {
+            "word": "deposition",
+            "meaning_ja": "宣誓証言、口述録取手続",
+            "example_en": "According to a judicial order, his deposition will last for seven hours split over two days."
+          },
+          {
+            "word": "dismiss",
+            "meaning_ja": "（訴えなどを）却下する、退ける",
+            "example_en": "The BBC tried to have the case dismissed, but courts rejected its attempts."
+          },
+          {
+            "word": "logistics",
+            "meaning_ja": "詳細な手配、実務的調整",
+            "example_en": "Both parties must finalize all remaining logistics for the questioning by January 5."
           }
         ],
         "level": "B2",
-        "discussion_starter": "How do you think social media and modern technology are changing the way we discover and preserve historical art?"
+        "discussion_starter": "How might major legal battles against media organizations affect journalistic editing standards in the future?"
       }
     ]
   }
