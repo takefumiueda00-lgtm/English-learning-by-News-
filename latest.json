@@ -1,276 +1,281 @@
 {
-  "date": "2026-12-16",
-  "model": "gemini-3.8-flash",
+  "date": "2026-12-17",
+  "model": "gemini-3.6-flash",
   "categories": {
     "business": [
       {
-        "title": "‘Total embarrassment’: FCA ditches £9.1bn car finance compensation scheme",
-        "link": "https://www.theguardian.com/business/2026/dec/15/uk-motor-finance-compensation-scheme-ditched-fca",
-        "source": "Guardian Business",
-        "published": "Tue, 15 Dec 2026 16:06:15 GMT",
-        "headline_ja": "英金融行動監視機構、計算ミスを受け91億ポンドの自動車融資補償制度を断念",
+        "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+        "link": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business",
+        "published": "Wed, 16 Dec 2026 19:05:16 GMT",
+        "headline_ja": "米4州がAI大手各社を提訴、「危険性の高い」開発停止を要求",
         "en_summary": [
-          "The UK financial regulator has abandoned a planned 9.1-billion-pound compensation scheme for drivers who were overcharged on car loans.",
-          "This decision came after officials admitted there were data calculation errors in their payout model.",
-          "The Financial Conduct Authority confirmed it will not defend the plan against legal challenges from auto lenders.",
-          "Critics and consumer advocates quickly condemned the move as an embarrassing failure for the watchdog.",
-          "Instead of a unified system, individual lenders will now handle consumer complaints and settlement terms separately.",
-          "Many affected drivers might also take their disputes directly to the financial ombudsman or the court system."
+          "Four US states have filed a lawsuit against major American and Chinese technology companies.",
+          "The attorneys general want to block the development of high-risk artificial intelligence until safety can be independently verified.",
+          "They demand that firms allocate at least 10% of their computing power to safety research.",
+          "The lawsuit claims advanced AI models could pose serious risks to personal privacy, children's safety, and public infrastructure.",
+          "While Anthropic agrees on the need for oversight, it disagrees with the specific claims in the legal complaint.",
+          "Regulators and politicians remain divided on how to balance technology growth with strict security protections."
         ],
-        "ja_summary": "英国の金融行動監視機構（FCA）は、自動車ローンで過剰請求されたドライバー向けの91億ポンド規模の補償枠組みを白紙撤回しました。貸し手側の法的手続きに対応する中で、賠償額の算出データに誤りや不整合が見つかったことが理由です。約3年と2,500万ポンド以上を投じた制度の破棄に対し、議員や消費者団体からは激しい批判が寄せられています。FCAは新たな統一案を策定せず、各金融機関と個別に補償策を合意する方針へ転換しました。今後は個別対応やオンブズマン、裁判所へ申し立てが集中する懸念が生じています。",
+        "ja_summary": "米国の4州（ケンタッキー、ニューハンプシャー、ニューメキシコ、ロードアイランド）の司法長官が、OpenAIやGoogle、Anthropicなどの米中主要IT企業を相手取り、リスクの高いAIの開発停止を求める連邦訴訟を起こしました。訴状では、先進的なAIモデルが市民のプライバシーや子供の安全に深刻な危害を及ぼす可能性があると主張されています。原告側は金銭的な賠償ではなく、独立した第三者による安全性の検証や、計算リソースの10%以上を安全研究へ割り当てることなどを要求しています。Anthropic側は政府による監督の必要性には同意しつつも起訴内容を否認しています。",
         "vocab": [
           {
-            "word": "abandon",
-            "meaning_ja": "断念する、放棄する",
-            "example_en": "The UK financial regulator has abandoned a planned 9.1-billion-pound compensation scheme for drivers who were overcharged on car loans."
+            "word": "lawsuit",
+            "meaning_ja": "訴訟",
+            "example_en": "Four US states have filed a lawsuit against major American and Chinese technology companies."
           },
           {
-            "word": "overcharge",
-            "meaning_ja": "過剰請求する",
-            "example_en": "The UK financial regulator has abandoned a planned 9.1-billion-pound compensation scheme for drivers who were overcharged on car loans."
+            "word": "independently",
+            "meaning_ja": "独立して、第三者によって",
+            "example_en": "The attorneys general want to block the development of high-risk artificial intelligence until safety can be independently verified."
           },
           {
-            "word": "advocate",
-            "meaning_ja": "擁護者、提唱者",
-            "example_en": "Critics and consumer advocates quickly condemned the move as an embarrassing failure for the watchdog."
+            "word": "allocate",
+            "meaning_ja": "割り当てる、配分する",
+            "example_en": "They demand that firms allocate at least 10% of their computing power to safety research."
           },
           {
-            "word": "unified",
-            "meaning_ja": "統一された、一元的な",
-            "example_en": "Instead of a unified system, individual lenders will now handle consumer complaints and settlement terms separately."
+            "word": "infrastructure",
+            "meaning_ja": "インフラ、社会基盤",
+            "example_en": "The lawsuit claims advanced AI models could pose serious risks to personal privacy, children's safety, and public infrastructure."
           },
           {
-            "word": "dispute",
-            "meaning_ja": "紛争、争議、異議申し立て",
-            "example_en": "Many affected drivers might also take their disputes directly to the financial ombudsman or the court system."
+            "word": "oversight",
+            "meaning_ja": "監視、監督",
+            "example_en": "While Anthropic agrees on the need for oversight, it disagrees with the specific claims in the legal complaint."
           }
         ],
         "level": "B2",
-        "discussion_starter": "How do you think regulatory failures like this affect public trust in financial authorities?"
+        "discussion_starter": "Do you think governments should require AI companies to dedicate part of their resources to safety research?"
       },
       {
-        "title": "AstraZeneca to buy US obesity drugmaker Rhythm in $11.2bn deal",
-        "link": "https://www.theguardian.com/business/2026/dec/15/astrazeneca-buy-us-obesity-drugmaker-rhythm-pharmaceuticals",
-        "source": "Guardian Business",
-        "published": "Tue, 15 Dec 2026 08:24:43 GMT",
-        "headline_ja": "アストラゼネカ、米希少肥満症薬メーカーのリズムを112億ドルで買収",
+        "title": "'Very random': Trump's Truth Social venture is merging with a nuclear fusion company",
+        "link": "https://www.npr.org/2026/12/15/nx-s1-6078608/truth-social-trump-media-tmtg-merger-tae-technologies-nuclear-fusion",
+        "source": "NPR Business",
+        "published": "Tue, 15 Dec 2026 05:00:00 -0500",
+        "headline_ja": "トランプ氏のメディア企業、核融合スタートアップとの合併を承認",
         "en_summary": [
-          "AstraZeneca has agreed to buy the American biotechnology company Rhythm Pharmaceuticals in an 11.2-billion-dollar deal.",
-          "Rhythm develops specialized treatments for rare genetic and acquired conditions that trigger uncontrollable hunger.",
-          "The acquisition expands AstraZeneca's rare disease business, which operates under its Alexion brand.",
-          "Unlike mass-market weight-loss medications, Rhythm's key approved drug targets specific brain pathways affecting appetite.",
-          "AstraZeneca will pay most of the purchase price upfront in cash, with extra funds tied to future milestones.",
-          "The transaction helps the British drugmaker advance its long-term revenue targets through innovative rare disease therapies."
+          "Trump Media, the parent company of Truth Social, is merging with a nuclear fusion company called TAE Technologies.",
+          "Shareholders recently approved the deal, which is expected to be finalized within a few days.",
+          "Financial analysts find the merger unusual because the two businesses operate in completely different industries.",
+          "Truth Social has struggled to gain daily users, leading its parent firm to explore various alternative investments.",
+          "TAE Technologies has spent decades researching advanced nuclear fusion energy but still requires significant financial capital.",
+          "Trump Media has already provided $300 million to help the fusion firm develop its experimental technology."
         ],
-        "ja_summary": "英製薬大手アストラゼネカは、米バイオ企業リズム・ファーマシューティカルズを最大112億ドルで買収することで合意しました。リズム社は脳の受容体に働きかけ、激しい空腹感や重度の肥満を引き起こす希少疾患の治療薬を手掛けています。一般的なGLP-1肥満治療薬とは異なり、希少疾患分野に特化している点が特徴です。アストラゼネカはこの買収により、傘下のアレクシオンが担う希少疾患ポートフォリオを強化します。支払いは現金101億ドルと開発目標達成に応じた追加金で構成され、同社の長期的な収益目標の達成を後押しする見込みです。",
+        "ja_summary": "トランプ前大統領のSNS「Truth Social」を運営するトランプ・メディア社が、核融合スタートアップのTAEテクノロジーズと合併することが株主により承認されました。まったく異なる業種の2社による合併に対し、金融業界からは不可解だとの声が上がっています。トランプ・メディア社はSNSの利用者伸び悩みから、暗号資産購入や動画配信など多様な分野への進出を模索していました。一方、30年近く核融合技術を研究するTAE社は多額の開発資金を必要としており、トランプ・メディア社はすでに3億ドルを出資しています。",
         "vocab": [
           {
-            "word": "uncontrollable",
-            "meaning_ja": "制御できない、抑えきれない",
-            "example_en": "Rhythm develops specialized treatments for rare genetic and acquired conditions that trigger uncontrollable hunger."
+            "word": "shareholder",
+            "meaning_ja": "株主",
+            "example_en": "Shareholders recently approved the deal, which is expected to be finalized within a few days."
           },
           {
-            "word": "acquisition",
-            "meaning_ja": "買収、獲得",
-            "example_en": "The acquisition expands AstraZeneca's rare disease business, which operates under its Alexion brand."
+            "word": "unusual",
+            "meaning_ja": "異例の、奇妙な",
+            "example_en": "Financial analysts find the merger unusual because the two businesses operate in completely different industries."
           },
           {
-            "word": "appetite",
-            "meaning_ja": "食欲",
-            "example_en": "Unlike mass-market weight-loss medications, Rhythm's key approved drug targets specific brain pathways affecting appetite."
+            "word": "explore",
+            "meaning_ja": "模索する、探求する",
+            "example_en": "Truth Social has struggled to gain daily users, leading its parent firm to explore various alternative investments."
           },
           {
-            "word": "upfront",
-            "meaning_ja": "前払いで、前もって",
-            "example_en": "AstraZeneca will pay most of the purchase price upfront in cash, with extra funds tied to future milestones."
+            "word": "advanced",
+            "meaning_ja": "先端の、高度な",
+            "example_en": "TAE Technologies has spent decades researching advanced nuclear fusion energy but still requires significant financial capital."
           },
           {
-            "word": "transaction",
-            "meaning_ja": "取引、買収案件",
-            "example_en": "The transaction helps the British drugmaker advance its long-term revenue targets through innovative rare disease therapies."
+            "word": "experimental",
+            "meaning_ja": "実験的な",
+            "example_en": "Trump Media has already provided $300 million to help the fusion firm develop its experimental technology."
           }
         ],
         "level": "B2",
-        "discussion_starter": "Why might major pharmaceutical companies prefer acquiring rare disease specialists rather than only pursuing popular mass-market drugs?"
+        "discussion_starter": "Why do you think companies sometimes choose to merge with businesses in completely unrelated fields?"
       }
     ],
     "lifestyle": [
       {
-        "title": "Worried about AI? Don’t be! Dario Amodei is taking advice from his pet horse | Arwa Mahdawi",
-        "link": "https://www.theguardian.com/commentisfree/2026/dec/15/worried-about-ai-dont-be-dario-amodei-is-taking-advice-from-his-pet-horse",
+        "title": "Rising costs, shrinking budgets: Australian architects turn to smaller housing projects",
+        "link": "https://www.theguardian.com/lifeandstyle/2026/dec/17/rising-costs-shrinking-budgets-australian-architects-turn-to-smaller-projects",
         "source": "Guardian Life & Style",
-        "published": "Tue, 15 Dec 2026 16:00:52 GMT",
-        "headline_ja": "AI大手アンソロピックのCEO、愛馬に経営判断を相談していると告白",
+        "published": "Wed, 16 Dec 2026 14:00:42 GMT",
+        "headline_ja": "建築費高騰で豪州の建築家が小規模改修へシフト",
         "en_summary": [
-          "Time named Anthropic CEO Dario Amodei its Person of the Year because his company is leading artificial intelligence development.",
-          "Amodei revealed that he discusses major business choices with his horse, Calypso, while relaxing at his Italian home.",
-          "He explained that talking to horses helps reduce his stress and effectively clear his thoughts.",
-          "However, critics question whether consulting a horse is sensible when people worry about AI risks and massive wealth inequality.",
-          "Other famous politicians have also used unusual guides, such as astrologers, deceased pets, or imaginary voters.",
-          "Observers wonder how the public will react to such unconventional leadership methods in a high-stakes industry."
+          "Rising construction costs after the pandemic are forcing Australian architects to adapt existing buildings instead of creating new ones.",
+          "Costs have increased by around 30 percent, prompting clients to abandon lavish features like wine tasting rooms.",
+          "Architects are now focusing on smaller scale projects and being very careful with their material selection.",
+          "For example, one firm retained a timber house by adding a courtyard instead of building from scratch.",
+          "Another architect reworked a narrow terrace house while using expensive marble only for key splashbacks.",
+          "Experts predict that building costs will not decrease soon, making budget-friendly designs essential for future housing."
         ],
-        "ja_summary": "米誌タイムの「今年の人」に選ばれたAI企業アンソロピックのCEO、ダリオ・アモデイ氏が、イタリアの別荘で愛馬「カリプソ」に重要な経営判断を相談していると明かしました。同氏によれば、馬と話すことで心拍数が落ち着き、冷静に思考を整理できると説明しています。しかし、AIによる失業やリスクへの懸念、また上場後の莫大な富の格差が議論される中、愛馬の表情を頼りに意思決定を行う姿勢には疑問や冷笑の声も上がっています。過去にも占星術師や架空の人物に助言を求めた指導者は存在しますが、重要産業を率いるトップの特異な手法が注目を集めています。",
+        "ja_summary": "コロナ禍以降、オーストラリアでは建築コストが約30%上昇し、住宅設計の現場に大きな影響を与えています。クライアントが豪華な専用部屋などの要望を減らす中、建築家たちは新築よりも既存の建物を改修・再利用する小さなプロジェクトへシフトしています。事例として、木造住宅を解体せずに中庭を設けて再生したケースや、狭小住宅で大理石などの高級素材を部分的に絞って使用したケースが紹介されています。専門家は建築費が当面下がらないと予測しており、限られた予算内で光や空間を活用する工夫が今後も重要になるとみられます。",
         "vocab": [
           {
-            "word": "artificial intelligence",
-            "meaning_ja": "人工知能 (AI)",
-            "example_en": "Time named Anthropic CEO Dario Amodei its Person of the Year because his company is leading artificial intelligence development."
+            "word": "adapt",
+            "meaning_ja": "〜を適応させる、改修する",
+            "example_en": "Rising construction costs after the pandemic are forcing Australian architects to adapt existing buildings instead of creating new ones."
           },
           {
-            "word": "effectively",
-            "meaning_ja": "効果的に",
-            "example_en": "He explained that talking to horses helps reduce his stress and effectively clear his thoughts."
+            "word": "lavish",
+            "meaning_ja": "贅沢な、豪華な",
+            "example_en": "Costs have increased by around 30 percent, prompting clients to abandon lavish features like wine tasting rooms."
           },
           {
-            "word": "inequality",
-            "meaning_ja": "不平等、格差",
-            "example_en": "However, critics question whether consulting a horse is sensible when people worry about AI risks and massive wealth inequality."
+            "word": "selection",
+            "meaning_ja": "選択、選定",
+            "example_en": "Architects are now focusing on smaller scale projects and being very careful with their material selection."
           },
           {
-            "word": "imaginary",
-            "meaning_ja": "架空の、想像上の",
-            "example_en": "Other famous politicians have also used unusual guides, such as astrologers, deceased pets, or imaginary voters."
+            "word": "retained",
+            "meaning_ja": "保持した、残した",
+            "example_en": "For example, one firm retained a timber house by adding a courtyard instead of building from scratch."
           },
           {
-            "word": "unconventional",
-            "meaning_ja": "型破りな、伝統にとらわれない",
-            "example_en": "Observers wonder how the public will react to such unconventional leadership methods in a high-stakes industry."
+            "word": "reworked",
+            "meaning_ja": "作り直した、再設計した",
+            "example_en": "Another architect reworked a narrow terrace house while using expensive marble only for key splashbacks."
           }
         ],
         "level": "B2",
-        "discussion_starter": "How would you react if an executive at your company admitted to using an unconventional method, like consulting an animal, for business decisions?"
+        "discussion_starter": "How would you prioritize costs versus design quality if you were renovating your own home or office space?"
       },
       {
-        "title": "Uncrustables are in high demand. Should parents worry about a shortage?",
-        "link": "https://www.npr.org/2026/12/15/nx-s1-6078272/uncrustables-high-demand-smucker-peanut-butter-jelly",
+        "title": "Saddam Hussein's interrogator reveals intimate details about the fallen dictator",
+        "link": "https://www.npr.org/2026/12/15/nx-s1-6078298/saddam-hussein-iterrogation-george-piro",
         "source": "NPR Arts & Life",
-        "published": "Tue, 15 Dec 2026 04:15:26 -0500",
-        "headline_ja": "冷凍サンド「アンクラスタブルズ」が大人気、品薄懸念もメーカーは増産へ",
+        "published": "Tue, 15 Dec 2026 14:10:20 -0500",
+        "headline_ja": "元FBI捜査官が語るサダム・フセイン取り調べの真実",
         "en_summary": [
-          "Sales of Uncrustables, the crustless peanut butter and jelly sandwiches made by J.M. Smucker, reached $1 billion in 2026.",
-          "The frozen ready-made snack has become widely popular with families and even professional athletes.",
-          "Its clever design keeps bread from getting soggy by placing jelly between two layers of peanut butter.",
-          "Because demand has jumped drastically, the maker is currently facing manufacturing constraints.",
-          "The company clarified that there is no total shortage, although some specific flavors might be harder to find on store shelves.",
-          "Smucker is expanding production capacity at its facility in Alabama to meet the growing consumer demand."
+          "Former FBI agent George Piro spent six months interrogating captured Iraqi dictator Saddam Hussein in Iraq.",
+          "Piro established a strong rapport with Saddam after unexpectedly serving as an interpreter during a medical checkup.",
+          "Rather than using aggressive tactics, the interrogator relied on empathy and competence to gain information.",
+          "The daily conversations eventually lasted up to seven hours, forming a close personal connection between them.",
+          "Piro later compiled a detailed 637-page report that helped prosecutors build the criminal case against Saddam.",
+          "In a new book, Piro suggests that better understanding such leaders could help policymakers avoid costly military conflicts."
         ],
-        "ja_summary": "米食品大手J.M.スマッカーが製造する耳なし冷凍ピーナッツバター＆ジェリーサンド「アンクラスタブルズ」の売上高が、2026年度に10億ドルに達しました。パンが湿気ないようピーナッツバターの間にジャムを挟む工夫が施されており、一般家庭だけでなくプロスポーツ選手の間でも大人気となっています。急激な需要増により一部のフレーバーが入手しづらくなっており、品薄の懸念が広がりましたが、完全な欠品ではないと同社は説明しています。現在、同社はアラバマ州の工場で生産能力を増強しており、供給の安定化を図っています。",
+        "ja_summary": "元FBI捜査官のジョージ・ピロ氏は、2003年に拘束されたイラクの元独裁者サダム・フセイン氏を6ヶ月間にわたり尋問しました。ピロ氏は医師の通訳を務めたことをきっかけにフセイン氏との間に信頼関係を築き、威嚇的な手法ではなく共感と専門性を用いたアプローチを採用しました。毎日の会話は最長7時間に及び、ピロ氏はフセイン死刑判決につながる637ページにおよぶ起訴報告書を作成しました。新著の中で同氏は、相手を深く理解することが今後の政策決定において過ちや無駄な軍事衝突を避ける鍵になると指摘しています。",
         "vocab": [
           {
-            "word": "ready-made",
-            "meaning_ja": "既製の、調理済みの",
-            "example_en": "The frozen ready-made snack has become widely popular with families and even professional athletes."
+            "word": "interrogating",
+            "meaning_ja": "〜を尋問している",
+            "example_en": "Former FBI agent George Piro spent six months interrogating captured Iraqi dictator Saddam Hussein in Iraq."
           },
           {
-            "word": "soggy",
-            "meaning_ja": "（水分を含んで）湿った、ふやけた",
-            "example_en": "Its clever design keeps bread from getting soggy by placing jelly between two layers of peanut butter."
+            "word": "rapport",
+            "meaning_ja": "信頼関係、親密な関係",
+            "example_en": "Piro established a strong rapport with Saddam after unexpectedly serving as an interpreter during a medical checkup."
           },
           {
-            "word": "constraint",
-            "meaning_ja": "制約、制限",
-            "example_en": "Because demand has jumped drastically, the maker is currently facing manufacturing constraints."
+            "word": "tactics",
+            "meaning_ja": "戦術、手法",
+            "example_en": "Rather than using aggressive tactics, the interrogator relied on empathy and competence to gain information."
           },
           {
-            "word": "shortage",
-            "meaning_ja": "不足、品薄",
-            "example_en": "The company clarified that there is no total shortage, although some specific flavors might be harder to find on store shelves."
+            "word": "conversations",
+            "meaning_ja": "会話、対話",
+            "example_en": "The daily conversations eventually lasted up to seven hours, forming a close personal connection between them."
           },
           {
-            "word": "capacity",
-            "meaning_ja": "（生産）能力、収容力",
-            "example_en": "Smucker is expanding production capacity at its facility in Alabama to meet the growing consumer demand."
+            "word": "compiled",
+            "meaning_ja": "〜をまとめた、編集した",
+            "example_en": "Piro later compiled a detailed 637-page report that helped prosecutors build the criminal case against Saddam."
           }
         ],
         "level": "B2",
-        "discussion_starter": "What strategies can food manufacturers use to prevent supply chain bottlenecks when a product suddenly goes viral?"
+        "discussion_starter": "What elements do you think are most important for building trust and rapport in high-stakes negotiations?"
       }
     ],
     "culture": [
       {
-        "title": "Dionne Warwick, 86, announces retirement from performing: ‘My feet are getting a little tired’",
-        "link": "https://www.theguardian.com/music/2026/dec/15/dionne-warwick-announces-retirement-from-performing",
+        "title": "Microbudgets, documentaries and YouTubers: how 2026 rewrote box office rules",
+        "link": "https://www.theguardian.com/film/2026/dec/16/biggest-movies-box-office-hits",
         "source": "Guardian Culture",
-        "published": "Tue, 15 Dec 2026 08:40:55 GMT",
-        "headline_ja": "米歌手ディオンヌ・ワーウィック、60年以上の公演活動から引退を発表",
+        "published": "Wed, 16 Dec 2026 14:13:04 GMT",
+        "headline_ja": "2026年の映画興行収入、低予算映画やYouTuber作品の躍進で新時代へ",
         "en_summary": [
-          "Legendary singer Dionne Warwick has announced that she is retiring from live performances.",
-          "The eighty-six-year-old artist shared the farewell news with her fans on social media.",
-          "She explained that her feet were getting tired after spending nearly sixty-six years on stage.",
-          "Warwick had to cancel a concert in October due to pain that prevented her from standing or walking.",
-          "Her remarkable career featured forty studio albums and multiple famous hits composed by Burt Bacharach.",
-          "Warwick stated that she will only return to the stage in the future to present awards."
+          "In 2026, the global box office recorded its strongest performance since 2019, reaching around $26 billion.",
+          "Unexpected low-budget projects challenged traditional Hollywood strategies.",
+          "YouTuber Markiplier self-released his sci-fi horror film Iron Lung, which grossed $40.8 million globally from a $4.5 million budget.",
+          "Amazon also released a documentary called Melania, which achieved notable US sales despite a high budget.",
+          "Meanwhile, the Indian thriller Dhurandhar: The Revenge became the first Indian movie to surpass $25 million in the US.",
+          "With major releases like Dune 3 coming later in December, the year demonstrated a wider variety of box office hits."
         ],
-        "ja_summary": "米国の伝説的歌手ディオンヌ・ワーウィック（86）が、60年以上にわたるライブ活動からの引退をSNSで発表しました。彼女は約66年間ステージに立ち続けて足が疲れてきたと心境を明かし、長年のファンの支援に感謝の意を伝えました。今年10月には足の痛みでニューヨークのコンサートを中止するなど、体調面の課題を抱えていました。バート・バカラックとの名曲群や40枚のスタジオアルバムなど輝かしい実績を残した彼女は、今後は誰かに賞などを授与する目的以外ではステージに立たない意向を示しています。",
+        "ja_summary": "2026年の世界興行収入は約260億ドルに達し、2019年以来最高の成績を記録する見通しです。ハリウッドが大作映画に巨額の資金を投じる従来の戦略を続ける中、今年は予想外の低予算作品が興行記録を塗り替えました。YouTuberのMarkiplierが自主公開したホラー映画『Iron Lung』は450万ドルの予算で世界興収4,080万ドルを記録。また、全米で2,500万ドルを超えた初のインド映画『Dhurandhar: The Revenge』などの躍進も目立ちました。12月の大作公開を前に、ヒット作の多様化が鮮明になった一年となりました。",
         "vocab": [
           {
-            "word": "farewell",
-            "meaning_ja": "別れの、送別の",
-            "example_en": "The eighty-six-year-old artist shared the farewell news with her fans on social media."
+            "word": "performance",
+            "meaning_ja": "業績、成果、パフォーマンス",
+            "example_en": "In 2026, the global box office recorded its strongest performance since 2019, reaching around $26 billion."
           },
           {
-            "word": "prevent",
-            "meaning_ja": "防ぐ、阻む",
-            "example_en": "Warwick had to cancel a concert in October due to pain that prevented her from standing or walking."
+            "word": "traditional",
+            "meaning_ja": "従来の、伝統的な",
+            "example_en": "Unexpected low-budget projects challenged traditional Hollywood strategies."
           },
           {
-            "word": "remarkable",
-            "meaning_ja": "素晴らしい、際立った",
-            "example_en": "Her remarkable career featured forty studio albums and multiple famous hits composed by Burt Bacharach."
+            "word": "budget",
+            "meaning_ja": "予算",
+            "example_en": "Unexpected low-budget projects challenged traditional Hollywood strategies."
           },
           {
-            "word": "present",
-            "meaning_ja": "贈呈する、提示する",
-            "example_en": "Warwick stated that she will only return to the stage in the future to present awards."
-          }
-        ],
-        "level": "B1",
-        "discussion_starter": "Why do you think some legendary artists choose to perform into their eighties instead of retiring earlier?"
-      },
-      {
-        "title": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
-        "link": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Entertainment & Arts",
-        "published": "Tue, 15 Dec 2026 18:22:58 GMT",
-        "headline_ja": "トランプ米大統領、BBCに対する名誉毀損訴訟で宣誓証言に応じることで合意",
-        "en_summary": [
-          "Donald Trump has agreed to answer legal questions under oath on January 19.",
-          "The testimony is part of his ten-billion-dollar defamation lawsuit against the BBC.",
-          "Trump sued the British broadcaster over an edited speech broadcast before the 2021 Capitol riot.",
-          "According to a judicial order, his deposition will last for seven hours split over two days.",
-          "The BBC tried to have the case dismissed, but courts rejected its attempts.",
-          "Both parties must finalize all remaining logistics for the questioning by January 5."
-        ],
-        "ja_summary": "ドナルド・トランプ米大統領は、英BBCを相手取った100億ドルの名誉毀損訴訟において、1月19日に宣誓の下で質問に答えることに合意しました。トランプ氏は、2021年の米連邦議会暴動前の演説を不当に編集して放送されたとして提訴しています。裁判官の命令によると、宣誓証言は2日間に分けて計7時間行われる予定です。BBC側は訴訟の棄却を求めて上訴していましたが、裁判所に退けられました。両陣営は、証言の実施に関する詳細な調整を1月5日までに完了させる必要があります。",
-        "vocab": [
-          {
-            "word": "under oath",
-            "meaning_ja": "宣誓の下で",
-            "example_en": "Donald Trump has agreed to answer legal questions under oath on January 19."
+            "word": "notable",
+            "meaning_ja": "注目に値する、著しい",
+            "example_en": "Amazon also released a documentary called Melania, which achieved notable US sales despite a high budget."
           },
           {
-            "word": "defamation",
-            "meaning_ja": "名誉毀損",
-            "example_en": "The testimony is part of his ten-billion-dollar defamation lawsuit against the BBC."
-          },
-          {
-            "word": "deposition",
-            "meaning_ja": "宣誓証言、口述録取手続",
-            "example_en": "According to a judicial order, his deposition will last for seven hours split over two days."
-          },
-          {
-            "word": "dismiss",
-            "meaning_ja": "（訴えなどを）却下する、退ける",
-            "example_en": "The BBC tried to have the case dismissed, but courts rejected its attempts."
-          },
-          {
-            "word": "logistics",
-            "meaning_ja": "詳細な手配、実務的調整",
-            "example_en": "Both parties must finalize all remaining logistics for the questioning by January 5."
+            "word": "surpass",
+            "meaning_ja": "上回る、超える",
+            "example_en": "Meanwhile, the Indian thriller Dhurandhar: The Revenge became the first Indian movie to surpass $25 million in the US."
           }
         ],
         "level": "B2",
-        "discussion_starter": "How might major legal battles against media organizations affect journalistic editing standards in the future?"
+        "discussion_starter": "Do you think streaming and social media creators will continue to disrupt traditional movie release models?"
+      },
+      {
+        "title": "Kourtney Kardashian Barker's Lemme supplement brand sold in reported $1bn deal",
+        "link": "https://www.bbc.co.uk/news/articles/c3ewve4eqdrdo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Entertainment & Arts",
+        "published": "Wed, 16 Dec 2026 03:00:46 GMT",
+        "headline_ja": "独TQG、コートニー・カーダシアンのサプリブランド「Lemme」を10億ドル規模で買収へ",
+        "en_summary": [
+          "German supplement company The Quality Group is acquiring Kourtney Kardashian Barker's vitamin brand Lemme.",
+          "The transaction is reportedly valued at around $1 billion, though official details remain undisclosed.",
+          "Founded in 2022, Lemme offers gummies and dietary supplements for the women's wellness market.",
+          "Driven by strong retail sales, the brand expects its annual revenue to top $250 million this year.",
+          "Under the agreement, all three co-founders will remain involved in running and developing the business.",
+          "The acquisition will help expand TQG, which generated over $1.9 billion in annual revenue."
+        ],
+        "ja_summary": "ドイツのサプリメント企業The Quality Group（TQG）が、コートニー・カーダシアン・バーカーのビタミンブランド「Lemme」を買収することで合意しました。買収額は正式発表されていないものの、報道では約10億ドル規模と評価されています。2022年に設立されたLemmeは、女性向けウェルネス市場でグミサプリなどを展開しており、今年の年間売上高は2億5,000万ドルを超えると見込まれています。買収後もコートニーを含む3名の共同創業者は経営や製品開発に留まります。年間売上19億ドルを超えるTQGにとって、更なる拡大を図る重要な買収となります。",
+        "vocab": [
+          {
+            "word": "acquiring",
+            "meaning_ja": "買収している",
+            "example_en": "German supplement company The Quality Group is acquiring Kourtney Kardashian Barker's vitamin brand Lemme."
+          },
+          {
+            "word": "transaction",
+            "meaning_ja": "取引、買収案件",
+            "example_en": "The transaction is reportedly valued at around $1 billion, though official details remain undisclosed."
+          },
+          {
+            "word": "undisclosed",
+            "meaning_ja": "公表されていない、非公開の",
+            "example_en": "The transaction is reportedly valued at around $1 billion, though official details remain undisclosed."
+          },
+          {
+            "word": "revenue",
+            "meaning_ja": "歳入、売上高",
+            "example_en": "Driven by strong retail sales, the brand expects its annual revenue to top $250 million this year."
+          },
+          {
+            "word": "acquisition",
+            "meaning_ja": "買収、獲得",
+            "example_en": "The acquisition will help expand TQG, which generated over $1.9 billion in annual revenue."
+          }
+        ],
+        "level": "B2",
+        "discussion_starter": "What factors do you think contribute most to the success of celebrity-backed consumer brands?"
       }
     ]
   }
