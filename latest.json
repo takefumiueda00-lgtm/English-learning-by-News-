@@ -1,281 +1,271 @@
 {
-  "date": "2026-12-17",
-  "model": "gemini-3.6-flash",
+  "date": "2026-12-18",
+  "model": "gemini-3.8-flash",
   "categories": {
     "business": [
       {
-        "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
-        "link": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Business",
-        "published": "Wed, 16 Dec 2026 19:05:16 GMT",
-        "headline_ja": "米4州がAI大手各社を提訴、「危険性の高い」開発停止を要求",
+        "title": "Bank of England leaves interest rates on hold at 4%",
+        "link": "https://www.theguardian.com/business/2026/dec/17/bank-of-england-interest-rates-hold-uk-economy",
+        "source": "Guardian Business",
+        "published": "Thu, 17 Dec 2026 16:19:44 GMT",
+        "headline_ja": "イングランド銀行、利上げ予想に反して政策金利を4%に据え置き",
         "en_summary": [
-          "Four US states have filed a lawsuit against major American and Chinese technology companies.",
-          "The attorneys general want to block the development of high-risk artificial intelligence until safety can be independently verified.",
-          "They demand that firms allocate at least 10% of their computing power to safety research.",
-          "The lawsuit claims advanced AI models could pose serious risks to personal privacy, children's safety, and public infrastructure.",
-          "While Anthropic agrees on the need for oversight, it disagrees with the specific claims in the legal complaint.",
-          "Regulators and politicians remain divided on how to balance technology growth with strict security protections."
+          "The Bank of England decided to keep its benchmark interest rate unchanged at 4%.",
+          "This outcome surprised financial markets that had expected another rate hike.",
+          "The Monetary Policy Committee made this narrow decision by a five-to-four vote.",
+          "Governor Andrew Bailey cast the deciding vote amid concerns over economic stagnation.",
+          "Policymakers lowered their inflation forecast because global oil prices have recently fallen.",
+          "However, officials warned that borrowing costs could still rise in February if price pressures continue."
         ],
-        "ja_summary": "米国の4州（ケンタッキー、ニューハンプシャー、ニューメキシコ、ロードアイランド）の司法長官が、OpenAIやGoogle、Anthropicなどの米中主要IT企業を相手取り、リスクの高いAIの開発停止を求める連邦訴訟を起こしました。訴状では、先進的なAIモデルが市民のプライバシーや子供の安全に深刻な危害を及ぼす可能性があると主張されています。原告側は金銭的な賠償ではなく、独立した第三者による安全性の検証や、計算リソースの10%以上を安全研究へ割り当てることなどを要求しています。Anthropic側は政府による監督の必要性には同意しつつも起訴内容を否認しています。",
+        "ja_summary": "イングランド銀行（英中央銀行）は、政策金利を大方の利上げ予想に反して4%に据え置くことを決定しました。金融政策委員会での採決は5対4の僅差となり、アンドリュー・ベイリー総裁が決定票を投じました。世界的な原油価格の下落を受けて来年のインフレ予測は引き下げられたものの、10月の英経済が停滞したことへの懸念も背景にあります。一方で、家計は冬のエネルギー料金の値上がりに直面しており、依然として物価上昇の定着リスクが指摘されています。中銀は今後のインフレ圧力次第で、来年2月にも追加利上げに踏み切る可能性があると警告しています。",
         "vocab": [
           {
-            "word": "lawsuit",
-            "meaning_ja": "訴訟",
-            "example_en": "Four US states have filed a lawsuit against major American and Chinese technology companies."
+            "word": "benchmark",
+            "meaning_ja": "基準となる、指標の",
+            "example_en": "The Bank of England decided to keep its benchmark interest rate unchanged at 4%."
           },
           {
-            "word": "independently",
-            "meaning_ja": "独立して、第三者によって",
-            "example_en": "The attorneys general want to block the development of high-risk artificial intelligence until safety can be independently verified."
+            "word": "outcome",
+            "meaning_ja": "結果",
+            "example_en": "This outcome surprised financial markets that had expected another rate hike."
           },
           {
-            "word": "allocate",
-            "meaning_ja": "割り当てる、配分する",
-            "example_en": "They demand that firms allocate at least 10% of their computing power to safety research."
+            "word": "narrow",
+            "meaning_ja": "僅差の、かろうじての",
+            "example_en": "The Monetary Policy Committee made this narrow decision by a five-to-four vote."
           },
           {
-            "word": "infrastructure",
-            "meaning_ja": "インフラ、社会基盤",
-            "example_en": "The lawsuit claims advanced AI models could pose serious risks to personal privacy, children's safety, and public infrastructure."
+            "word": "stagnation",
+            "meaning_ja": "停滞",
+            "example_en": "Governor Andrew Bailey cast the deciding vote amid concerns over economic stagnation."
           },
           {
-            "word": "oversight",
-            "meaning_ja": "監視、監督",
-            "example_en": "While Anthropic agrees on the need for oversight, it disagrees with the specific claims in the legal complaint."
+            "word": "forecast",
+            "meaning_ja": "予測、見通し",
+            "example_en": "Policymakers lowered their inflation forecast because global oil prices have recently fallen."
           }
         ],
         "level": "B2",
-        "discussion_starter": "Do you think governments should require AI companies to dedicate part of their resources to safety research?"
+        "discussion_starter": "How should central banks balance supporting economic growth against controlling stubborn inflation?"
       },
       {
-        "title": "'Very random': Trump's Truth Social venture is merging with a nuclear fusion company",
-        "link": "https://www.npr.org/2026/12/15/nx-s1-6078608/truth-social-trump-media-tmtg-merger-tae-technologies-nuclear-fusion",
-        "source": "NPR Business",
-        "published": "Tue, 15 Dec 2026 05:00:00 -0500",
-        "headline_ja": "トランプ氏のメディア企業、核融合スタートアップとの合併を承認",
+        "title": "US commerce secretary faces furious bipartisan grilling over Nvidia chips in China",
+        "link": "https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-questioning-family-ties-nvidia",
+        "source": "Guardian Business",
+        "published": "Thu, 17 Dec 2026 19:15:50 GMT",
+        "headline_ja": "米商務長官、中国へのエヌビディア製半導体流出を巡り上院で激しい追及を受ける",
         "en_summary": [
-          "Trump Media, the parent company of Truth Social, is merging with a nuclear fusion company called TAE Technologies.",
-          "Shareholders recently approved the deal, which is expected to be finalized within a few days.",
-          "Financial analysts find the merger unusual because the two businesses operate in completely different industries.",
-          "Truth Social has struggled to gain daily users, leading its parent firm to explore various alternative investments.",
-          "TAE Technologies has spent decades researching advanced nuclear fusion energy but still requires significant financial capital.",
-          "Trump Media has already provided $300 million to help the fusion firm develop its experimental technology."
+          "US Commerce Secretary Howard Lutnick faced intense questioning from senators of both political parties.",
+          "Lawmakers criticized him over how advanced Nvidia artificial intelligence chips were diverted to China.",
+          "Senators wanted to know why a Singaporean firm involved in the diversion was not blacklisted sooner.",
+          "Critics also raised serious questions about Lutnick's potential personal conflicts of interest.",
+          "Lutnick defended his actions by arguing that smuggling is difficult to stop completely.",
+          "He also shifted responsibility for certain trade policies to other senior government officials."
         ],
-        "ja_summary": "トランプ前大統領のSNS「Truth Social」を運営するトランプ・メディア社が、核融合スタートアップのTAEテクノロジーズと合併することが株主により承認されました。まったく異なる業種の2社による合併に対し、金融業界からは不可解だとの声が上がっています。トランプ・メディア社はSNSの利用者伸び悩みから、暗号資産購入や動画配信など多様な分野への進出を模索していました。一方、30年近く核融合技術を研究するTAE社は多額の開発資金を必要としており、トランプ・メディア社はすでに3億ドルを出資しています。",
+        "ja_summary": "米国のハワード・ラトニック商務長官は、エヌビディア製の先端AI半導体が中国へ流出した問題を巡り、上院の公聴会で超党派の議員から厳しい追及を受けました。議員らは、半導体を不正に迂回輸出していたシンガポールの企業に対する取引禁止措置が遅れた理由や、長官自身の利益相反の疑いについて問い詰めました。これに対しラトニック氏は、密輸を完全に防ぐことの難しさを主張して自身の対応を擁護するとともに、一部の通商政策の決定については他の政府高官に責任を転嫁しました。公聴会は終始緊迫した雰囲気で進められました。",
         "vocab": [
           {
-            "word": "shareholder",
-            "meaning_ja": "株主",
-            "example_en": "Shareholders recently approved the deal, which is expected to be finalized within a few days."
+            "word": "intense",
+            "meaning_ja": "激しい、熱烈な",
+            "example_en": "US Commerce Secretary Howard Lutnick faced intense questioning from senators of both political parties."
           },
           {
-            "word": "unusual",
-            "meaning_ja": "異例の、奇妙な",
-            "example_en": "Financial analysts find the merger unusual because the two businesses operate in completely different industries."
+            "word": "divert",
+            "meaning_ja": "不正に流用する、迂回させる",
+            "example_en": "Lawmakers criticized him over how advanced Nvidia artificial intelligence chips were diverted to China."
           },
           {
-            "word": "explore",
-            "meaning_ja": "模索する、探求する",
-            "example_en": "Truth Social has struggled to gain daily users, leading its parent firm to explore various alternative investments."
+            "word": "blacklist",
+            "meaning_ja": "ブラックリスト（取引禁止一覧）に載せる",
+            "example_en": "Senators wanted to know why a Singaporean firm involved in the diversion was not blacklisted sooner."
           },
           {
-            "word": "advanced",
-            "meaning_ja": "先端の、高度な",
-            "example_en": "TAE Technologies has spent decades researching advanced nuclear fusion energy but still requires significant financial capital."
-          },
-          {
-            "word": "experimental",
-            "meaning_ja": "実験的な",
-            "example_en": "Trump Media has already provided $300 million to help the fusion firm develop its experimental technology."
+            "word": "smuggling",
+            "meaning_ja": "密輸",
+            "example_en": "Lutnick defended his actions by arguing that smuggling is difficult to stop completely."
           }
         ],
         "level": "B2",
-        "discussion_starter": "Why do you think companies sometimes choose to merge with businesses in completely unrelated fields?"
+        "discussion_starter": "What measures can governments take to effectively prevent advanced technology from being smuggled abroad?"
       }
     ],
     "lifestyle": [
       {
-        "title": "Rising costs, shrinking budgets: Australian architects turn to smaller housing projects",
-        "link": "https://www.theguardian.com/lifeandstyle/2026/dec/17/rising-costs-shrinking-budgets-australian-architects-turn-to-smaller-projects",
+        "title": "AI, boy kibble and parasite cleanses: the 20 biggest wellness trends of 2026",
+        "link": "https://www.theguardian.com/wellness/2026/aug/07/biggest-wellness-trends-2026",
         "source": "Guardian Life & Style",
-        "published": "Wed, 16 Dec 2026 14:00:42 GMT",
-        "headline_ja": "建築費高騰で豪州の建築家が小規模改修へシフト",
+        "published": "Thu, 17 Dec 2026 16:59:15 GMT",
+        "headline_ja": "2026年のウェルネストレンド：AI活用からタンパク質ブームまで",
         "en_summary": [
-          "Rising construction costs after the pandemic are forcing Australian architects to adapt existing buildings instead of creating new ones.",
-          "Costs have increased by around 30 percent, prompting clients to abandon lavish features like wine tasting rooms.",
-          "Architects are now focusing on smaller scale projects and being very careful with their material selection.",
-          "For example, one firm retained a timber house by adding a courtyard instead of building from scratch.",
-          "Another architect reworked a narrow terrace house while using expensive marble only for key splashbacks.",
-          "Experts predict that building costs will not decrease soon, making budget-friendly designs essential for future housing."
+          "The wellness industry is promoting various new practices and products in 2026.",
+          "Many people are now consulting artificial intelligence for customized fitness plans and personal advice.",
+          "However, experts warn that AI advice can be inaccurate or overly generic.",
+          "Meanwhile, social media has fueled questionable trends like herbal parasite cleanses.",
+          "Dietary habits are also shifting as consumers boost their protein intake with fortified snacks.",
+          "Other cultural trends include repurposing wedding jewelry into divorce rings after a marriage ends."
         ],
-        "ja_summary": "コロナ禍以降、オーストラリアでは建築コストが約30%上昇し、住宅設計の現場に大きな影響を与えています。クライアントが豪華な専用部屋などの要望を減らす中、建築家たちは新築よりも既存の建物を改修・再利用する小さなプロジェクトへシフトしています。事例として、木造住宅を解体せずに中庭を設けて再生したケースや、狭小住宅で大理石などの高級素材を部分的に絞って使用したケースが紹介されています。専門家は建築費が当面下がらないと予測しており、限られた予算内で光や空間を活用する工夫が今後も重要になるとみられます。",
+        "ja_summary": "2026年もウェルネス業界では多様なトレンドが登場しています。多くの人がフィットネス計画や自己成長の助言を求めてAIを活用し始めていますが、専門家はAIが誤った情報や一般的すぎる助言を出すリスクを指摘しています。また、SNS上ではハーブを用いた寄生虫デトックスなどの真偽不明な流行も見られます。食事面では、GLP-1受容体作動薬の普及も背景に、強化スナックなどでタンパク質を大量摂取する動きが活発です。さらに、離婚後に結婚指輪を作り替える「離婚リング」など、新たな社会的トレンドも注目を集めています。",
         "vocab": [
           {
-            "word": "adapt",
-            "meaning_ja": "〜を適応させる、改修する",
-            "example_en": "Rising construction costs after the pandemic are forcing Australian architects to adapt existing buildings instead of creating new ones."
+            "word": "consult",
+            "meaning_ja": "（専門家や情報源に）相談する、助言を求める",
+            "example_en": "Many people are now consulting artificial intelligence for customized fitness plans and personal advice."
           },
           {
-            "word": "lavish",
-            "meaning_ja": "贅沢な、豪華な",
-            "example_en": "Costs have increased by around 30 percent, prompting clients to abandon lavish features like wine tasting rooms."
+            "word": "customized",
+            "meaning_ja": "個別にカスタマイズされた、オーダーメイドの",
+            "example_en": "Many people are now consulting artificial intelligence for customized fitness plans and personal advice."
           },
           {
-            "word": "selection",
-            "meaning_ja": "選択、選定",
-            "example_en": "Architects are now focusing on smaller scale projects and being very careful with their material selection."
+            "word": "inaccurate",
+            "meaning_ja": "不正確な、誤った",
+            "example_en": "However, experts warn that AI advice can be inaccurate or overly generic."
           },
           {
-            "word": "retained",
-            "meaning_ja": "保持した、残した",
-            "example_en": "For example, one firm retained a timber house by adding a courtyard instead of building from scratch."
-          },
-          {
-            "word": "reworked",
-            "meaning_ja": "作り直した、再設計した",
-            "example_en": "Another architect reworked a narrow terrace house while using expensive marble only for key splashbacks."
+            "word": "intake",
+            "meaning_ja": "摂取量",
+            "example_en": "Dietary habits are also shifting as consumers boost their protein intake with fortified snacks."
           }
         ],
         "level": "B2",
-        "discussion_starter": "How would you prioritize costs versus design quality if you were renovating your own home or office space?"
+        "discussion_starter": "Would you rely on an AI chatbot for your personal fitness and health advice, or do you prefer consulting human experts?"
       },
       {
-        "title": "Saddam Hussein's interrogator reveals intimate details about the fallen dictator",
-        "link": "https://www.npr.org/2026/12/15/nx-s1-6078298/saddam-hussein-iterrogation-george-piro",
+        "title": "'Walking soccer' keeps athletes on the field into old age",
+        "link": "https://www.npr.org/2026/12/17/nx-s1-6078883/walking-soccer-senior-athletes-old-age-movement-aging",
         "source": "NPR Arts & Life",
-        "published": "Tue, 15 Dec 2026 14:10:20 -0500",
-        "headline_ja": "元FBI捜査官が語るサダム・フセイン取り調べの真実",
+        "published": "Thu, 17 Dec 2026 05:06:00 -0500",
+        "headline_ja": "高齢になってもピッチに立てる「ウォーキングサッカー」が世界で普及",
         "en_summary": [
-          "Former FBI agent George Piro spent six months interrogating captured Iraqi dictator Saddam Hussein in Iraq.",
-          "Piro established a strong rapport with Saddam after unexpectedly serving as an interpreter during a medical checkup.",
-          "Rather than using aggressive tactics, the interrogator relied on empathy and competence to gain information.",
-          "The daily conversations eventually lasted up to seven hours, forming a close personal connection between them.",
-          "Piro later compiled a detailed 637-page report that helped prosecutors build the criminal case against Saddam.",
-          "In a new book, Piro suggests that better understanding such leaders could help policymakers avoid costly military conflicts."
+          "Walking soccer is gaining worldwide popularity as a safer alternative to traditional soccer.",
+          "The sport requires participants to walk instead of run to reduce injuries.",
+          "Matches feature smaller fields, low-flying balls, and strict rules against physical contact.",
+          "Originally created in England to combat loneliness and inactivity among seniors, it has now expanded globally.",
+          "Doctors emphasize that the low-impact format protects joints while helping older people maintain balance.",
+          "Players of all ages, including some in their 90s, enjoy the game for fitness and social connection."
         ],
-        "ja_summary": "元FBI捜査官のジョージ・ピロ氏は、2003年に拘束されたイラクの元独裁者サダム・フセイン氏を6ヶ月間にわたり尋問しました。ピロ氏は医師の通訳を務めたことをきっかけにフセイン氏との間に信頼関係を築き、威嚇的な手法ではなく共感と専門性を用いたアプローチを採用しました。毎日の会話は最長7時間に及び、ピロ氏はフセイン死刑判決につながる637ページにおよぶ起訴報告書を作成しました。新著の中で同氏は、相手を深く理解することが今後の政策決定において過ちや無駄な軍事衝突を避ける鍵になると指摘しています。",
+        "ja_summary": "怪我のリスクを抑えつつ生涯現役でサッカーを楽しむため、「ウォーキングサッカー」が世界中で広まっています。走る代わりに早歩きでプレーするルールで、狭いコートを使い、接触プレーやヘディングが禁止されています。元々は高齢者の孤立防止と運動促進を目的に英国で考案されましたが、現在では米国を含む世界各地で親しまれています。関節への負担が軽いため前十字靭帯の損傷などを防ぎやすく、20代から90代まで幅広い世代が健康維持や仲間作りの場として参加しています。",
         "vocab": [
           {
-            "word": "interrogating",
-            "meaning_ja": "〜を尋問している",
-            "example_en": "Former FBI agent George Piro spent six months interrogating captured Iraqi dictator Saddam Hussein in Iraq."
+            "word": "alternative",
+            "meaning_ja": "代替手段、別の選択肢",
+            "example_en": "Walking soccer is gaining worldwide popularity as a safer alternative to traditional soccer."
           },
           {
-            "word": "rapport",
-            "meaning_ja": "信頼関係、親密な関係",
-            "example_en": "Piro established a strong rapport with Saddam after unexpectedly serving as an interpreter during a medical checkup."
+            "word": "combat",
+            "meaning_ja": "（問題などに）立ち向かう、防止する",
+            "example_en": "Originally created in England to combat loneliness and inactivity among seniors, it has now expanded globally."
           },
           {
-            "word": "tactics",
-            "meaning_ja": "戦術、手法",
-            "example_en": "Rather than using aggressive tactics, the interrogator relied on empathy and competence to gain information."
+            "word": "inactivity",
+            "meaning_ja": "運動不足、不活発",
+            "example_en": "Originally created in England to combat loneliness and inactivity among seniors, it has now expanded globally."
           },
           {
-            "word": "conversations",
-            "meaning_ja": "会話、対話",
-            "example_en": "The daily conversations eventually lasted up to seven hours, forming a close personal connection between them."
+            "word": "emphasize",
+            "meaning_ja": "強調する",
+            "example_en": "Doctors emphasize that the low-impact format protects joints while helping older people maintain balance."
           },
           {
-            "word": "compiled",
-            "meaning_ja": "〜をまとめた、編集した",
-            "example_en": "Piro later compiled a detailed 637-page report that helped prosecutors build the criminal case against Saddam."
+            "word": "low-impact",
+            "meaning_ja": "体（関節）への負担が少ない",
+            "example_en": "Doctors emphasize that the low-impact format protects joints while helping older people maintain balance."
           }
         ],
         "level": "B2",
-        "discussion_starter": "What elements do you think are most important for building trust and rapport in high-stakes negotiations?"
+        "discussion_starter": "What kind of modified sports or physical activities would you consider taking up to stay active as you grow older?"
       }
     ],
     "culture": [
       {
-        "title": "Microbudgets, documentaries and YouTubers: how 2026 rewrote box office rules",
-        "link": "https://www.theguardian.com/film/2026/dec/16/biggest-movies-box-office-hits",
+        "title": "‘I think my dad would be honoured’: Clark Gable’s son defends licensing his father’s likeness for an AI-generated ‘microdrama’",
+        "link": "https://www.theguardian.com/film/2026/dec/17/ai-generated-clark-gable-online-microdrama",
         "source": "Guardian Culture",
-        "published": "Wed, 16 Dec 2026 14:13:04 GMT",
-        "headline_ja": "2026年の映画興行収入、低予算映画やYouTuber作品の躍進で新時代へ",
+        "published": "Thu, 17 Dec 2026 12:02:40 GMT",
+        "headline_ja": "クラーク・ゲーブルの息子、亡き父のAI生成マイクロドラマへの肖像利用を擁護",
         "en_summary": [
-          "In 2026, the global box office recorded its strongest performance since 2019, reaching around $26 billion.",
-          "Unexpected low-budget projects challenged traditional Hollywood strategies.",
-          "YouTuber Markiplier self-released his sci-fi horror film Iron Lung, which grossed $40.8 million globally from a $4.5 million budget.",
-          "Amazon also released a documentary called Melania, which achieved notable US sales despite a high budget.",
-          "Meanwhile, the Indian thriller Dhurandhar: The Revenge became the first Indian movie to surpass $25 million in the US.",
-          "With major releases like Dune 3 coming later in December, the year demonstrated a wider variety of box office hits."
+          "An AI-generated version of the late Hollywood actor Clark Gable will appear in a new 20-episode series called The King of Hollywood.",
+          "His son, John Clark Gable, officially licensed his father's likeness for the digital production on the Shortical platform.",
+          "The Christmas-themed story also features an AI version of famous 1950s model Bettie Page.",
+          "John Gable defended the decision, arguing that the project introduces his father's legacy to younger audiences who might watch his classic films.",
+          "Family members are closely monitoring the production to make sure the digital character's voice, appearance, and mannerisms remain accurate.",
+          "Following this short series, the platform is already planning a feature-length project using the AI actor."
         ],
-        "ja_summary": "2026年の世界興行収入は約260億ドルに達し、2019年以来最高の成績を記録する見通しです。ハリウッドが大作映画に巨額の資金を投じる従来の戦略を続ける中、今年は予想外の低予算作品が興行記録を塗り替えました。YouTuberのMarkiplierが自主公開したホラー映画『Iron Lung』は450万ドルの予算で世界興収4,080万ドルを記録。また、全米で2,500万ドルを超えた初のインド映画『Dhurandhar: The Revenge』などの躍進も目立ちました。12月の大作公開を前に、ヒット作の多様化が鮮明になった一年となりました。",
+        "ja_summary": "1960年に死去した往年の名優クラーク・ゲーブルが、AIで生成された姿で全20話のショートドラマに出演することになりました。息子のジョン・クラーク・ゲーブル氏が父親の肖像権をAI制作者に許諾したことで実現しました。本作はクリスマスを舞台にした物語で、1950年代のモデルであるベティ・ペイジのAI画像も登場します。息子夫妻は、声や外見、独特の所作が本人のイメージ通りに保たれるよう制作過程を厳密に確認しています。遺族は、この試みが若い世代にゲーブルの功績を知ってもらう契機になると前向きに捉えており、配信元は今後、長編映画の制作も計画しています。",
         "vocab": [
           {
-            "word": "performance",
-            "meaning_ja": "業績、成果、パフォーマンス",
-            "example_en": "In 2026, the global box office recorded its strongest performance since 2019, reaching around $26 billion."
+            "word": "likeness",
+            "meaning_ja": "肖像、外見",
+            "example_en": "His son, John Clark Gable, officially licensed his father's likeness for the digital production on the Shortical platform."
           },
           {
-            "word": "traditional",
-            "meaning_ja": "従来の、伝統的な",
-            "example_en": "Unexpected low-budget projects challenged traditional Hollywood strategies."
+            "word": "legacy",
+            "meaning_ja": "遺産、受け継がれたもの",
+            "example_en": "John Gable defended the decision, arguing that the project introduces his father's legacy to younger audiences who might watch his classic films."
           },
           {
-            "word": "budget",
-            "meaning_ja": "予算",
-            "example_en": "Unexpected low-budget projects challenged traditional Hollywood strategies."
+            "word": "monitor",
+            "meaning_ja": "監視する、確認する",
+            "example_en": "Family members are closely monitoring the production to make sure the digital character's voice, appearance, and mannerisms remain accurate."
           },
           {
-            "word": "notable",
-            "meaning_ja": "注目に値する、著しい",
-            "example_en": "Amazon also released a documentary called Melania, which achieved notable US sales despite a high budget."
+            "word": "mannerisms",
+            "meaning_ja": "独特の癖、身振り",
+            "example_en": "Family members are closely monitoring the production to make sure the digital character's voice, appearance, and mannerisms remain accurate."
           },
           {
-            "word": "surpass",
-            "meaning_ja": "上回る、超える",
-            "example_en": "Meanwhile, the Indian thriller Dhurandhar: The Revenge became the first Indian movie to surpass $25 million in the US."
+            "word": "feature-length",
+            "meaning_ja": "長編の",
+            "example_en": "Following this short series, the platform is already planning a feature-length project using the AI actor."
           }
         ],
         "level": "B2",
-        "discussion_starter": "Do you think streaming and social media creators will continue to disrupt traditional movie release models?"
+        "discussion_starter": "Do you think licensing the likeness of deceased celebrities for AI-generated projects is a respectful way to preserve their legacy?"
       },
       {
-        "title": "Kourtney Kardashian Barker's Lemme supplement brand sold in reported $1bn deal",
-        "link": "https://www.bbc.co.uk/news/articles/c3ewve4eqdrdo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Entertainment & Arts",
-        "published": "Wed, 16 Dec 2026 03:00:46 GMT",
-        "headline_ja": "独TQG、コートニー・カーダシアンのサプリブランド「Lemme」を10億ドル規模で買収へ",
+        "title": "Music Sets You Free by Ryuichi Sakamoto review – a synth pop pioneer’s testament",
+        "link": "https://www.theguardian.com/music/2026/dec/17/music-sets-you-free-by-ryuichi-sakamoto-review-a-synth-pop-pioneers-testament",
+        "source": "Guardian Culture",
+        "published": "Thu, 17 Dec 2026 07:00:06 GMT",
+        "headline_ja": "坂本龍一の回想録『Music Sets You Free』評：内省的な電子音楽の先駆者が遺した言葉",
         "en_summary": [
-          "German supplement company The Quality Group is acquiring Kourtney Kardashian Barker's vitamin brand Lemme.",
-          "The transaction is reportedly valued at around $1 billion, though official details remain undisclosed.",
-          "Founded in 2022, Lemme offers gummies and dietary supplements for the women's wellness market.",
-          "Driven by strong retail sales, the brand expects its annual revenue to top $250 million this year.",
-          "Under the agreement, all three co-founders will remain involved in running and developing the business.",
-          "The acquisition will help expand TQG, which generated over $1.9 billion in annual revenue."
+          "A new English book titled Music Sets You Free combines two memoirs by the late Japanese composer Ryuichi Sakamoto.",
+          "Sakamoto, who passed away in 2023, was an influential artist famous for his film scores and pioneering work with Yellow Magic Orchestra.",
+          "The book reveals that he historically hesitated to write about himself and preferred keeping his personal emotions private.",
+          "While early chapters focus on his solitary childhood and creative musical discoveries, his tone softens considerably in the second half.",
+          "Facing severe life events, including the loss of loved ones and his own cancer diagnosis, prompted him to reflect more openly on life.",
+          "He also shares touching discoveries, such as learning that his strict and distant father had secretly kept a scrapbook of his achievements."
         ],
-        "ja_summary": "ドイツのサプリメント企業The Quality Group（TQG）が、コートニー・カーダシアン・バーカーのビタミンブランド「Lemme」を買収することで合意しました。買収額は正式発表されていないものの、報道では約10億ドル規模と評価されています。2022年に設立されたLemmeは、女性向けウェルネス市場でグミサプリなどを展開しており、今年の年間売上高は2億5,000万ドルを超えると見込まれています。買収後もコートニーを含む3名の共同創業者は経営や製品開発に留まります。年間売上19億ドルを超えるTQGにとって、更なる拡大を図る重要な買収となります。",
+        "ja_summary": "2023年に死去した音楽家の坂本龍一氏による回想録を英訳した『Music Sets You Free』が刊行されました。本作は日本で出版された2冊の自伝をまとめたもので、私生活をあまり明かさなかった坂本氏の内面に迫っています。前半では孤独だった子ども時代や音楽的実験への没頭が描かれますが、自身の感情については控えめに綴られています。しかし、後半では母や恩師の死、そして自身のがん闘病を経て、感情をより率直に吐露するようになります。また、厳格で距離のあった父親が実は自身の新聞記事などをスクラップブックに大切に残していたという、心温まるエピソードも明かされています。",
         "vocab": [
           {
-            "word": "acquiring",
-            "meaning_ja": "買収している",
-            "example_en": "German supplement company The Quality Group is acquiring Kourtney Kardashian Barker's vitamin brand Lemme."
+            "word": "influential",
+            "meaning_ja": "大きな影響力を持つ",
+            "example_en": "Sakamoto, who passed away in 2023, was an influential artist famous for his film scores and pioneering work with Yellow Magic Orchestra."
           },
           {
-            "word": "transaction",
-            "meaning_ja": "取引、買収案件",
-            "example_en": "The transaction is reportedly valued at around $1 billion, though official details remain undisclosed."
+            "word": "solitary",
+            "meaning_ja": "孤独な、一人きりの",
+            "example_en": "While early chapters focus on his solitary childhood and creative musical discoveries, his tone softens considerably in the second half."
           },
           {
-            "word": "undisclosed",
-            "meaning_ja": "公表されていない、非公開の",
-            "example_en": "The transaction is reportedly valued at around $1 billion, though official details remain undisclosed."
+            "word": "considerably",
+            "meaning_ja": "かなり、著しく",
+            "example_en": "While early chapters focus on his solitary childhood and creative musical discoveries, his tone softens considerably in the second half."
           },
           {
-            "word": "revenue",
-            "meaning_ja": "歳入、売上高",
-            "example_en": "Driven by strong retail sales, the brand expects its annual revenue to top $250 million this year."
+            "word": "prompt",
+            "meaning_ja": "促す、引き起こす",
+            "example_en": "Facing severe life events, including the loss of loved ones and his own cancer diagnosis, prompted him to reflect more openly on life."
           },
           {
-            "word": "acquisition",
-            "meaning_ja": "買収、獲得",
-            "example_en": "The acquisition will help expand TQG, which generated over $1.9 billion in annual revenue."
+            "word": "distant",
+            "meaning_ja": "（態度などが）よそよそしい、距離を置いた",
+            "example_en": "He also shares touching discoveries, such as learning that his strict and distant father had secretly kept a scrapbook of his achievements."
           }
         ],
         "level": "B2",
-        "discussion_starter": "What factors do you think contribute most to the success of celebrity-backed consumer brands?"
+        "discussion_starter": "Why do you think many successful artists find it easier to express their deepest emotions through their work rather than through words?"
       }
     ]
   }
