@@ -1,281 +1,281 @@
 {
-  "date": "2026-12-20",
-  "model": "gemini-3.8-flash",
+  "date": "2026-12-21",
+  "model": "gemini-3.6-flash",
   "categories": {
     "business": [
       {
-        "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
-        "link": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Business",
-        "published": "Fri, 18 Dec 2026 08:12:12 GMT",
-        "headline_ja": "日銀が追加利上げを決定、1年で3回引き上げは1989年以来",
+        "title": "The EU fines TikTok $2 billion over its 'addictive' design",
+        "link": "https://www.npr.org/2026/12/17/g-s1-160040/eu-fines-tiktok",
+        "source": "NPR Business",
+        "published": "Thu, 17 Dec 2026 17:09:22 -0500",
+        "headline_ja": "EU、TikTokの中毒性あるアプリ設計に対し20億ドルの巨額制裁金を科す",
         "en_summary": [
-          "The Bank of Japan decided to lift its policy interest rate to 1.5% from 1.25%.",
-          "This decision marks the first time in 37 years that borrowing costs have been increased three times within a single year.",
-          "Central bank policymakers took action because domestic inflation has consistently stayed above their 2% target.",
-          "Rising global energy costs and strong worldwide demand for artificial intelligence products have pushed prices higher.",
-          "Governor Kazuo Ueda explained that the central bank intends to keep increasing rates while watching wage trends.",
-          "However, officials must raise rates carefully to avoid damaging Japan's moderate economic recovery."
+          "European Union regulators have fined TikTok 1.9 billion euros, or about two billion dollars, for its addictive app design.",
+          "Officials demanded that the platform remove features like infinite scroll and autoplay that harm users' sleep and well-being.",
+          "An investigation revealed that TikTok neglected to assess serious health risks for its 189 million users in the bloc.",
+          "The penalty is the largest fine issued under the Digital Services Act since the law took effect in 2023.",
+          "TikTok stated that it strongly disagrees with the ruling and intends to file an appeal in European courts.",
+          "The company must submit a plan for required changes by late May to avoid additional periodic penalties."
         ],
-        "ja_summary": "日本銀行は政策金利を従来の1.25％から1.5％へと引き上げることを決定しました。年内に3回の利上げを実施するのは1989年以来37年ぶりのことです。これまで数十年続いた超低金利政策から脱却する動きであり、国内インフレ率が目標の2％を上回り続けていることへの対応とされています。背景には、エネルギー価格の高騰やAI関連需要の増加による物価上昇圧力があります。植田和男総裁は賃金動向などを見極めつつ追加利上げを進める姿勢を示しましたが、緩やかな景気回復を損なわないよう慎重な判断が求められています。",
+        "ja_summary": "欧州連合（EU）の規制当局は、中毒性のあるアプリ設計を理由に、TikTokに対して過去最高額となる19億ユーロ（約20億ドル）の制裁金を科しました。当局は、無限スクロールや自動再生といった機能が若年層の睡眠や健康を損なっていると指摘し、これらの変更を求めています。調査によると、同社は域内1億8900万人の利用者に対する深刻なリスク評価を怠っていたとされています。この罰則は2023年に施行されたデジタルサービス法（DSA）に基づくものです。TikTok側は決定に強く反発し、裁判所に控訴する方針を示しています。同社は追加の罰金を避けるため、5月末までに改善計画を提出する必要があります。",
         "vocab": [
           {
-            "word": "borrowing costs",
-            "meaning_ja": "借入費用、借入金利",
-            "example_en": "This decision marks the first time in 37 years that borrowing costs have been increased three times within a single year."
+            "word": "addictive",
+            "meaning_ja": "中毒性のある、常習性のある",
+            "example_en": "European Union regulators have fined TikTok 1.9 billion euros, or about two billion dollars, for its addictive app design."
           },
           {
-            "word": "inflation",
-            "meaning_ja": "インフレ、物価上昇",
-            "example_en": "Central bank policymakers took action because domestic inflation has consistently stayed above their 2% target."
+            "word": "well-being",
+            "meaning_ja": "心身の健康、幸福",
+            "example_en": "Officials demanded that the platform remove features like infinite scroll and autoplay that harm users' sleep and well-being."
           },
           {
-            "word": "target",
-            "meaning_ja": "目標、目標値",
-            "example_en": "Central bank policymakers took action because domestic inflation has consistently stayed above their 2% target."
+            "word": "neglected",
+            "meaning_ja": "怠った、放置した",
+            "example_en": "An investigation revealed that TikTok neglected to assess serious health risks for its 189 million users in the bloc."
           },
           {
-            "word": "demand",
-            "meaning_ja": "需要",
-            "example_en": "Rising global energy costs and strong worldwide demand for artificial intelligence products have pushed prices higher."
+            "word": "appeal",
+            "meaning_ja": "上訴、不服申し立て",
+            "example_en": "TikTok stated that it strongly disagrees with the ruling and intends to file an appeal in European courts."
           },
           {
-            "word": "moderate",
-            "meaning_ja": "緩やかな、適度な",
-            "example_en": "However, officials must raise rates carefully to avoid damaging Japan's moderate economic recovery."
+            "word": "periodic",
+            "meaning_ja": "定期的な、周期的な",
+            "example_en": "The company must submit a plan for required changes by late May to avoid additional periodic penalties."
           }
         ],
         "level": "B2",
-        "discussion_starter": "How do you think the Bank of Japan's rate hikes will affect consumer spending and business investments in Japan?"
+        "discussion_starter": "Do you think governments should regulate app design features like infinite scrolling to protect users?"
       },
       {
-        "title": "In combative Senate Banking Committee hearing, Lutnick defends his approach to Nvidia",
-        "link": "https://www.npr.org/2026/12/17/nx-s1-6078568/takeaways-lutnick-commerce-senate-nvidia",
+        "title": "Commerce Secretary Howard Lutnick testifies to Senate amid Nvidia scandal",
+        "link": "https://www.npr.org/2026/12/17/nx-s1-6071882/commerce-howard-lutnick-senate-hearing-nvidia",
         "source": "NPR Business",
-        "published": "Thu, 17 Dec 2026 13:25:13 -0500",
-        "headline_ja": "ラトニック米商務長官、上院公聴会でエヌビディア巡る対応を擁護",
+        "published": "Thu, 17 Dec 2026 05:00:00 -0500",
+        "headline_ja": "米商務長官、エヌビディア疑惑と対中半導体輸出規制を巡り上院で証言",
         "en_summary": [
-          "Commerce Secretary Howard Lutnick defended himself during a tense three-hour hearing before the Senate Banking Committee.",
-          "Lawmakers from both parties questioned him about advanced semiconductor chips reaching China despite export restrictions.",
-          "The hearing focused on why his department delayed adding an investigated Singapore data center firm to an official blacklist.",
-          "Lutnick pushed back aggressively against criticism, arguing that Nvidia had already blocked sales to that company.",
-          "The wider scandal involves close connections between Trump officials and tech executives, as well as chip smuggling concerns.",
-          "Lutnick also stated that he anticipates criminal indictments will soon be issued against key individuals involved in the case."
+          "Commerce Secretary Howard Lutnick faced intense questioning from senators regarding semiconductor export controls.",
+          "Lawmakers are investigating whether government oversight lapses allowed Nvidia's advanced artificial intelligence chips to enter China.",
+          "In his testimony, Lutnick defended the administration's actions and insisted that he had tightened national security rules.",
+          "The hearing follows a scandal involving Nvidia's chief executive, who admitted to a relationship with an executive tied to chip smuggling.",
+          "Nvidia is now dealing with multiple investigations and lawsuits that could hurt its overall business performance.",
+          "Meanwhile, lawmakers are preparing new bipartisan measures to further restrict exports of sensitive technology before the year ends."
         ],
-        "ja_summary": "ハワード・ラトニック米商務長官は、上院銀行委員会の公聴会に出席し、対中半導体輸出規制に関する自身の対応を擁護しました。公聴会では、先端AI半導体の中国流出を防ぐ対応が遅れたとして、超党派の議員から厳しい追及を受けました。特に、中国へのチップ不正転売疑惑があるシンガポールのデータセンター企業をブラックリストへ追加するのが遅れた理由が問われました。ラトニック氏は批判に反論し、エヌビディア側がすでに取引を停止していたと主張しました。また、密輸に関与したとされる人物らが近く起訴されるとの見通しも示しました。",
+        "ja_summary": "ハワード・ラトニック米商務長官は、半導体大手エヌビディアを巡る密輸疑惑と輸出管理の不備について上院で証言しました。議員らは、政府の監視の緩みによって最先端のAI向け半導体が中国へ不正に流出したのではないかと追及しています。ラトニック氏は自身の政策を擁護し、安全保障上の規則を強化してきたと反論しました。今回の公聴会は、エヌビディアのCEOが密輸に関与した疑いのある元幹部との関係を認めたスキャンダルを受けて開かれました。同社は現在、業績悪化につながりかねない多数の調査や訴訟に直面しています。米議会は年内に半導体輸出の規制をさらに強化する超党派法案の成立を目指しています。",
         "vocab": [
           {
-            "word": "restrictions",
-            "meaning_ja": "規制、制限",
-            "example_en": "Lawmakers from both parties questioned him about advanced semiconductor chips reaching China despite export restrictions."
+            "word": "oversight",
+            "meaning_ja": "監視、監督",
+            "example_en": "Lawmakers are investigating whether government oversight lapses allowed Nvidia's advanced artificial intelligence chips to enter China."
           },
           {
-            "word": "blacklist",
-            "meaning_ja": "ブラックリスト、取引禁止リスト",
-            "example_en": "The hearing focused on why his department delayed adding an investigated Singapore data center firm to an official blacklist."
+            "word": "lapses",
+            "meaning_ja": "過失、手抜かり、失策",
+            "example_en": "Lawmakers are investigating whether government oversight lapses allowed Nvidia's advanced artificial intelligence chips to enter China."
           },
           {
-            "word": "aggressively",
-            "meaning_ja": "強気に、攻撃的に",
-            "example_en": "Lutnick pushed back aggressively against criticism, arguing that Nvidia had already blocked sales to that company."
+            "word": "testimony",
+            "meaning_ja": "宣誓証言",
+            "example_en": "In his testimony, Lutnick defended the administration's actions and insisted that he had tightened national security rules."
           },
           {
-            "word": "smuggling",
-            "meaning_ja": "密輸",
-            "example_en": "The wider scandal involves close connections between Trump officials and tech executives, as well as chip smuggling concerns."
+            "word": "scandal",
+            "meaning_ja": "不祥事、スキャンダル",
+            "example_en": "The hearing follows a scandal involving Nvidia's chief executive, who admitted to a relationship with an executive tied to chip smuggling."
           },
           {
-            "word": "indictment",
-            "meaning_ja": "起訴、告発",
-            "example_en": "Lutnick also stated that he anticipates criminal indictments will soon be issued against key individuals involved in the case."
+            "word": "bipartisan",
+            "meaning_ja": "超党派の、二党派による",
+            "example_en": "Meanwhile, lawmakers are preparing new bipartisan measures to further restrict exports of sensitive technology before the year ends."
           }
         ],
         "level": "B2",
-        "discussion_starter": "What challenges do governments face when trying to prevent advanced technologies from being diverted to rival nations?"
+        "discussion_starter": "How should governments balance strict export controls on advanced technology with the commercial interests of tech companies?"
       }
     ],
     "lifestyle": [
       {
-        "title": "‘It’s me but not me’: can AI give good beauty advice?",
-        "link": "https://www.theguardian.com/lifeandstyle/2026/dec/19/can-ai-give-good-beauty-advice-claude-chatgpt-gemini-chatbots",
+        "title": "Romantic partners offer only modest boost to life satisfaction, study finds",
+        "link": "https://www.theguardian.com/lifeandstyle/2026/dec/20/romantic-partners-life-satisfaction-study",
         "source": "Guardian Life & Style",
-        "published": "Sat, 19 Dec 2026 12:00:38 GMT",
-        "headline_ja": "AIは的確な美容アドバイスを提供できるのか？記者が実体験を報告",
+        "published": "Sun, 20 Dec 2026 14:00:10 GMT",
+        "headline_ja": "パートナーの存在は人生の満足度をわずかに高める程度、大規模調査で判明",
         "en_summary": [
-          "A journalist tested popular artificial intelligence systems to see if they could provide useful makeover tips.",
-          "She uploaded a photo to Claude and asked how to look younger and healthier without undergoing surgery.",
-          "The experiment was inspired by social media trends where users claimed to enhance their appearance through AI suggestions.",
-          "Claude offered a blunt critique, noting that her skin looked dry, flat, and tired.",
-          "It suggested specific lifestyle adjustments, including skincare products, dietary supplements, and a new hairstyle.",
-          "The bot also recommended minor beauty procedures and clothing styles while pointing out various personal flaws."
+          "A major study of over 77,000 adults found that having a romantic partner only slightly improves life satisfaction.",
+          "Researchers analyzed personality traits, genetic data, and feedback from friends and family to evaluate happiness levels accurately.",
+          "The findings revealed that people in average relationships are often no happier than those who remain unattached.",
+          "Only individuals who are highly satisfied with their partners experience significantly greater happiness than single people.",
+          "Experts note that personal traits influence happiness far more than relationship status does.",
+          "Societal expectations often pressure people to partner up, but many singles enjoy considerable freedom and well-being."
         ],
-        "ja_summary": "記者がAIによる外見改善のアドバイスを検証するため、自身の写真をClaudeなどのAIに送り、手術なしで若く健康的に見える方法を尋ねました。この試みは、AIの助言に従って生活習慣やスキンケアを変えて劇的な変化を遂げたというSNS上の投稿に触発されたものです。Claudeは肌が乾燥して疲れて見えると率直に指摘し、ビタミン摂取やヘアスタイルの変更などの改善策を提示しました。さらに、ケミカルピーリングなどの非外科的施術や、似合う服装のスタイルについても具体的な提案を行いました。",
+        "ja_summary": "7万7000人以上を対象とした大規模な調査により、交際相手の存在が人生の満足度にもたらす好影響はわずかであることが明らかになりました。研究チームは性格特性や遺伝情報、周囲の評価などを分析し、交際関係が幸福に与える影響を検証しました。その結果、パートナーに対する満足度が極めて高い人のみが独身者より明確に高い幸福度を示し、平均的な関係にある人は独身者と大差がないことが判明しました。専門家は、人生の充実度にはパートナーの有無よりも個人の性格特性が強く影響していると指摘しています。社会的な結婚への圧力に反し、自由を謳歌する独身者も多く存在します。(297字)",
         "vocab": [
           {
-            "word": "makeover",
-            "meaning_ja": "イメチェン、大改造",
-            "example_en": "A journalist tested popular artificial intelligence systems to see if they could provide useful makeover tips."
+            "word": "satisfaction",
+            "meaning_ja": "満足（感）、充足",
+            "example_en": "A major study of over 77,000 adults found that having a romantic partner only slightly improves life satisfaction."
           },
           {
-            "word": "undergo",
-            "meaning_ja": "（手術や変化などを）受ける、経験する",
-            "example_en": "She uploaded a photo to Claude and asked how to look younger and healthier without undergoing surgery."
+            "word": "evaluate",
+            "meaning_ja": "〜を評価する、測定する",
+            "example_en": "Researchers analyzed personality traits, genetic data, and feedback from friends and family to evaluate happiness levels accurately."
           },
           {
-            "word": "enhance",
-            "meaning_ja": "高める、向上させる",
-            "example_en": "The experiment was inspired by social media trends where users claimed to enhance their appearance through AI suggestions."
+            "word": "unattached",
+            "meaning_ja": "未婚の、パートナーがいない",
+            "example_en": "The findings revealed that people in average relationships are often no happier than those who remain unattached."
           },
           {
-            "word": "blunt",
-            "meaning_ja": "率直な、遠慮のない",
-            "example_en": "Claude offered a blunt critique, noting that her skin looked dry, flat, and tired."
+            "word": "influence",
+            "meaning_ja": "〜に影響を与える",
+            "example_en": "Experts note that personal traits influence happiness far more than relationship status does."
           },
           {
-            "word": "flaw",
-            "meaning_ja": "欠点、あら",
-            "example_en": "The bot also recommended minor beauty procedures and clothing styles while pointing out various personal flaws."
+            "word": "pressure",
+            "meaning_ja": "プレッシャー、圧力（動詞としても使用可）",
+            "example_en": "Societal expectations often pressure people to partner up, but many singles enjoy considerable freedom and well-being."
           }
         ],
         "level": "B2",
-        "discussion_starter": "Would you trust advice from an AI tool regarding your personal health or fashion style, and why?"
+        "discussion_starter": "Do you agree with the finding that being in an average relationship does not make people happier than staying single?"
       },
       {
-        "title": "‘We’re having way too much fun’: the couple behind hit LaplandUK on why they won’t sell it",
-        "link": "https://www.theguardian.com/business/2026/dec/19/laplanduk-manchester-founders-interview",
+        "title": "Japan out, New Zealand in: how the best-value holiday spots are changing for Australians",
+        "link": "https://www.theguardian.com/australia-news/2026/dec/21/japan-new-zealand-europe-best-value-holidays-overseas-travel-australian-dollar",
         "source": "Guardian Life & Style",
-        "published": "Sat, 19 Dec 2026 10:00:34 GMT",
-        "headline_ja": "英クリスマス体験施設「LaplandUK」が大ヒット、買収提案を拒否し米国進出へ",
+        "published": "Sun, 20 Dec 2026 14:00:09 GMT",
+        "headline_ja": "豪州人の割安な旅行先に変化：日本が後退しニュージーランドが人気に",
         "en_summary": [
-          "A British couple who founded the immersive festive attraction LaplandUK have refused frequent offers to sell their firm.",
-          "They established the company in 2007 to provide a believable Father Christmas experience for families.",
-          "The business has expanded rapidly and now welcomes about 400,000 visitors annually across two British locations.",
-          "Operating only for several weeks each winter, the family enterprise generated roughly £56m in annual turnover.",
-          "A second site in Manchester recently doubled their ticket sales and increased turnover by £28m.",
-          "The owners plan to keep growing independently and aim to open Lapland America by 2028."
+          "A weak Australian dollar has made many international travel destinations significantly more expensive.",
+          "To identify the best-value destinations, analysts examined exchange rate fluctuations and local inflation across several countries.",
+          "Japan has become somewhat costlier for Australians because the yen recovered to a 12-month high.",
+          "Conversely, New Zealand has gained immense appeal due to a double-digit rise in the Australian dollar.",
+          "Visitor numbers to Queenstown are surging year-round as travelers seek to maximize their purchasing power.",
+          "Experts observe that while currency shifts redirect leisure tourists, other factors like visiting family remain unaffected."
         ],
-        "ja_summary": "没入型クリスマス体験施設「LaplandUK」を立ち上げた英夫妻が、頻繁に届く買収提案を断り続けています。2007年に設立された同社は、子供向けに本物らしさを追求したサンタクロースの世界を提供しています。英国内の2か所で毎年約40万人の来場者を集め、冬の数週間のみの営業ながら年間約5600万ポンドの売上高を記録しています。マンチェスターの新拠点がチケット売上を倍増させたことを受け、夫妻は独立経営を維持したまま2028年の米国進出を計画しています。",
+        "ja_summary": "豪ドル安の影響で海外旅行の費用が高騰する中、オーストラリア人にとって割安な渡航先に変化が起きています。為替レートと現地のインフレ率を分析した結果、これまで人気の高かった日本は、円相場が12カ月ぶりの高水準に戻ったことで割安感が薄れつつあります。一方で、豪ドルが対NZドルで10％以上上昇し物価も落ち着いているニュージーランドへの関心が急上昇しており、クイーンズタウンを訪れる観光客が急増しています。調査によると、約3分の1の旅行者が為替を理由に目的地を変更していますが、家族訪問や出張などの需要は為替変動の影響を受けにくいとされています。(299字)",
         "vocab": [
           {
-            "word": "immersive",
-            "meaning_ja": "没入型の",
-            "example_en": "A British couple who founded the immersive festive attraction LaplandUK have refused frequent offers to sell their firm."
+            "word": "fluctuation",
+            "meaning_ja": "変動、浮き沈み",
+            "example_en": "To identify the best-value destinations, analysts examined exchange rate fluctuations and local inflation across several countries."
           },
           {
-            "word": "attraction",
-            "meaning_ja": "呼び物、アトラクション、観光名所",
-            "example_en": "A British couple who founded the immersive festive attraction LaplandUK have refused frequent offers to sell their firm."
+            "word": "conversely",
+            "meaning_ja": "逆に、反対に",
+            "example_en": "Conversely, New Zealand has gained immense appeal due to a double-digit rise in the Australian dollar."
           },
           {
-            "word": "enterprise",
-            "meaning_ja": "企業、事業",
-            "example_en": "Operating only for several weeks each winter, the family enterprise generated roughly £56m in annual turnover."
+            "word": "appeal",
+            "meaning_ja": "魅力、訴求力",
+            "example_en": "Conversely, New Zealand has gained immense appeal due to a double-digit rise in the Australian dollar."
           },
           {
-            "word": "turnover",
-            "meaning_ja": "売上高、総売上",
-            "example_en": "Operating only for several weeks each winter, the family enterprise generated roughly £56m in annual turnover."
+            "word": "purchasing power",
+            "meaning_ja": "購買力",
+            "example_en": "Visitor numbers to Queenstown are surging year-round as travelers seek to maximize their purchasing power."
           },
           {
-            "word": "independently",
-            "meaning_ja": "独立して、単独で",
-            "example_en": "The owners plan to keep growing independently and aim to open Lapland America by 2028."
+            "word": "redirect",
+            "meaning_ja": "〜の進路を変える、仕向ける",
+            "example_en": "Experts observe that while currency shifts redirect leisure tourists, other factors like visiting family remain unaffected."
           }
         ],
         "level": "B2",
-        "discussion_starter": "What are the advantages and risks of keeping a rapidly expanding seasonal business entirely family-owned?"
+        "discussion_starter": "How much do exchange rates and local prices influence your choice of overseas travel destinations?"
       }
     ],
     "culture": [
       {
-        "title": "Grand Theft Auto for the girls: why women are flocking to GTA VI",
-        "link": "https://www.theguardian.com/games/2026/dec/18/grand-theft-auto-for-the-girls-why-women-are-flocking-to-gta-vi",
-        "source": "Guardian Culture",
-        "published": "Fri, 18 Dec 2026 10:00:03 GMT",
-        "headline_ja": "『GTA VI』初の女性主人公ルシアが女性プレイヤーを惹きつける",
+        "title": "'Dunesday' helps smash US box office record with $465m weekend",
+        "link": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Entertainment & Arts",
+        "published": "Sun, 20 Dec 2026 20:05:13 GMT",
+        "headline_ja": "『アベンジャーズ』最新作と『デューン』完結編が北米興行収入の歴史的記録を更新",
         "en_summary": [
-          "Grand Theft Auto VI is attracting many female gamers thanks to its first female protagonist, Lucia.",
-          "A diverse range of players, including entire families, are enjoying playing as the criminal duo Jason and Lucia.",
-          "Representation matters to many fans, particularly Latina and mixed-race players who feel connected to Lucia.",
-          "Communities like the r/GirlsGTA subreddit have grown rapidly, attracting more than half a million members.",
-          "Some online critics have complained that the game is too modern or politically correct.",
-          "Even so, the title continues to achieve strong commercial success and spark meaningful family discussions."
+          "The North American box office achieved a huge milestone as two major blockbuster movies premiered on the same weekend.",
+          "Avengers: Doomsday and Dune: Part Three generated a combined $443 million in the US and Canada.",
+          "The double release, nicknamed Dunesday, broke the previous domestic weekend sales record.",
+          "Globally, the two films earned nearly $1.2 billion, giving the movie industry a massive boost.",
+          "However, Avengers: Doomsday faced heavy criticism from reviewers for its crowded cast and weak storyline.",
+          "Despite mixed reviews, the strong attendance signals a broad recovery for movie theaters after years of decline."
         ],
-        "ja_summary": "『グランド・セフト・オートVI』が発売され、シリーズ初の女性主人公ルシアの登場により、多くの女性プレイヤーを獲得しています。ルシアとジェイソンのコンビを操作する本作は、特にラテン系や人種的多様性を持つ家族などから強い共感を集めています。オンライン上の女性コミュニティ「r/GirlsGTA」は50万人以上のメンバーを抱える規模に成長しました。一部のネットユーザーからは批判的な声も上がっていますが、作品は批評的にも商業的にも大ヒットを記録しています。また、親子の間で人間関係や社会的テーマを話し合うきっかけにもなっています。",
+        "ja_summary": "北米の映画興行界において、『アベンジャーズ：ドゥームズデイ』と『デューン 砂の惑星 PART3』の同時公開が大きな話題を呼び、週末の興行収入が過去最高となる4億6500万ドルに達しました。ファンから「デューンズデイ」と呼ばれるこの2作だけで合計4億4300万ドルを売り上げ、世界興収も12億ドル近くに達しています。一方で、『ドゥームズデイ』は登場人物が多すぎると批評家から厳しく批判され、レビュー評価は低迷しています。それでもパンデミック以降落ち込んでいた映画館の動員数は順調に回復しており、北米興収は2019年以来となる100億ドル突破を見込んでいます。",
         "vocab": [
           {
-            "word": "protagonist",
-            "meaning_ja": "主人公",
-            "example_en": "Grand Theft Auto VI is attracting many female gamers thanks to its first female protagonist, Lucia."
+            "word": "combined",
+            "meaning_ja": "合算の、合わせた",
+            "example_en": "Avengers: Doomsday and Dune: Part Three generated a combined $443 million in the US and Canada."
           },
           {
-            "word": "diverse",
-            "meaning_ja": "多様な",
-            "example_en": "A diverse range of players, including entire families, are enjoying playing as the criminal duo Jason and Lucia."
+            "word": "domestic",
+            "meaning_ja": "国内の",
+            "example_en": "The double release, nicknamed Dunesday, broke the previous domestic weekend sales record."
           },
           {
-            "word": "representation",
-            "meaning_ja": "（メディアにおけるマイノリティなどの）描写、表象",
-            "example_en": "Representation matters to many fans, particularly Latina and mixed-race players who feel connected to Lucia."
+            "word": "record",
+            "meaning_ja": "記録、最高記録",
+            "example_en": "The double release, nicknamed Dunesday, broke the previous domestic weekend sales record."
           },
           {
-            "word": "critic",
-            "meaning_ja": "批判者、批評家",
-            "example_en": "Some online critics have complained that the game is too modern or politically correct."
+            "word": "criticism",
+            "meaning_ja": "批判、非難",
+            "example_en": "However, Avengers: Doomsday faced heavy criticism from reviewers for its crowded cast and weak storyline."
           },
           {
-            "word": "spark",
-            "meaning_ja": "引き起こす、きっかけとなる",
-            "example_en": "Even so, the title continues to achieve strong commercial success and spark meaningful family discussions."
+            "word": "recovery",
+            "meaning_ja": "回復、復調",
+            "example_en": "Despite mixed reviews, the strong attendance signals a broad recovery for movie theaters after years of decline."
           }
         ],
         "level": "B2",
-        "discussion_starter": "Do you think having diverse main characters in video games encourages new audiences to start playing?"
+        "discussion_starter": "Do you think negative critical reviews affect your decision to watch a movie in theaters, or do you prefer to judge it yourself?"
       },
       {
-        "title": "Dune distributor apologises for costume designer's comments after China premiere cancelled",
-        "link": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+        "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
+        "link": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
         "source": "BBC Entertainment & Arts",
-        "published": "Sat, 19 Dec 2026 12:37:58 GMT",
-        "headline_ja": "『デューン3』衣装デザイナーの発言で中国プレミア中止、配給元が謝罪",
+        "published": "Sat, 19 Dec 2026 00:33:50 GMT",
+        "headline_ja": "リアーナが自宅への銃撃事件を証言、容疑者はAIを活用して襲撃を計画か",
         "en_summary": [
-          "The Chinese premiere of Dune: Part Three was abruptly cancelled in Beijing.",
-          "This decision occurred after the film's costume designer mentioned that an outfit was inspired by the Dalai Lama.",
-          "China considers the exiled Tibetan leader a separatist and strictly enforces red lines regarding him.",
-          "The local distributor, Legendary East, issued a formal apology and emphasized its respect for Chinese regulations.",
-          "Cinemas across major Chinese cities subsequently cancelled advance screenings and issued ticket refunds.",
-          "Studios face intense pressure to protect their business in China's highly lucrative film market."
+          "Singer Rihanna recently testified about a frightening shooting incident at her Beverly Hills home.",
+          "She described crawling across the floor to protect herself while gunfire struck her trailer.",
+          "The suspect, a Florida woman, allegedly fired 20 rounds at the property with a semiautomatic rifle.",
+          "Authorities revealed that the woman used an AI chatbot while planning the alleged attack.",
+          "Although the chatbot declined to share the singer's home address, the suspect still found the residence.",
+          "Fortunately, no one was injured during the assault, and the suspect now faces attempted murder charges."
         ],
-        "ja_summary": "映画『デューン：パート3』の北京プレミアが急きょ中止となりました。衣装デザイナーがティモシー・シャラメの衣装について、中国政府が分離主義者とみなすダライ・ラマ14世から着想を得たとインタビューで語ったことが原因とみられます。中国配給を担当するレジェンダリー・イーストは、デザイナー個人の見解であると釈明し、中国の法令や観客感情を尊重するとして公式に謝罪しました。北京や上海などの映画館では先行上映が中止され、返金対応が行われています。莫大な中国市場へのアクセスを維持するため、映画各社は神経を尖らせています。",
+        "ja_summary": "人気歌手のリアーナが、ビバリーヒルズの自宅敷地内で発生した銃撃事件について大陪審で証言しました。トレーラーハウスの中にいたリアーナは、銃弾が突き抜ける中で床を這い、家にいる子供たちの安全を心配しながら極度の恐怖を味わったと明かしました。フロリダ州出身の容疑者の女は自動小銃で20発を発砲したとされ、殺人未遂などの罪で起訴されています。捜査当局によると、容疑者はChatGPTを利用して住所や用品の情報を調べていたとのことです。幸いにも怪我人はおらず、容疑者は無罪を主張しています。",
         "vocab": [
           {
-            "word": "abruptly",
-            "meaning_ja": "突然に、不意に",
-            "example_en": "The Chinese premiere of Dune: Part Three was abruptly cancelled in Beijing."
+            "word": "testified",
+            "meaning_ja": "証言した",
+            "example_en": "Singer Rihanna recently testified about a frightening shooting incident at her Beverly Hills home."
           },
           {
-            "word": "exiled",
-            "meaning_ja": "亡命した、追放された",
-            "example_en": "China considers the exiled Tibetan leader a separatist and strictly enforces red lines regarding him."
+            "word": "suspect",
+            "meaning_ja": "容疑者",
+            "example_en": "The suspect, a Florida woman, allegedly fired 20 rounds at the property with a semiautomatic rifle."
           },
           {
-            "word": "regulations",
-            "meaning_ja": "規制、法令",
-            "example_en": "The local distributor, Legendary East, issued a formal apology and emphasized its respect for Chinese regulations."
+            "word": "alleged",
+            "meaning_ja": "疑惑のある、～とされる",
+            "example_en": "The suspect, a Florida woman, allegedly fired 20 rounds at the property with a semiautomatic rifle."
           },
           {
-            "word": "subsequently",
-            "meaning_ja": "その後、結果として",
-            "example_en": "Cinemas across major Chinese cities subsequently cancelled advance screenings and issued ticket refunds."
+            "word": "declined",
+            "meaning_ja": "断った、拒否した",
+            "example_en": "Although the chatbot declined to share the singer's home address, the suspect still found the residence."
           },
           {
-            "word": "lucrative",
-            "meaning_ja": "利益の大きい、儲かる",
-            "example_en": "Studios face intense pressure to protect their business in China's highly lucrative film market."
+            "word": "injured",
+            "meaning_ja": "負傷した",
+            "example_en": "Fortunately, no one was injured during the assault, and the suspect now faces attempted murder charges."
           }
         ],
         "level": "B2",
-        "discussion_starter": "How should global entertainment companies balance artistic freedom with the strict political demands of overseas markets?"
+        "discussion_starter": "How do you think AI developers should balance user privacy and safety risks when handling sensitive search requests?"
       }
     ]
   }
