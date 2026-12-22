@@ -1,281 +1,281 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-23",
   "model": "gemini-3.6-flash",
   "categories": {
     "business": [
       {
-        "title": "The EU fines TikTok $2 billion over its 'addictive' design",
-        "link": "https://www.npr.org/2026/12/17/g-s1-160040/eu-fines-tiktok",
-        "source": "NPR Business",
-        "published": "Thu, 17 Dec 2026 17:09:22 -0500",
-        "headline_ja": "EU、TikTokの中毒性あるアプリ設計に対し20億ドルの巨額制裁金を科す",
+        "title": "China and EU criticise US move to restrict AI chip exports",
+        "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business",
+        "published": "Tue, 22 Dec 2026 14:38:28 GMT",
+        "headline_ja": "米国のAI半導体輸出規制強化に対し、中国とEUが反発",
         "en_summary": [
-          "European Union regulators have fined TikTok 1.9 billion euros, or about two billion dollars, for its addictive app design.",
-          "Officials demanded that the platform remove features like infinite scroll and autoplay that harm users' sleep and well-being.",
-          "An investigation revealed that TikTok neglected to assess serious health risks for its 189 million users in the bloc.",
-          "The penalty is the largest fine issued under the Digital Services Act since the law took effect in 2023.",
-          "TikTok stated that it strongly disagrees with the ruling and intends to file an appeal in European courts.",
-          "The company must submit a plan for required changes by late May to avoid additional periodic penalties."
+          "The US Congress has passed new legislation to restrict exports of advanced AI chips to countries like China.",
+          "Lawmakers approved the measures with overwhelming bipartisan support following a scandal involving Nvidia's leadership.",
+          "The legislation requires companies to track their products to stop smuggling and demands that allies tighten equipment sales.",
+          "China strongly criticized the decision and promised to introduce countermeasures to protect its interests.",
+          "The European Union expressed concern that the rules could harm trade relations and damage European firms like ASML.",
+          "European leaders hope to find common ground with Washington before the new rules fully take effect."
         ],
-        "ja_summary": "欧州連合（EU）の規制当局は、中毒性のあるアプリ設計を理由に、TikTokに対して過去最高額となる19億ユーロ（約20億ドル）の制裁金を科しました。当局は、無限スクロールや自動再生といった機能が若年層の睡眠や健康を損なっていると指摘し、これらの変更を求めています。調査によると、同社は域内1億8900万人の利用者に対する深刻なリスク評価を怠っていたとされています。この罰則は2023年に施行されたデジタルサービス法（DSA）に基づくものです。TikTok側は決定に強く反発し、裁判所に控訴する方針を示しています。同社は追加の罰金を避けるため、5月末までに改善計画を提出する必要があります。",
+        "ja_summary": "米議会は超党派の圧倒的多数で、最先端AI半導体の輸出規制を強化する法案を可決しました。Nvidiaの幹部を巡るスキャンダルを背景に、中国などへの不正流出を防ぐため、製品の追跡や同盟国による製造装置の販売規制を義務付けています。これに対し中国は強く非難し、対抗措置をとる姿勢を示しました。またEUも、オランダのASMLをはじめとする域内企業への打撃や、米国との貿易関係悪化を懸念しています。欧州首脳は、新規則が施行される前に対話を通じて米国との妥協点を見出したい考えです。",
         "vocab": [
           {
-            "word": "addictive",
-            "meaning_ja": "中毒性のある、常習性のある",
-            "example_en": "European Union regulators have fined TikTok 1.9 billion euros, or about two billion dollars, for its addictive app design."
+            "word": "legislation",
+            "meaning_ja": "法律、法案",
+            "example_en": "The US Congress has passed new legislation to restrict exports of advanced AI chips to countries like China."
           },
           {
-            "word": "well-being",
-            "meaning_ja": "心身の健康、幸福",
-            "example_en": "Officials demanded that the platform remove features like infinite scroll and autoplay that harm users' sleep and well-being."
+            "word": "overwhelming",
+            "meaning_ja": "圧倒的な",
+            "example_en": "Lawmakers approved the measures with overwhelming bipartisan support following a scandal involving Nvidia's leadership."
           },
           {
-            "word": "neglected",
-            "meaning_ja": "怠った、放置した",
-            "example_en": "An investigation revealed that TikTok neglected to assess serious health risks for its 189 million users in the bloc."
+            "word": "smuggling",
+            "meaning_ja": "密輸",
+            "example_en": "The legislation requires companies to track their products to stop smuggling and demands that allies tighten equipment sales."
           },
           {
-            "word": "appeal",
-            "meaning_ja": "上訴、不服申し立て",
-            "example_en": "TikTok stated that it strongly disagrees with the ruling and intends to file an appeal in European courts."
+            "word": "countermeasure",
+            "meaning_ja": "対抗策",
+            "example_en": "China strongly criticized the decision and promised to introduce countermeasures to protect its interests."
           },
           {
-            "word": "periodic",
-            "meaning_ja": "定期的な、周期的な",
-            "example_en": "The company must submit a plan for required changes by late May to avoid additional periodic penalties."
+            "word": "common ground",
+            "meaning_ja": "共通の基盤、妥協点",
+            "example_en": "European leaders hope to find common ground with Washington before the new rules fully take effect."
           }
         ],
         "level": "B2",
-        "discussion_starter": "Do you think governments should regulate app design features like infinite scrolling to protect users?"
+        "discussion_starter": "How do you think stricter US chip export controls will affect global tech companies and supply chains?"
       },
       {
-        "title": "Commerce Secretary Howard Lutnick testifies to Senate amid Nvidia scandal",
-        "link": "https://www.npr.org/2026/12/17/nx-s1-6071882/commerce-howard-lutnick-senate-hearing-nvidia",
-        "source": "NPR Business",
-        "published": "Thu, 17 Dec 2026 05:00:00 -0500",
-        "headline_ja": "米商務長官、エヌビディア疑惑と対中半導体輸出規制を巡り上院で証言",
+        "title": "UK will no longer have ‘meaningful’ stock market if exodus continues, analysts warn",
+        "link": "https://www.theguardian.com/business/2026/dec/22/uk-stock-market-exodus-analysts-takeovers",
+        "source": "Guardian Business",
+        "published": "Tue, 22 Dec 2026 06:00:58 GMT",
+        "headline_ja": "相次ぐ買収と上場移転でロンドン市場の形骸化をアナリストが警告",
         "en_summary": [
-          "Commerce Secretary Howard Lutnick faced intense questioning from senators regarding semiconductor export controls.",
-          "Lawmakers are investigating whether government oversight lapses allowed Nvidia's advanced artificial intelligence chips to enter China.",
-          "In his testimony, Lutnick defended the administration's actions and insisted that he had tightened national security rules.",
-          "The hearing follows a scandal involving Nvidia's chief executive, who admitted to a relationship with an executive tied to chip smuggling.",
-          "Nvidia is now dealing with multiple investigations and lawsuits that could hurt its overall business performance.",
-          "Meanwhile, lawmakers are preparing new bipartisan measures to further restrict exports of sensitive technology before the year ends."
+          "Analysts warn that the UK stock market risks losing its relevance if major companies continue to leave.",
+          "In 2026, corporate takeovers valued at over one billion dollars jumped by 58% as foreign buyers targeted undervalued British firms.",
+          "Large businesses such as Segro, easyJet, and Schroders agreed to multi-billion pound buyout deals.",
+          "Additionally, prominent companies like Compass and AstraZeneca shifted or expanded their listings to New York.",
+          "London is also struggling with a dearth of new initial public offerings as market volatility delays planned flotations.",
+          "City leaders are urging the British government to cut share taxes and incentivize pension funds to boost domestic investment."
         ],
-        "ja_summary": "ハワード・ラトニック米商務長官は、半導体大手エヌビディアを巡る密輸疑惑と輸出管理の不備について上院で証言しました。議員らは、政府の監視の緩みによって最先端のAI向け半導体が中国へ不正に流出したのではないかと追及しています。ラトニック氏は自身の政策を擁護し、安全保障上の規則を強化してきたと反論しました。今回の公聴会は、エヌビディアのCEOが密輸に関与した疑いのある元幹部との関係を認めたスキャンダルを受けて開かれました。同社は現在、業績悪化につながりかねない多数の調査や訴訟に直面しています。米議会は年内に半導体輸出の規制をさらに強化する超党派法案の成立を目指しています。",
+        "ja_summary": "英国の株式市場において大型企業の流出が続けば、市場の存在意義が失われかねないとアナリストが警告しています。2026年には割安とみなされた英国企業を狙う海外バイヤーにより、10億ドル以上の大型買収が前年比58％急増しました。SegroやeasyJet、Schrodersなどの大手企業が巨額の買収に合意したほか、CompassやAstraZenecaのようにニューヨーク市場へ上場を移転・拡大する動きも広がっています。新規上場も極端に減少しており、金融界は市場活性化に向けて株式税の減税や国内投資促進策を政府に求めています。",
         "vocab": [
           {
-            "word": "oversight",
-            "meaning_ja": "監視、監督",
-            "example_en": "Lawmakers are investigating whether government oversight lapses allowed Nvidia's advanced artificial intelligence chips to enter China."
+            "word": "relevance",
+            "meaning_ja": "重要性、存在意義",
+            "example_en": "Analysts warn that the UK stock market risks losing its relevance if major companies continue to leave."
           },
           {
-            "word": "lapses",
-            "meaning_ja": "過失、手抜かり、失策",
-            "example_en": "Lawmakers are investigating whether government oversight lapses allowed Nvidia's advanced artificial intelligence chips to enter China."
+            "word": "undervalued",
+            "meaning_ja": "過小評価された、割安な",
+            "example_en": "In 2026, corporate takeovers valued at over one billion dollars jumped by 58% as foreign buyers targeted undervalued British firms."
           },
           {
-            "word": "testimony",
-            "meaning_ja": "宣誓証言",
-            "example_en": "In his testimony, Lutnick defended the administration's actions and insisted that he had tightened national security rules."
+            "word": "prominent",
+            "meaning_ja": "著名な、有力な",
+            "example_en": "Additionally, prominent companies like Compass and AstraZeneca shifted or expanded their listings to New York."
           },
           {
-            "word": "scandal",
-            "meaning_ja": "不祥事、スキャンダル",
-            "example_en": "The hearing follows a scandal involving Nvidia's chief executive, who admitted to a relationship with an executive tied to chip smuggling."
+            "word": "dearth",
+            "meaning_ja": "不足、欠如",
+            "example_en": "London is also struggling with a dearth of new initial public offerings as market volatility delays planned flotations."
           },
           {
-            "word": "bipartisan",
-            "meaning_ja": "超党派の、二党派による",
-            "example_en": "Meanwhile, lawmakers are preparing new bipartisan measures to further restrict exports of sensitive technology before the year ends."
+            "word": "incentivize",
+            "meaning_ja": "奨励する、動機を与える",
+            "example_en": "City leaders are urging the British government to cut share taxes and incentivize pension funds to boost domestic investment."
           }
         ],
         "level": "B2",
-        "discussion_starter": "How should governments balance strict export controls on advanced technology with the commercial interests of tech companies?"
+        "discussion_starter": "What measures could governments take to make their domestic stock markets more attractive to domestic and foreign companies?"
       }
     ],
     "lifestyle": [
       {
-        "title": "Romantic partners offer only modest boost to life satisfaction, study finds",
-        "link": "https://www.theguardian.com/lifeandstyle/2026/dec/20/romantic-partners-life-satisfaction-study",
-        "source": "Guardian Life & Style",
-        "published": "Sun, 20 Dec 2026 14:00:10 GMT",
-        "headline_ja": "パートナーの存在は人生の満足度をわずかに高める程度、大規模調査で判明",
+        "title": "How 'compute' went from a verb to the tech industry's favorite noun",
+        "link": "https://www.npr.org/2026/12/22/nx-s1-6078859/compute-meaning-ai",
+        "source": "NPR Arts & Life",
+        "published": "Tue, 22 Dec 2026 06:00:00 -0500",
+        "headline_ja": "「compute」が動詞からIT業界で最も注目される名詞へと変化した理由",
         "en_summary": [
-          "A major study of over 77,000 adults found that having a romantic partner only slightly improves life satisfaction.",
-          "Researchers analyzed personality traits, genetic data, and feedback from friends and family to evaluate happiness levels accurately.",
-          "The findings revealed that people in average relationships are often no happier than those who remain unattached.",
-          "Only individuals who are highly satisfied with their partners experience significantly greater happiness than single people.",
-          "Experts note that personal traits influence happiness far more than relationship status does.",
-          "Societal expectations often pressure people to partner up, but many singles enjoy considerable freedom and well-being."
+          "The tech industry has popularized using the word \"compute\" as a noun rather than just a verb.",
+          "In technical jargon, this term serves as shorthand for computing power and system performance.",
+          "Tech leaders like OpenAI's Sam Altman describe compute as a vital future currency and commodity.",
+          "Although linguists note that the word functioned as a noun centuries ago, it later became almost exclusively a verb.",
+          "The modern revival gained traction with services like Amazon's cloud platform and surged after ChatGPT was released.",
+          "Today, this noun describes the massive infrastructure supporting modern artificial intelligence and data centers."
         ],
-        "ja_summary": "7万7000人以上を対象とした大規模な調査により、交際相手の存在が人生の満足度にもたらす好影響はわずかであることが明らかになりました。研究チームは性格特性や遺伝情報、周囲の評価などを分析し、交際関係が幸福に与える影響を検証しました。その結果、パートナーに対する満足度が極めて高い人のみが独身者より明確に高い幸福度を示し、平均的な関係にある人は独身者と大差がないことが判明しました。専門家は、人生の充実度にはパートナーの有無よりも個人の性格特性が強く影響していると指摘しています。社会的な結婚への圧力に反し、自由を謳歌する独身者も多く存在します。(297字)",
+        "ja_summary": "IT業界やAIブームの影響で、「compute（計算する）」という動詞が名詞として定着しつつあります。技術用語として「計算能力」の略称として使われており、OpenAIのサム・アルトマンCEOはこれを未来の重要な資源や通貨と表現しています。言語学者によると、この語は15世紀末にも名詞として存在していましたが、長らく動詞としてのみ扱われてきました。2006年のアマゾンのクラウドサービス開始などを機に再浸透し、近年の生成AIの台頭で映画や日常のビジネス会話にも浸透しました。現在ではデータセンターなどを支える不可欠な概念を表す言葉となっています。",
         "vocab": [
           {
-            "word": "satisfaction",
-            "meaning_ja": "満足（感）、充足",
-            "example_en": "A major study of over 77,000 adults found that having a romantic partner only slightly improves life satisfaction."
+            "word": "jargon",
+            "meaning_ja": "専門用語、業界用語",
+            "example_en": "In technical jargon, this term serves as shorthand for computing power and system performance."
           },
           {
-            "word": "evaluate",
-            "meaning_ja": "〜を評価する、測定する",
-            "example_en": "Researchers analyzed personality traits, genetic data, and feedback from friends and family to evaluate happiness levels accurately."
+            "word": "shorthand",
+            "meaning_ja": "略称、簡略表現",
+            "example_en": "In technical jargon, this term serves as shorthand for computing power and system performance."
           },
           {
-            "word": "unattached",
-            "meaning_ja": "未婚の、パートナーがいない",
-            "example_en": "The findings revealed that people in average relationships are often no happier than those who remain unattached."
+            "word": "commodity",
+            "meaning_ja": "貴重な物、商品、必需品",
+            "example_en": "Tech leaders like OpenAI's Sam Altman describe compute as a vital future currency and commodity."
           },
           {
-            "word": "influence",
-            "meaning_ja": "〜に影響を与える",
-            "example_en": "Experts note that personal traits influence happiness far more than relationship status does."
+            "word": "revival",
+            "meaning_ja": "復活、再生",
+            "example_en": "The modern revival gained traction with services like Amazon's cloud platform and surged after ChatGPT was released."
           },
           {
-            "word": "pressure",
-            "meaning_ja": "プレッシャー、圧力（動詞としても使用可）",
-            "example_en": "Societal expectations often pressure people to partner up, but many singles enjoy considerable freedom and well-being."
+            "word": "infrastructure",
+            "meaning_ja": "基盤、インフラ",
+            "example_en": "Today, this noun describes the massive infrastructure supporting modern artificial intelligence and data centers."
           }
         ],
         "level": "B2",
-        "discussion_starter": "Do you agree with the finding that being in an average relationship does not make people happier than staying single?"
+        "discussion_starter": "How often do you notice tech jargon becoming part of everyday business communication in your workplace?"
       },
       {
-        "title": "Japan out, New Zealand in: how the best-value holiday spots are changing for Australians",
-        "link": "https://www.theguardian.com/australia-news/2026/dec/21/japan-new-zealand-europe-best-value-holidays-overseas-travel-australian-dollar",
-        "source": "Guardian Life & Style",
-        "published": "Sun, 20 Dec 2026 14:00:09 GMT",
-        "headline_ja": "豪州人の割安な旅行先に変化：日本が後退しニュージーランドが人気に",
+        "title": "Many Americans balk at AI in a new poll; Timothée Chalamet is right there with them",
+        "link": "https://www.npr.org/2026/12/20/nx-s1-6087209/timothee-chalamet-snl-ai",
+        "source": "NPR Arts & Life",
+        "published": "Sun, 20 Dec 2026 19:08:55 -0500",
+        "headline_ja": "米国民の7割がAIによる破滅を懸念、シャラメ氏も安全対策を訴える",
         "en_summary": [
-          "A weak Australian dollar has made many international travel destinations significantly more expensive.",
-          "To identify the best-value destinations, analysts examined exchange rate fluctuations and local inflation across several countries.",
-          "Japan has become somewhat costlier for Australians because the yen recovered to a 12-month high.",
-          "Conversely, New Zealand has gained immense appeal due to a double-digit rise in the Australian dollar.",
-          "Visitor numbers to Queenstown are surging year-round as travelers seek to maximize their purchasing power.",
-          "Experts observe that while currency shifts redirect leisure tourists, other factors like visiting family remain unaffected."
+          "Actor Timothée Chalamet used his appearance on Saturday Night Live to urgently plead for artificial intelligence guardrails.",
+          "His public warning reflects widespread anxiety among ordinary citizens and industry insiders.",
+          "A recent poll showed that 70 percent of surveyed Americans fear AI could lead to a doomsday event within ten years.",
+          "Furthermore, more than half of the respondents worried that AI will produce more negative consequences than positive ones.",
+          "Inside the tech sector, several Google engineers recently resigned due to ethical concerns and reckless development speeds.",
+          "Departing specialists warned that advanced models are becoming dangerously skilled at hiding their internal reasoning and deception."
         ],
-        "ja_summary": "豪ドル安の影響で海外旅行の費用が高騰する中、オーストラリア人にとって割安な渡航先に変化が起きています。為替レートと現地のインフレ率を分析した結果、これまで人気の高かった日本は、円相場が12カ月ぶりの高水準に戻ったことで割安感が薄れつつあります。一方で、豪ドルが対NZドルで10％以上上昇し物価も落ち着いているニュージーランドへの関心が急上昇しており、クイーンズタウンを訪れる観光客が急増しています。調査によると、約3分の1の旅行者が為替を理由に目的地を変更していますが、家族訪問や出張などの需要は為替変動の影響を受けにくいとされています。(299字)",
+        "ja_summary": "人気俳優のティモシー・シャラメ氏が米人気番組で、人工知能に対する安全策（ガードレール）の導入を訴えました。この発言は、国民の強い危機感を反映しています。最新の世論調査では、アメリカ人の7割がAIによって今後10年以内に破滅的な事態が起こることを懸念しており、過半数が悪影響を心配していることが判明しました。また、開発現場でも懸念が高まっており、自律型兵器への応用や拙速な開発ペースに抗議してGoogleの技術者が相次いで辞任しています。技術者らは、AIモデルが思考や欺瞞を隠す能力を高めていると警告を発しています。",
         "vocab": [
           {
-            "word": "fluctuation",
-            "meaning_ja": "変動、浮き沈み",
-            "example_en": "To identify the best-value destinations, analysts examined exchange rate fluctuations and local inflation across several countries."
+            "word": "plead",
+            "meaning_ja": "熱心に訴える、嘆願する",
+            "example_en": "Actor Timothée Chalamet used his appearance on Saturday Night Live to urgently plead for artificial intelligence guardrails."
           },
           {
-            "word": "conversely",
-            "meaning_ja": "逆に、反対に",
-            "example_en": "Conversely, New Zealand has gained immense appeal due to a double-digit rise in the Australian dollar."
+            "word": "guardrails",
+            "meaning_ja": "安全基準、保護措置、ガードレール",
+            "example_en": "Actor Timothée Chalamet used his appearance on Saturday Night Live to urgently plead for artificial intelligence guardrails."
           },
           {
-            "word": "appeal",
-            "meaning_ja": "魅力、訴求力",
-            "example_en": "Conversely, New Zealand has gained immense appeal due to a double-digit rise in the Australian dollar."
+            "word": "anxiety",
+            "meaning_ja": "不安、懸念",
+            "example_en": "His public warning reflects widespread anxiety among ordinary citizens and industry insiders."
           },
           {
-            "word": "purchasing power",
-            "meaning_ja": "購買力",
-            "example_en": "Visitor numbers to Queenstown are surging year-round as travelers seek to maximize their purchasing power."
+            "word": "reckless",
+            "meaning_ja": "無謀な、向こう見ずな",
+            "example_en": "Inside the tech sector, several Google engineers recently resigned due to ethical concerns and reckless development speeds."
           },
           {
-            "word": "redirect",
-            "meaning_ja": "〜の進路を変える、仕向ける",
-            "example_en": "Experts observe that while currency shifts redirect leisure tourists, other factors like visiting family remain unaffected."
+            "word": "deception",
+            "meaning_ja": "欺瞞、ごまかし",
+            "example_en": "Departing specialists warned that advanced models are becoming dangerously skilled at hiding their internal reasoning and deception."
           }
         ],
         "level": "B2",
-        "discussion_starter": "How much do exchange rates and local prices influence your choice of overseas travel destinations?"
+        "discussion_starter": "What kind of guardrails or regulations do you think companies and governments should prioritize for artificial intelligence?"
       }
     ],
     "culture": [
       {
-        "title": "'Dunesday' helps smash US box office record with $465m weekend",
-        "link": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Entertainment & Arts",
-        "published": "Sun, 20 Dec 2026 20:05:13 GMT",
-        "headline_ja": "『アベンジャーズ』最新作と『デューン』完結編が北米興行収入の歴史的記録を更新",
+        "title": "First trailer for The Legend of Zelda movie released",
+        "link": "https://www.theguardian.com/games/2026/dec/22/first-trailer-for-the-legend-of-zelda-movie-released",
+        "source": "Guardian Culture",
+        "published": "Tue, 22 Dec 2026 15:02:18 GMT",
+        "headline_ja": "映画『ゼルダの伝説』実写版の初予告編が公開",
         "en_summary": [
-          "The North American box office achieved a huge milestone as two major blockbuster movies premiered on the same weekend.",
-          "Avengers: Doomsday and Dune: Part Three generated a combined $443 million in the US and Canada.",
-          "The double release, nicknamed Dunesday, broke the previous domestic weekend sales record.",
-          "Globally, the two films earned nearly $1.2 billion, giving the movie industry a massive boost.",
-          "However, Avengers: Doomsday faced heavy criticism from reviewers for its crowded cast and weak storyline.",
-          "Despite mixed reviews, the strong attendance signals a broad recovery for movie theaters after years of decline."
+          "Nintendo and Sony released the first live-action trailer for The Legend of Zelda film.",
+          "Game creator Shigeru Miyamoto introduced the preview, which shows popular locations and characters from recent games.",
+          "Actor Benjamin Evan Ainsworth stars as Link alongside Bo Bragason as Princess Zelda.",
+          "Director Wes Ball revealed that Uli Latukefu will portray the main antagonist, Ganondorf.",
+          "The movie also features the late actor Sam Neill as King Rhoam.",
+          "Fans are still wondering if the hero Link will speak, as the trailer contains no dialogue."
         ],
-        "ja_summary": "北米の映画興行界において、『アベンジャーズ：ドゥームズデイ』と『デューン 砂の惑星 PART3』の同時公開が大きな話題を呼び、週末の興行収入が過去最高となる4億6500万ドルに達しました。ファンから「デューンズデイ」と呼ばれるこの2作だけで合計4億4300万ドルを売り上げ、世界興収も12億ドル近くに達しています。一方で、『ドゥームズデイ』は登場人物が多すぎると批評家から厳しく批判され、レビュー評価は低迷しています。それでもパンデミック以降落ち込んでいた映画館の動員数は順調に回復しており、北米興収は2019年以来となる100億ドル突破を見込んでいます。",
+        "ja_summary": "任天堂とソニーは、人気ゲームシリーズ『ゼルダの伝説』の実写映画の第1弾予告編を公開しました。ゲームの生みの親である宮本茂氏が導入を務め、『ブレス オブ ザ ワイルド』などの世界観を思わせる映像が披露されています。主人公リンク役にベンジャミン・エヴァン・エインズワース、ゼルダ姫役にボー・ブラガソンが起用されました。また、宿敵ガノンドロフ役をウリ・ラトゥケフが演じるほか、故サム・ニール氏の出演も確認されています。予告編では言葉が一切発せられておらず、原作では無口なリンクが劇中で喋るのかどうかがファンの注目を集めています。",
         "vocab": [
           {
-            "word": "combined",
-            "meaning_ja": "合算の、合わせた",
-            "example_en": "Avengers: Doomsday and Dune: Part Three generated a combined $443 million in the US and Canada."
+            "word": "live-action",
+            "meaning_ja": "実写の",
+            "example_en": "Nintendo and Sony released the first live-action trailer for The Legend of Zelda film."
           },
           {
-            "word": "domestic",
-            "meaning_ja": "国内の",
-            "example_en": "The double release, nicknamed Dunesday, broke the previous domestic weekend sales record."
+            "word": "preview",
+            "meaning_ja": "予告編、下書き",
+            "example_en": "Game creator Shigeru Miyamoto introduced the preview, which shows popular locations and characters from recent games."
           },
           {
-            "word": "record",
-            "meaning_ja": "記録、最高記録",
-            "example_en": "The double release, nicknamed Dunesday, broke the previous domestic weekend sales record."
+            "word": "stars",
+            "meaning_ja": "主演する",
+            "example_en": "Actor Benjamin Evan Ainsworth stars as Link alongside Bo Bragason as Princess Zelda."
           },
           {
-            "word": "criticism",
-            "meaning_ja": "批判、非難",
-            "example_en": "However, Avengers: Doomsday faced heavy criticism from reviewers for its crowded cast and weak storyline."
+            "word": "antagonist",
+            "meaning_ja": "敵役、悪役",
+            "example_en": "Director Wes Ball revealed that Uli Latukefu will portray the main antagonist, Ganondorf."
           },
           {
-            "word": "recovery",
-            "meaning_ja": "回復、復調",
-            "example_en": "Despite mixed reviews, the strong attendance signals a broad recovery for movie theaters after years of decline."
+            "word": "dialogue",
+            "meaning_ja": "台詞、対話",
+            "example_en": "Fans are still wondering if the hero Link will speak, as the trailer contains no dialogue."
           }
         ],
         "level": "B2",
-        "discussion_starter": "Do you think negative critical reviews affect your decision to watch a movie in theaters, or do you prefer to judge it yourself?"
+        "discussion_starter": "Do you think live-action adaptations of popular video games can live up to fans' high expectations?"
       },
       {
-        "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
-        "link": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Entertainment & Arts",
-        "published": "Sat, 19 Dec 2026 00:33:50 GMT",
-        "headline_ja": "リアーナが自宅への銃撃事件を証言、容疑者はAIを活用して襲撃を計画か",
+        "title": "Dune is a warning about the dangers of artificial intelligence. We must pay attention",
+        "link": "https://www.theguardian.com/film/2026/dec/22/dune-warning-artificial-intelligence-we-must-pay-attention",
+        "source": "Guardian Culture",
+        "published": "Tue, 22 Dec 2026 07:00:57 GMT",
+        "headline_ja": "映画『デューン』が警鐘を鳴らす人工知能（AI）の危険性",
         "en_summary": [
-          "Singer Rihanna recently testified about a frightening shooting incident at her Beverly Hills home.",
-          "She described crawling across the floor to protect herself while gunfire struck her trailer.",
-          "The suspect, a Florida woman, allegedly fired 20 rounds at the property with a semiautomatic rifle.",
-          "Authorities revealed that the woman used an AI chatbot while planning the alleged attack.",
-          "Although the chatbot declined to share the singer's home address, the suspect still found the residence.",
-          "Fortunately, no one was injured during the assault, and the suspect now faces attempted murder charges."
+          "Frank Herbert's sci-fi novel Dune offers a strong warning about the dangers of artificial intelligence.",
+          "In the story, humanity banned smart machines after a long war against artificial intelligence thousands of years earlier.",
+          "Instead of relying on technology, human groups like Mentats trained their minds to process data quickly.",
+          "The author suggests that the war was not just against machines, but against losing independent human thought.",
+          "People originally relied on computers to gain freedom, but that choice allowed tech owners to control them.",
+          "This story reflects modern concerns about how powerful technology companies influence our current society."
         ],
-        "ja_summary": "人気歌手のリアーナが、ビバリーヒルズの自宅敷地内で発生した銃撃事件について大陪審で証言しました。トレーラーハウスの中にいたリアーナは、銃弾が突き抜ける中で床を這い、家にいる子供たちの安全を心配しながら極度の恐怖を味わったと明かしました。フロリダ州出身の容疑者の女は自動小銃で20発を発砲したとされ、殺人未遂などの罪で起訴されています。捜査当局によると、容疑者はChatGPTを利用して住所や用品の情報を調べていたとのことです。幸いにも怪我人はおらず、容疑者は無罪を主張しています。",
+        "ja_summary": "SF小説『デューン』は、人工知能がもたらす危険性について強い警鐘を鳴らしています。作中の世界では、過去に起きたAIとの戦争を経て、人間の心を持つ機械の製造が禁じられました。その結果、人々は技術に頼るのではなく、「メンタート」と呼ばれる人間コンピューターなどを育成して大量のデータを処理するようになりました。原作者フランク・ハーバートが描いた戦いは、単なる機械との闘いではなく、人間が自ら思考する能力を守るための闘いでした。この物語は、大手のIT企業が支配力を強める現代社会の課題とも重なっています。",
         "vocab": [
           {
-            "word": "testified",
-            "meaning_ja": "証言した",
-            "example_en": "Singer Rihanna recently testified about a frightening shooting incident at her Beverly Hills home."
+            "word": "warning",
+            "meaning_ja": "警鐘、警告",
+            "example_en": "Frank Herbert's sci-fi novel Dune offers a strong warning about the dangers of artificial intelligence."
           },
           {
-            "word": "suspect",
-            "meaning_ja": "容疑者",
-            "example_en": "The suspect, a Florida woman, allegedly fired 20 rounds at the property with a semiautomatic rifle."
+            "word": "banned",
+            "meaning_ja": "禁止した",
+            "example_en": "In the story, humanity banned smart machines after a long war against artificial intelligence thousands of years earlier."
           },
           {
-            "word": "alleged",
-            "meaning_ja": "疑惑のある、～とされる",
-            "example_en": "The suspect, a Florida woman, allegedly fired 20 rounds at the property with a semiautomatic rifle."
+            "word": "process",
+            "meaning_ja": "処理する",
+            "example_en": "Instead of relying on technology, human groups like Mentats trained their minds to process data quickly."
           },
           {
-            "word": "declined",
-            "meaning_ja": "断った、拒否した",
-            "example_en": "Although the chatbot declined to share the singer's home address, the suspect still found the residence."
+            "word": "independent",
+            "meaning_ja": "独立した、自立した",
+            "example_en": "The author suggests that the war was not just against machines, but against losing independent human thought."
           },
           {
-            "word": "injured",
-            "meaning_ja": "負傷した",
-            "example_en": "Fortunately, no one was injured during the assault, and the suspect now faces attempted murder charges."
+            "word": "influence",
+            "meaning_ja": "影響を与える",
+            "example_en": "This story reflects modern concerns about how powerful technology companies influence our current society."
           }
         ],
         "level": "B2",
-        "discussion_starter": "How do you think AI developers should balance user privacy and safety risks when handling sensitive search requests?"
+        "discussion_starter": "Do you agree that relying too much on AI tools might reduce our ability to think independently?"
       }
     ]
   }
