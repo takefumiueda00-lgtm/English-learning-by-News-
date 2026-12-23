@@ -1,281 +1,281 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "model": "gemini-3.6-flash",
   "categories": {
     "business": [
       {
-        "title": "China and EU criticise US move to restrict AI chip exports",
-        "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Business",
-        "published": "Tue, 22 Dec 2026 14:38:28 GMT",
-        "headline_ja": "米国のAI半導体輸出規制強化に対し、中国とEUが反発",
+        "title": "Struggling Americans turn to 'buy now, pay later' loans for groceries",
+        "link": "https://www.npr.org/2026/12/21/nx-s1-6085148/buy-now-pay-later-loans-groceries",
+        "source": "NPR Business",
+        "published": "Mon, 21 Dec 2026 05:00:00 -0500",
+        "headline_ja": "アメリカで生活苦から食料品を「後払い」ローンで支払う人が増加",
         "en_summary": [
-          "The US Congress has passed new legislation to restrict exports of advanced AI chips to countries like China.",
-          "Lawmakers approved the measures with overwhelming bipartisan support following a scandal involving Nvidia's leadership.",
-          "The legislation requires companies to track their products to stop smuggling and demands that allies tighten equipment sales.",
-          "China strongly criticized the decision and promised to introduce countermeasures to protect its interests.",
-          "The European Union expressed concern that the rules could harm trade relations and damage European firms like ASML.",
-          "European leaders hope to find common ground with Washington before the new rules fully take effect."
+          "High food prices are forcing some Americans to use \"buy now, pay later\" services for everyday groceries.",
+          "This payment method allows consumers to pay for their shopping in smaller installments over time.",
+          "While these short-term loans became popular for major purchases, grocers are increasingly offering them to shoppers.",
+          "According to a LendingTree survey, 29% of respondents have used such loans to purchase food.",
+          "Financial experts warn that using loans for daily essentials indicates growing financial strain on households.",
+          "Although carefully managed loans can help budgets, experts consider this trend a red flag for future credit risks."
         ],
-        "ja_summary": "米議会は超党派の圧倒的多数で、最先端AI半導体の輸出規制を強化する法案を可決しました。Nvidiaの幹部を巡るスキャンダルを背景に、中国などへの不正流出を防ぐため、製品の追跡や同盟国による製造装置の販売規制を義務付けています。これに対し中国は強く非難し、対抗措置をとる姿勢を示しました。またEUも、オランダのASMLをはじめとする域内企業への打撃や、米国との貿易関係悪化を懸念しています。欧州首脳は、新規則が施行される前に対話を通じて米国との妥協点を見出したい考えです。",
+        "ja_summary": "食品価格の高騰が続くなか、日用品や食料品の支払いに「後払い（BNPL）」ローンを利用する消費者がアメリカで増えています。このサービスは代金を複数回の分割払いにできるもので、元々は高額商品の購入時に人気を集めていました。調査会社LendingTreeの意識調査によると、回答者の29%が食料品の購入にこのローンを利用したと答えており、割合は2年で2倍以上に増加しています。食料品店での取り扱い拡大も利用を後押ししています。しかし、金融専門家は日用品への依存が家計の強い圧迫を示していると指摘し、将来の信用リスクになり得る危険信号だと警告しています。",
         "vocab": [
           {
-            "word": "legislation",
-            "meaning_ja": "法律、法案",
-            "example_en": "The US Congress has passed new legislation to restrict exports of advanced AI chips to countries like China."
+            "word": "installments",
+            "meaning_ja": "分割払い",
+            "example_en": "This payment method allows consumers to pay for their shopping in smaller installments over time."
           },
           {
-            "word": "overwhelming",
-            "meaning_ja": "圧倒的な",
-            "example_en": "Lawmakers approved the measures with overwhelming bipartisan support following a scandal involving Nvidia's leadership."
+            "word": "popular",
+            "meaning_ja": "人気がある、普及している",
+            "example_en": "While these short-term loans became popular for major purchases, grocers are increasingly offering them to shoppers."
           },
           {
-            "word": "smuggling",
-            "meaning_ja": "密輸",
-            "example_en": "The legislation requires companies to track their products to stop smuggling and demands that allies tighten equipment sales."
+            "word": "respondents",
+            "meaning_ja": "回答者",
+            "example_en": "According to a LendingTree survey, 29% of respondents have used such loans to purchase food."
           },
           {
-            "word": "countermeasure",
-            "meaning_ja": "対抗策",
-            "example_en": "China strongly criticized the decision and promised to introduce countermeasures to protect its interests."
+            "word": "essentials",
+            "meaning_ja": "必需品",
+            "example_en": "Financial experts warn that using loans for daily essentials indicates growing financial strain on households."
           },
           {
-            "word": "common ground",
-            "meaning_ja": "共通の基盤、妥協点",
-            "example_en": "European leaders hope to find common ground with Washington before the new rules fully take effect."
+            "word": "strain",
+            "meaning_ja": "負担、緊張、重圧",
+            "example_en": "Financial experts warn that using loans for daily essentials indicates growing financial strain on households."
           }
         ],
         "level": "B2",
-        "discussion_starter": "How do you think stricter US chip export controls will affect global tech companies and supply chains?"
+        "discussion_starter": "Do you think using buy-now-pay-later services for daily groceries is a practical budget strategy or a dangerous financial habit?"
       },
       {
-        "title": "UK will no longer have ‘meaningful’ stock market if exodus continues, analysts warn",
-        "link": "https://www.theguardian.com/business/2026/dec/22/uk-stock-market-exodus-analysts-takeovers",
+        "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
+        "link": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
         "source": "Guardian Business",
-        "published": "Tue, 22 Dec 2026 06:00:58 GMT",
-        "headline_ja": "相次ぐ買収と上場移転でロンドン市場の形骸化をアナリストが警告",
+        "published": "Wed, 23 Dec 2026 17:14:53 GMT",
+        "headline_ja": "中国が米国のAIチップ規制に対抗しレアアースの輸出禁止を検討か",
         "en_summary": [
-          "Analysts warn that the UK stock market risks losing its relevance if major companies continue to leave.",
-          "In 2026, corporate takeovers valued at over one billion dollars jumped by 58% as foreign buyers targeted undervalued British firms.",
-          "Large businesses such as Segro, easyJet, and Schroders agreed to multi-billion pound buyout deals.",
-          "Additionally, prominent companies like Compass and AstraZeneca shifted or expanded their listings to New York.",
-          "London is also struggling with a dearth of new initial public offerings as market volatility delays planned flotations.",
-          "City leaders are urging the British government to cut share taxes and incentivize pension funds to boost domestic investment."
+          "China is reportedly considering new restrictions or an outright ban on rare earth exports to retaliate against US AI chip curbs.",
+          "The proposed measures could extend to foreign chipmaking equipment that contains Chinese rare materials.",
+          "Rare earth metals are critical for high-tech industries, including defense, electronics, and renewable energy.",
+          "Because China dominates global rare earth production and refining, these policies could disrupt global semiconductor supply chains.",
+          "Meanwhile, recent US legislation pressures key allies like Japan and the Netherlands to restrict chip equipment sales to China.",
+          "Industry experts warn that foreign manufacturers now face severe risks of punishment from both superpowers."
         ],
-        "ja_summary": "英国の株式市場において大型企業の流出が続けば、市場の存在意義が失われかねないとアナリストが警告しています。2026年には割安とみなされた英国企業を狙う海外バイヤーにより、10億ドル以上の大型買収が前年比58％急増しました。SegroやeasyJet、Schrodersなどの大手企業が巨額の買収に合意したほか、CompassやAstraZenecaのようにニューヨーク市場へ上場を移転・拡大する動きも広がっています。新規上場も極端に減少しており、金融界は市場活性化に向けて株式税の減税や国内投資促進策を政府に求めています。",
+        "ja_summary": "中国は、アメリカによる最先端AIチップ規制に対抗し、レアアース（希土類）の新たな輸出規制や全面禁止を検討していると報じられています。この規制案は、中国産レアアースを含む外国製の半導体製造装置にまで拡大される可能性があります。レアアースは防衛、電子機器、再生可能エネルギーなどのハイテク産業に不可欠であり、中国が世界供給の大部分を支配しています。一方で、米議会は日本やオランダなどの同盟国に対し、対中規制の強化を迫る法案を可決しました。専門家は、外国の製造装置メーカーが両大国からのペナルティのリスクに直面し、板挟み状態にあると警告しています。",
         "vocab": [
           {
-            "word": "relevance",
-            "meaning_ja": "重要性、存在意義",
-            "example_en": "Analysts warn that the UK stock market risks losing its relevance if major companies continue to leave."
+            "word": "retaliate",
+            "meaning_ja": "報復する、対抗措置をとる",
+            "example_en": "China is reportedly considering new restrictions or an outright ban on rare earth exports to retaliate against US AI chip curbs."
           },
           {
-            "word": "undervalued",
-            "meaning_ja": "過小評価された、割安な",
-            "example_en": "In 2026, corporate takeovers valued at over one billion dollars jumped by 58% as foreign buyers targeted undervalued British firms."
+            "word": "extend",
+            "meaning_ja": "（範囲などを）広げる、及ぶ",
+            "example_en": "The proposed measures could extend to foreign chipmaking equipment that contains Chinese rare materials."
           },
           {
-            "word": "prominent",
-            "meaning_ja": "著名な、有力な",
-            "example_en": "Additionally, prominent companies like Compass and AstraZeneca shifted or expanded their listings to New York."
+            "word": "critical",
+            "meaning_ja": "きわめて重要な、不可欠な",
+            "example_en": "Rare earth metals are critical for high-tech industries, including defense, electronics, and renewable energy."
           },
           {
-            "word": "dearth",
-            "meaning_ja": "不足、欠如",
-            "example_en": "London is also struggling with a dearth of new initial public offerings as market volatility delays planned flotations."
+            "word": "disrupt",
+            "meaning_ja": "混乱させる、中断させる",
+            "example_en": "Because China dominates global rare earth production and refining, these policies could disrupt global semiconductor supply chains."
           },
           {
-            "word": "incentivize",
-            "meaning_ja": "奨励する、動機を与える",
-            "example_en": "City leaders are urging the British government to cut share taxes and incentivize pension funds to boost domestic investment."
+            "word": "superpowers",
+            "meaning_ja": "大国、超大国",
+            "example_en": "Industry experts warn that foreign manufacturers now face severe risks of punishment from both superpowers."
           }
         ],
-        "level": "B2",
-        "discussion_starter": "What measures could governments take to make their domestic stock markets more attractive to domestic and foreign companies?"
+        "level": "C1",
+        "discussion_starter": "How should global semiconductor companies navigate the increasing conflict between US technology restrictions and Chinese mineral controls?"
       }
     ],
     "lifestyle": [
       {
-        "title": "How 'compute' went from a verb to the tech industry's favorite noun",
-        "link": "https://www.npr.org/2026/12/22/nx-s1-6078859/compute-meaning-ai",
-        "source": "NPR Arts & Life",
-        "published": "Tue, 22 Dec 2026 06:00:00 -0500",
-        "headline_ja": "「compute」が動詞からIT業界で最も注目される名詞へと変化した理由",
+        "title": "Are herbal teas actually good for you? Experts weigh in",
+        "link": "https://www.theguardian.com/wellness/2026/dec/22/herbal-tea-healthy",
+        "source": "Guardian Life & Style",
+        "published": "Tue, 22 Dec 2026 17:00:08 GMT",
+        "headline_ja": "ハーブティーは本当に健康に良いのか？ 専門家の見解",
         "en_summary": [
-          "The tech industry has popularized using the word \"compute\" as a noun rather than just a verb.",
-          "In technical jargon, this term serves as shorthand for computing power and system performance.",
-          "Tech leaders like OpenAI's Sam Altman describe compute as a vital future currency and commodity.",
-          "Although linguists note that the word functioned as a noun centuries ago, it later became almost exclusively a verb.",
-          "The modern revival gained traction with services like Amazon's cloud platform and surged after ChatGPT was released.",
-          "Today, this noun describes the massive infrastructure supporting modern artificial intelligence and data centers."
+          "Steeping herbs in hot water is an ancient tradition that remains popular today.",
+          "Experts note that herbal teas contain bioactive compounds with beneficial antioxidant properties.",
+          "These substances can help keep cells in an anti-inflammatory state to support healthy aging.",
+          "However, excessive consumption of certain teas may lead to negative side effects or interact with medication.",
+          "Because simple plants cannot be patented, there is little financial incentive to fund clinical trials.",
+          "Therefore, experts recommend limiting daily intake to three cups and consulting a doctor."
         ],
-        "ja_summary": "IT業界やAIブームの影響で、「compute（計算する）」という動詞が名詞として定着しつつあります。技術用語として「計算能力」の略称として使われており、OpenAIのサム・アルトマンCEOはこれを未来の重要な資源や通貨と表現しています。言語学者によると、この語は15世紀末にも名詞として存在していましたが、長らく動詞としてのみ扱われてきました。2006年のアマゾンのクラウドサービス開始などを機に再浸透し、近年の生成AIの台頭で映画や日常のビジネス会話にも浸透しました。現在ではデータセンターなどを支える不可欠な概念を表す言葉となっています。",
+        "ja_summary": "ハーブを熱湯で抽出するハーブティーは古代からの習慣であり、現代でも親しまれています。専門家によると、ハーブには抗酸化作用を持つ生物活性化合物が含まれており、細胞を抗炎症状態に保つことで健康的な加齢を支援します。一方で、カンゾウなどの一部のハーブを過剰に摂取すると、高血圧や薬との相互作用といった健康上の問題を引き起こす恐れがあります。また、天然のハーブは特許を取得できないため臨床試験の資金援助が得られにくく、科学的データはまだ限られています。そのため専門家は、摂取量を1日3杯程度に留め、必要に応じて医師に相談することを勧めています。",
         "vocab": [
           {
-            "word": "jargon",
-            "meaning_ja": "専門用語、業界用語",
-            "example_en": "In technical jargon, this term serves as shorthand for computing power and system performance."
+            "word": "ancient",
+            "meaning_ja": "古代の、昔からの",
+            "example_en": "Steeping herbs in hot water is an ancient tradition that remains popular today."
           },
           {
-            "word": "shorthand",
-            "meaning_ja": "略称、簡略表現",
-            "example_en": "In technical jargon, this term serves as shorthand for computing power and system performance."
+            "word": "bioactive",
+            "meaning_ja": "生物活性の",
+            "example_en": "Experts note that herbal teas contain bioactive compounds with beneficial antioxidant properties."
           },
           {
-            "word": "commodity",
-            "meaning_ja": "貴重な物、商品、必需品",
-            "example_en": "Tech leaders like OpenAI's Sam Altman describe compute as a vital future currency and commodity."
+            "word": "anti-inflammatory",
+            "meaning_ja": "抗炎症の",
+            "example_en": "These substances can help keep cells in an anti-inflammatory state to support healthy aging."
           },
           {
-            "word": "revival",
-            "meaning_ja": "復活、再生",
-            "example_en": "The modern revival gained traction with services like Amazon's cloud platform and surged after ChatGPT was released."
+            "word": "excessive",
+            "meaning_ja": "過剰な、行き過ぎた",
+            "example_en": "However, excessive consumption of certain teas may lead to negative side effects or interact with medication."
           },
           {
-            "word": "infrastructure",
-            "meaning_ja": "基盤、インフラ",
-            "example_en": "Today, this noun describes the massive infrastructure supporting modern artificial intelligence and data centers."
+            "word": "incentive",
+            "meaning_ja": "動機、インセンティブ、報奨",
+            "example_en": "Because simple plants cannot be patented, there is little financial incentive to fund clinical trials."
           }
         ],
         "level": "B2",
-        "discussion_starter": "How often do you notice tech jargon becoming part of everyday business communication in your workplace?"
+        "discussion_starter": "Do you regularly drink herbal tea, and do you think traditional health remedies are as trustworthy as modern medicines?"
       },
       {
-        "title": "Many Americans balk at AI in a new poll; Timothée Chalamet is right there with them",
-        "link": "https://www.npr.org/2026/12/20/nx-s1-6087209/timothee-chalamet-snl-ai",
+        "title": "Women are becoming grandmothers later. What that means for families",
+        "link": "https://www.npr.org/2026/12/23/nx-s1-6060467/women-grandmothers-older-families-childcare",
         "source": "NPR Arts & Life",
-        "published": "Sun, 20 Dec 2026 19:08:55 -0500",
-        "headline_ja": "米国民の7割がAIによる破滅を懸念、シャラメ氏も安全対策を訴える",
+        "published": "Wed, 23 Dec 2026 05:00:00 -0500",
+        "headline_ja": "初孫を迎える女性の高齢化：アメリカの家族構造への影響",
         "en_summary": [
-          "Actor Timothée Chalamet used his appearance on Saturday Night Live to urgently plead for artificial intelligence guardrails.",
-          "His public warning reflects widespread anxiety among ordinary citizens and industry insiders.",
-          "A recent poll showed that 70 percent of surveyed Americans fear AI could lead to a doomsday event within ten years.",
-          "Furthermore, more than half of the respondents worried that AI will produce more negative consequences than positive ones.",
-          "Inside the tech sector, several Google engineers recently resigned due to ethical concerns and reckless development speeds.",
-          "Departing specialists warned that advanced models are becoming dangerously skilled at hiding their internal reasoning and deception."
+          "The average age of first-time grandmothers in the United States has risen significantly since 1960.",
+          "Researchers found that the median age shifted from about 44 to roughly 58 years old.",
+          "This trend is largely driven by expanded access to birth control and women pursuing higher education.",
+          "As a result, older grandparents have fewer years of strong physical mobility to assist with childcare.",
+          "They also have less time to pass on family history and traditions to older grandchildren.",
+          "Although people live longer today, life expectancy increases do not fully make up for this delay."
         ],
-        "ja_summary": "人気俳優のティモシー・シャラメ氏が米人気番組で、人工知能に対する安全策（ガードレール）の導入を訴えました。この発言は、国民の強い危機感を反映しています。最新の世論調査では、アメリカ人の7割がAIによって今後10年以内に破滅的な事態が起こることを懸念しており、過半数が悪影響を心配していることが判明しました。また、開発現場でも懸念が高まっており、自律型兵器への応用や拙速な開発ペースに抗議してGoogleの技術者が相次いで辞任しています。技術者らは、AIモデルが思考や欺瞞を隠す能力を高めていると警告を発しています。",
+        "ja_summary": "米国において、初めて孫を持つ女性の年齢が急速に上がっています。研究によると、初孫を迎える中央値の年齢は1960年の約44歳から現在の約58歳へと上昇しました。この変化は避妊へのアクセス拡大や女性の高等教育・キャリア追求が主な要因です。その結果、祖父母が体力的に活発な状態で育児を手伝う期間が短くなっています。また、孫が成長して会話を記憶できるようになる頃には、家族の歴史や文化を伝える時間が限られてしまいます。平均寿命が延びてはいるものの、出産年齢の高齢化を完全に補うことはできていません。",
         "vocab": [
           {
-            "word": "plead",
-            "meaning_ja": "熱心に訴える、嘆願する",
-            "example_en": "Actor Timothée Chalamet used his appearance on Saturday Night Live to urgently plead for artificial intelligence guardrails."
+            "word": "significantly",
+            "meaning_ja": "著しく、大幅に",
+            "example_en": "The average age of first-time grandmothers in the United States has risen significantly since 1960."
           },
           {
-            "word": "guardrails",
-            "meaning_ja": "安全基準、保護措置、ガードレール",
-            "example_en": "Actor Timothée Chalamet used his appearance on Saturday Night Live to urgently plead for artificial intelligence guardrails."
+            "word": "median",
+            "meaning_ja": "中央値の",
+            "example_en": "Researchers found that the median age shifted from about 44 to roughly 58 years old."
           },
           {
-            "word": "anxiety",
-            "meaning_ja": "不安、懸念",
-            "example_en": "His public warning reflects widespread anxiety among ordinary citizens and industry insiders."
+            "word": "trend",
+            "meaning_ja": "傾向、トレンド",
+            "example_en": "This trend is largely driven by expanded access to birth control and women pursuing higher education."
           },
           {
-            "word": "reckless",
-            "meaning_ja": "無謀な、向こう見ずな",
-            "example_en": "Inside the tech sector, several Google engineers recently resigned due to ethical concerns and reckless development speeds."
+            "word": "mobility",
+            "meaning_ja": "運動能力、可動性",
+            "example_en": "As a result, older grandparents have fewer years of strong physical mobility to assist with childcare."
           },
           {
-            "word": "deception",
-            "meaning_ja": "欺瞞、ごまかし",
-            "example_en": "Departing specialists warned that advanced models are becoming dangerously skilled at hiding their internal reasoning and deception."
+            "word": "expectancy",
+            "meaning_ja": "期待（life expectancyで平均寿命）",
+            "example_en": "Although people live longer today, life expectancy increases do not fully make up for this delay."
           }
         ],
         "level": "B2",
-        "discussion_starter": "What kind of guardrails or regulations do you think companies and governments should prioritize for artificial intelligence?"
+        "discussion_starter": "In your country, how involved are grandparents in daily childcare, and do you see similar trends of people becoming grandparents later in life?"
       }
     ],
     "culture": [
       {
-        "title": "First trailer for The Legend of Zelda movie released",
-        "link": "https://www.theguardian.com/games/2026/dec/22/first-trailer-for-the-legend-of-zelda-movie-released",
+        "title": "Clint Eastwood, colossus of American cinema over eight decades, dies aged 96",
+        "link": "https://www.theguardian.com/film/2026/dec/23/clint-eastwood-dies-actor-director-dead-aged-96",
         "source": "Guardian Culture",
-        "published": "Tue, 22 Dec 2026 15:02:18 GMT",
-        "headline_ja": "映画『ゼルダの伝説』実写版の初予告編が公開",
+        "published": "Wed, 23 Dec 2026 02:07:09 GMT",
+        "headline_ja": "米映画界の巨匠クリント・イーストウッド氏が96歳で死去",
         "en_summary": [
-          "Nintendo and Sony released the first live-action trailer for The Legend of Zelda film.",
-          "Game creator Shigeru Miyamoto introduced the preview, which shows popular locations and characters from recent games.",
-          "Actor Benjamin Evan Ainsworth stars as Link alongside Bo Bragason as Princess Zelda.",
-          "Director Wes Ball revealed that Uli Latukefu will portray the main antagonist, Ganondorf.",
-          "The movie also features the late actor Sam Neill as King Rhoam.",
-          "Fans are still wondering if the hero Link will speak, as the trailer contains no dialogue."
+          "Clint Eastwood, a legendary Hollywood actor and director, has passed away at the age of 96.",
+          "A family spokesperson confirmed that he died at his ranch in Carmel, California.",
+          "His long career spanned over eight decades, beginning with the television western series Rawhide.",
+          "He achieved international fame through Italian western films and the popular Dirty Harry cop movie series.",
+          "Eastwood later became an acclaimed director, winning Oscars for Unforgiven and Million Dollar Baby.",
+          "Tributes poured in from around the world to honor his monumental contributions to American cinema."
         ],
-        "ja_summary": "任天堂とソニーは、人気ゲームシリーズ『ゼルダの伝説』の実写映画の第1弾予告編を公開しました。ゲームの生みの親である宮本茂氏が導入を務め、『ブレス オブ ザ ワイルド』などの世界観を思わせる映像が披露されています。主人公リンク役にベンジャミン・エヴァン・エインズワース、ゼルダ姫役にボー・ブラガソンが起用されました。また、宿敵ガノンドロフ役をウリ・ラトゥケフが演じるほか、故サム・ニール氏の出演も確認されています。予告編では言葉が一切発せられておらず、原作では無口なリンクが劇中で喋るのかどうかがファンの注目を集めています。",
+        "ja_summary": "米映画界の巨匠クリント・イーストウッド氏がカリフォルニア州カーメルの自宅牧場で96歳で死去した。同氏の広報担当者が発表した。彼のキャリアは8世紀以上に及び、TV西部劇『ローハイド』で頭角を現した。その後、イタリア製西部劇や『ダーティハリー』シリーズで国際的な大スターとなった。さらに監督としても高い評価を受け、『許されざる者』と『ミリオンダラー・ベイビー』でアカデミー賞を受賞した。映画界に巨大な足跡を残した同氏に対し、世界中から追悼が寄せられている。",
         "vocab": [
           {
-            "word": "live-action",
-            "meaning_ja": "実写の",
-            "example_en": "Nintendo and Sony released the first live-action trailer for The Legend of Zelda film."
+            "word": "passed away",
+            "meaning_ja": "亡くなった、他界した",
+            "example_en": "Clint Eastwood, a legendary Hollywood actor and director, has passed away at the age of 96."
           },
           {
-            "word": "preview",
-            "meaning_ja": "予告編、下書き",
-            "example_en": "Game creator Shigeru Miyamoto introduced the preview, which shows popular locations and characters from recent games."
+            "word": "spokesperson",
+            "meaning_ja": "広報担当者、代弁者",
+            "example_en": "A family spokesperson confirmed that he died at his ranch in Carmel, California."
           },
           {
-            "word": "stars",
-            "meaning_ja": "主演する",
-            "example_en": "Actor Benjamin Evan Ainsworth stars as Link alongside Bo Bragason as Princess Zelda."
+            "word": "spanned",
+            "meaning_ja": "（期間などが）〜に及んだ",
+            "example_en": "His long career spanned over eight decades, beginning with the television western series Rawhide."
           },
           {
-            "word": "antagonist",
-            "meaning_ja": "敵役、悪役",
-            "example_en": "Director Wes Ball revealed that Uli Latukefu will portray the main antagonist, Ganondorf."
+            "word": "achieved",
+            "meaning_ja": "獲得した、成し遂げた",
+            "example_en": "He achieved international fame through Italian western films and the popular Dirty Harry cop movie series."
           },
           {
-            "word": "dialogue",
-            "meaning_ja": "台詞、対話",
-            "example_en": "Fans are still wondering if the hero Link will speak, as the trailer contains no dialogue."
+            "word": "acclaimed",
+            "meaning_ja": "絶賛された、高い評価を受けた",
+            "example_en": "Eastwood later became an acclaimed director, winning Oscars for Unforgiven and Million Dollar Baby."
           }
         ],
         "level": "B2",
-        "discussion_starter": "Do you think live-action adaptations of popular video games can live up to fans' high expectations?"
+        "discussion_starter": "Which Clint Eastwood movie or role do you think had the biggest impact on modern cinema?"
       },
       {
-        "title": "Dune is a warning about the dangers of artificial intelligence. We must pay attention",
-        "link": "https://www.theguardian.com/film/2026/dec/22/dune-warning-artificial-intelligence-we-must-pay-attention",
+        "title": "‘He certainly doesn’t fit the tech bro description’: who is the real Sam Altman?",
+        "link": "https://www.theguardian.com/film/2026/dec/23/sam-altman-artificial-movie",
         "source": "Guardian Culture",
-        "published": "Tue, 22 Dec 2026 07:00:57 GMT",
-        "headline_ja": "映画『デューン』が警鐘を鳴らす人工知能（AI）の危険性",
+        "published": "Wed, 23 Dec 2026 10:00:29 GMT",
+        "headline_ja": "OpenAI創業者サム・アルトマン氏の半生を描く伝記映画が公開へ",
         "en_summary": [
-          "Frank Herbert's sci-fi novel Dune offers a strong warning about the dangers of artificial intelligence.",
-          "In the story, humanity banned smart machines after a long war against artificial intelligence thousands of years earlier.",
-          "Instead of relying on technology, human groups like Mentats trained their minds to process data quickly.",
-          "The author suggests that the war was not just against machines, but against losing independent human thought.",
-          "People originally relied on computers to gain freedom, but that choice allowed tech owners to control them.",
-          "This story reflects modern concerns about how powerful technology companies influence our current society."
+          "A new biopic titled Artificial tells the story of OpenAI founder Sam Altman.",
+          "Actor Andrew Garfield plays the role of Altman in the movie directed by Luca Guadagnino.",
+          "The film highlights how Altman was briefly fired and rehired during a boardroom coup in 2023.",
+          "Experts describe Altman as a calm and understated leader rather than a typical loud tech figure.",
+          "After dropping out of Stanford, he gained valuable credibility as a skilled networker in Silicon Valley.",
+          "He eventually co-founded OpenAI in 2015, helping spark the global artificial intelligence movement."
         ],
-        "ja_summary": "SF小説『デューン』は、人工知能がもたらす危険性について強い警鐘を鳴らしています。作中の世界では、過去に起きたAIとの戦争を経て、人間の心を持つ機械の製造が禁じられました。その結果、人々は技術に頼るのではなく、「メンタート」と呼ばれる人間コンピューターなどを育成して大量のデータを処理するようになりました。原作者フランク・ハーバートが描いた戦いは、単なる機械との闘いではなく、人間が自ら思考する能力を守るための闘いでした。この物語は、大手のIT企業が支配力を強める現代社会の課題とも重なっています。",
+        "ja_summary": "OpenAIの創業者サム・アルトマン氏の半生を描く伝記映画『Artificial』が公開される。アンドリュー・ガーフィールドが主演を務め、ルカ・グァダニーノが監督を担当する。映画では、2023年の取締役会によるクーデターで同氏が解任・再任された騒動などが描かれる。専門家はアルトマン氏を、派手なIT起業家とは異なる静かで控えめなリーダーと評する。スタンフォード大学中退後、彼は卓越した人脈形成力でシリコンバレーでの信頼を築き、2015年にOpenAIを設立した。",
         "vocab": [
           {
-            "word": "warning",
-            "meaning_ja": "警鐘、警告",
-            "example_en": "Frank Herbert's sci-fi novel Dune offers a strong warning about the dangers of artificial intelligence."
+            "word": "biopic",
+            "meaning_ja": "伝記映画",
+            "example_en": "A new biopic titled Artificial tells the story of OpenAI founder Sam Altman."
           },
           {
-            "word": "banned",
-            "meaning_ja": "禁止した",
-            "example_en": "In the story, humanity banned smart machines after a long war against artificial intelligence thousands of years earlier."
+            "word": "highlights",
+            "meaning_ja": "〜を強調する、見どころとして描く",
+            "example_en": "The film highlights how Altman was briefly fired and rehired during a boardroom coup in 2023."
           },
           {
-            "word": "process",
-            "meaning_ja": "処理する",
-            "example_en": "Instead of relying on technology, human groups like Mentats trained their minds to process data quickly."
+            "word": "understated",
+            "meaning_ja": "控えめな、主張しすぎない",
+            "example_en": "Experts describe Altman as a calm and understated leader rather than a typical loud tech figure."
           },
           {
-            "word": "independent",
-            "meaning_ja": "独立した、自立した",
-            "example_en": "The author suggests that the war was not just against machines, but against losing independent human thought."
+            "word": "credibility",
+            "meaning_ja": "信用、信頼性",
+            "example_en": "After dropping out of Stanford, he gained valuable credibility as a skilled networker in Silicon Valley."
           },
           {
-            "word": "influence",
-            "meaning_ja": "影響を与える",
-            "example_en": "This story reflects modern concerns about how powerful technology companies influence our current society."
+            "word": "co-founded",
+            "meaning_ja": "共同で設立した",
+            "example_en": "He eventually co-founded OpenAI in 2015, helping spark the global artificial intelligence movement."
           }
         ],
         "level": "B2",
-        "discussion_starter": "Do you agree that relying too much on AI tools might reduce our ability to think independently?"
+        "discussion_starter": "Do you think tech leaders like Sam Altman should be subject to more public oversight as AI technology advances?"
       }
     ]
   }
