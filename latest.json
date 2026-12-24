@@ -1,281 +1,279 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "model": "gemini-3.6-flash",
   "categories": {
     "business": [
       {
-        "title": "Struggling Americans turn to 'buy now, pay later' loans for groceries",
-        "link": "https://www.npr.org/2026/12/21/nx-s1-6085148/buy-now-pay-later-loans-groceries",
-        "source": "NPR Business",
-        "published": "Mon, 21 Dec 2026 05:00:00 -0500",
-        "headline_ja": "アメリカで生活苦から食料品を「後払い」ローンで支払う人が増加",
+        "title": "US and China agree to extend trade truce by six months",
+        "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business",
+        "published": "Thu, 24 Dec 2026 14:25:11 GMT",
+        "headline_ja": "米中両国、貿易停戦の6か月間延長に合意",
         "en_summary": [
-          "High food prices are forcing some Americans to use \"buy now, pay later\" services for everyday groceries.",
-          "This payment method allows consumers to pay for their shopping in smaller installments over time.",
-          "While these short-term loans became popular for major purchases, grocers are increasingly offering them to shoppers.",
-          "According to a LendingTree survey, 29% of respondents have used such loans to purchase food.",
-          "Financial experts warn that using loans for daily essentials indicates growing financial strain on households.",
-          "Although carefully managed loans can help budgets, experts consider this trend a red flag for future credit risks."
+          "The US and China have agreed to extend their trade truce for six months until July.",
+          "American officials stated that the decision aims to avoid economic disruption and maintain stable relations.",
+          "Under the existing deal, China agreed to buy more agricultural goods and pause export controls on rare earths.",
+          "President Donald Trump noted that the extension helps avoid further escalation between the two major economies.",
+          "Meanwhile, Washington is considering new restrictions on advanced semiconductor exports to protect national security.",
+          "The extension gives both nations extra time to work through their remaining technology disputes."
         ],
-        "ja_summary": "食品価格の高騰が続くなか、日用品や食料品の支払いに「後払い（BNPL）」ローンを利用する消費者がアメリカで増えています。このサービスは代金を複数回の分割払いにできるもので、元々は高額商品の購入時に人気を集めていました。調査会社LendingTreeの意識調査によると、回答者の29%が食料品の購入にこのローンを利用したと答えており、割合は2年で2倍以上に増加しています。食料品店での取り扱い拡大も利用を後押ししています。しかし、金融専門家は日用品への依存が家計の強い圧迫を示していると指摘し、将来の信用リスクになり得る危険信号だと警告しています。",
+        "ja_summary": "米中両国は、貿易停戦を6か月間延長し、少なくとも来年7月10日まで維持することで合意しました。米財務長官らは、この延長により経済的な混乱を回避し、重要な産業の再生に向けた取り組みを強化できると述べました。中国側も首脳会談での合意に基づき、経済関係の安定的な発展を図る姿勢を確認しています。これまでの合意で、中国は米国産農産物の輸入拡大やレアアースの輸出規制の停止を受け入れています。一方で、米国による最先端半導体の輸出規制強化などを巡る対立は残っており、今回の延長は両国に協議のための時間的猶予を与えることになります。",
         "vocab": [
           {
-            "word": "installments",
-            "meaning_ja": "分割払い",
-            "example_en": "This payment method allows consumers to pay for their shopping in smaller installments over time."
+            "word": "extend",
+            "meaning_ja": "延長する",
+            "example_en": "The US and China have agreed to extend their trade truce for six months until July."
           },
           {
-            "word": "popular",
-            "meaning_ja": "人気がある、普及している",
-            "example_en": "While these short-term loans became popular for major purchases, grocers are increasingly offering them to shoppers."
+            "word": "disruption",
+            "meaning_ja": "混乱、中断",
+            "example_en": "American officials stated that the decision aims to avoid economic disruption and maintain stable relations."
           },
           {
-            "word": "respondents",
-            "meaning_ja": "回答者",
-            "example_en": "According to a LendingTree survey, 29% of respondents have used such loans to purchase food."
+            "word": "agricultural",
+            "meaning_ja": "農業の、農産物の",
+            "example_en": "Under the existing deal, China agreed to buy more agricultural goods and pause export controls on rare earths."
           },
           {
-            "word": "essentials",
-            "meaning_ja": "必需品",
-            "example_en": "Financial experts warn that using loans for daily essentials indicates growing financial strain on households."
+            "word": "escalation",
+            "meaning_ja": "（対立などの）激化、拡大",
+            "example_en": "President Donald Trump noted that the extension helps avoid further escalation between the two major economies."
           },
           {
-            "word": "strain",
-            "meaning_ja": "負担、緊張、重圧",
-            "example_en": "Financial experts warn that using loans for daily essentials indicates growing financial strain on households."
+            "word": "disputes",
+            "meaning_ja": "紛争、対立",
+            "example_en": "The extension gives both nations extra time to work through their remaining technology disputes."
           }
         ],
         "level": "B2",
-        "discussion_starter": "Do you think using buy-now-pay-later services for daily groceries is a practical budget strategy or a dangerous financial habit?"
+        "discussion_starter": "Do you think temporary trade truces can lead to long-term economic stability between major global powers?"
       },
       {
-        "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
-        "link": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
+        "title": "Tobacco group Imperial Brands ‘minded to recommend’ fifth takeover offer from rivals",
+        "link": "https://www.theguardian.com/business/2026/dec/24/imperial-brands-takeover-offer-altria-japanese-tobacco-ftse",
         "source": "Guardian Business",
-        "published": "Wed, 23 Dec 2026 17:14:53 GMT",
-        "headline_ja": "中国が米国のAIチップ規制に対抗しレアアースの輸出禁止を検討か",
+        "published": "Thu, 24 Dec 2026 07:55:50 GMT",
+        "headline_ja": "英たばこ大手インペリアル、JT・アルトリア連合による302億ポンドの買収提案受け入れへ",
         "en_summary": [
-          "China is reportedly considering new restrictions or an outright ban on rare earth exports to retaliate against US AI chip curbs.",
-          "The proposed measures could extend to foreign chipmaking equipment that contains Chinese rare materials.",
-          "Rare earth metals are critical for high-tech industries, including defense, electronics, and renewable energy.",
-          "Because China dominates global rare earth production and refining, these policies could disrupt global semiconductor supply chains.",
-          "Meanwhile, recent US legislation pressures key allies like Japan and the Netherlands to restrict chip equipment sales to China.",
-          "Industry experts warn that foreign manufacturers now face severe risks of punishment from both superpowers."
+          "Imperial Brands indicated it is likely to recommend a fifth takeover offer from Altria and Japan Tobacco.",
+          "The latest cash proposal values the UK tobacco company at 30.2 billion pounds.",
+          "The company board had previously rejected four lower bids from the two rival firms.",
+          "However, some investors argue that the new offer still undervalues the business.",
+          "Tobacco companies are pursuing consolidation to cut costs amid a global slowdown in cigarette sales.",
+          "The deadline for a final agreement has been extended to mid-January to allow ongoing discussions."
         ],
-        "ja_summary": "中国は、アメリカによる最先端AIチップ規制に対抗し、レアアース（希土類）の新たな輸出規制や全面禁止を検討していると報じられています。この規制案は、中国産レアアースを含む外国製の半導体製造装置にまで拡大される可能性があります。レアアースは防衛、電子機器、再生可能エネルギーなどのハイテク産業に不可欠であり、中国が世界供給の大部分を支配しています。一方で、米議会は日本やオランダなどの同盟国に対し、対中規制の強化を迫る法案を可決しました。専門家は、外国の製造装置メーカーが両大国からのペナルティのリスクに直面し、板挟み状態にあると警告しています。",
+        "ja_summary": "英たばこ大手のインペリアル・ブランズは、米アルトリアと日本たばこ産業（JT）による5度目の買収提案を受け入れる意向を示しました。今回の提案は同社を302億ポンド（1株当たり40ポンド）と評価するもので、取締役会は過去4回の提案を拒否していましたが、株主への推奨に傾いています。しかし、一部の投資家やアナリストからは「企業価値が依然として不当に低く評価されている」との批判も上がっています。紙巻きたばこの販売減少が続く中、業界内ではコスト削減に向けた再編が進んでいます。正式なオファーに向けた協議の期限は1月15日まで延長されました。",
         "vocab": [
           {
-            "word": "retaliate",
-            "meaning_ja": "報復する、対抗措置をとる",
-            "example_en": "China is reportedly considering new restrictions or an outright ban on rare earth exports to retaliate against US AI chip curbs."
+            "word": "recommend",
+            "meaning_ja": "推奨する、勧告する",
+            "example_en": "Imperial Brands indicated it is likely to recommend a fifth takeover offer from Altria and Japan Tobacco."
           },
           {
-            "word": "extend",
-            "meaning_ja": "（範囲などを）広げる、及ぶ",
-            "example_en": "The proposed measures could extend to foreign chipmaking equipment that contains Chinese rare materials."
+            "word": "proposal",
+            "meaning_ja": "提案",
+            "example_en": "The latest cash proposal values the UK tobacco company at 30.2 billion pounds."
           },
           {
-            "word": "critical",
-            "meaning_ja": "きわめて重要な、不可欠な",
-            "example_en": "Rare earth metals are critical for high-tech industries, including defense, electronics, and renewable energy."
+            "word": "rejected",
+            "meaning_ja": "拒絶した、却下した",
+            "example_en": "The company board had previously rejected four lower bids from the two rival firms."
           },
           {
-            "word": "disrupt",
-            "meaning_ja": "混乱させる、中断させる",
-            "example_en": "Because China dominates global rare earth production and refining, these policies could disrupt global semiconductor supply chains."
+            "word": "undervalues",
+            "meaning_ja": "（価値を）安く見積もる、過小評価する",
+            "example_en": "However, some investors argue that the new offer still undervalues the business."
           },
           {
-            "word": "superpowers",
-            "meaning_ja": "大国、超大国",
-            "example_en": "Industry experts warn that foreign manufacturers now face severe risks of punishment from both superpowers."
+            "word": "consolidation",
+            "meaning_ja": "業界再編、統合",
+            "example_en": "Tobacco companies are pursuing consolidation to cut costs amid a global slowdown in cigarette sales."
           }
         ],
-        "level": "C1",
-        "discussion_starter": "How should global semiconductor companies navigate the increasing conflict between US technology restrictions and Chinese mineral controls?"
+        "level": "B2",
+        "discussion_starter": "How might major foreign takeovers of established domestic companies impact a country's stock market and economic presence?"
       }
     ],
     "lifestyle": [
       {
-        "title": "Are herbal teas actually good for you? Experts weigh in",
-        "link": "https://www.theguardian.com/wellness/2026/dec/22/herbal-tea-healthy",
-        "source": "Guardian Life & Style",
-        "published": "Tue, 22 Dec 2026 17:00:08 GMT",
-        "headline_ja": "ハーブティーは本当に健康に良いのか？ 専門家の見解",
+        "title": "Who can take credit for baklava? It's a sticky question",
+        "link": "https://www.npr.org/2026/12/21/nx-s1-6062484/baklava",
+        "source": "NPR Arts & Life",
+        "published": "Wed, 23 Dec 2026 18:04:07 -0500",
+        "headline_ja": "バクラヴァの起源はどこ？ユネスコ無形文化遺産登録が呼んだ議論",
         "en_summary": [
-          "Steeping herbs in hot water is an ancient tradition that remains popular today.",
-          "Experts note that herbal teas contain bioactive compounds with beneficial antioxidant properties.",
-          "These substances can help keep cells in an anti-inflammatory state to support healthy aging.",
-          "However, excessive consumption of certain teas may lead to negative side effects or interact with medication.",
-          "Because simple plants cannot be patented, there is little financial incentive to fund clinical trials.",
-          "Therefore, experts recommend limiting daily intake to three cups and consulting a doctor."
+          "UNESCO recently added the sweet pastry baklava to its list of intangible cultural heritage.",
+          "However, the joint nomination by Turkey and Azerbaijan sparked a mild debate over its true origin.",
+          "Baklava is widely enjoyed across North Africa, the Mediterranean, and Central Asia in various regional styles.",
+          "Historical records trace written references back to the 15th-century Ottoman period, though older roots exist.",
+          "Similar desserts were created by ancient Greeks and medieval Arabs, showing its cross-cultural background.",
+          "Despite arguments over ownership, the pastry remains a shared symbol of celebration and goodwill today."
         ],
-        "ja_summary": "ハーブを熱湯で抽出するハーブティーは古代からの習慣であり、現代でも親しまれています。専門家によると、ハーブには抗酸化作用を持つ生物活性化合物が含まれており、細胞を抗炎症状態に保つことで健康的な加齢を支援します。一方で、カンゾウなどの一部のハーブを過剰に摂取すると、高血圧や薬との相互作用といった健康上の問題を引き起こす恐れがあります。また、天然のハーブは特許を取得できないため臨床試験の資金援助が得られにくく、科学的データはまだ限られています。そのため専門家は、摂取量を1日3杯程度に留め、必要に応じて医師に相談することを勧めています。",
+        "ja_summary": "ユネスコが伝統菓子バクラヴァを無形文化遺産に登録しましたが、トルコとアゼルバイジャンによる共同申請が発端となり起源を巡る論争を呼んでいます。バクラヴァは薄い生地にナッツとシロップを合わせた甘いパイで、北アフリカから中央アジアまで広く親しまれています。記録上の最古の言及は15世紀のオットマン帝国時代に遡りますが、古代ギリシャや中世アラブの影響を受けた複合的な歴史を持ちます。帰属を巡る主張は様々ですが、今日でもバクラヴァは国境を越えて幸福や善意を象徴する食べ物として愛されています。",
         "vocab": [
           {
-            "word": "ancient",
-            "meaning_ja": "古代の、昔からの",
-            "example_en": "Steeping herbs in hot water is an ancient tradition that remains popular today."
+            "word": "heritage",
+            "meaning_ja": "遺産、継承物",
+            "example_en": "UNESCO recently added the sweet pastry baklava to its list of intangible cultural heritage."
           },
           {
-            "word": "bioactive",
-            "meaning_ja": "生物活性の",
-            "example_en": "Experts note that herbal teas contain bioactive compounds with beneficial antioxidant properties."
+            "word": "joint",
+            "meaning_ja": "共同の、連名の",
+            "example_en": "However, the joint nomination by Turkey and Azerbaijan sparked a mild debate over its true origin."
           },
           {
-            "word": "anti-inflammatory",
-            "meaning_ja": "抗炎症の",
-            "example_en": "These substances can help keep cells in an anti-inflammatory state to support healthy aging."
+            "word": "origin",
+            "meaning_ja": "起源、由来",
+            "example_en": "However, the joint nomination by Turkey and Azerbaijan sparked a mild debate over its true origin."
           },
           {
-            "word": "excessive",
-            "meaning_ja": "過剰な、行き過ぎた",
-            "example_en": "However, excessive consumption of certain teas may lead to negative side effects or interact with medication."
+            "word": "trace",
+            "meaning_ja": "さかのぼる、追跡する",
+            "example_en": "Historical records trace written references back to the 15th-century Ottoman period, though older roots exist."
           },
           {
-            "word": "incentive",
-            "meaning_ja": "動機、インセンティブ、報奨",
-            "example_en": "Because simple plants cannot be patented, there is little financial incentive to fund clinical trials."
+            "word": "shared",
+            "meaning_ja": "共有された、共通の",
+            "example_en": "Despite arguments over ownership, the pastry remains a shared symbol of celebration and goodwill today."
           }
         ],
         "level": "B2",
-        "discussion_starter": "Do you regularly drink herbal tea, and do you think traditional health remedies are as trustworthy as modern medicines?"
+        "discussion_starter": "Do you think traditional dishes should be officially claimed by specific countries, or should they be recognized as shared international heritage?"
       },
       {
-        "title": "Women are becoming grandmothers later. What that means for families",
-        "link": "https://www.npr.org/2026/12/23/nx-s1-6060467/women-grandmothers-older-families-childcare",
+        "title": "Clint Eastwood, who went from leading man to Oscar-winning director, dies at 96",
+        "link": "https://www.npr.org/2026/12/22/522888620/clint-eastwood-who-went-from-leading-man-to-oscar-winning-director-dies-at-96",
         "source": "NPR Arts & Life",
-        "published": "Wed, 23 Dec 2026 05:00:00 -0500",
-        "headline_ja": "初孫を迎える女性の高齢化：アメリカの家族構造への影響",
+        "published": "Tue, 22 Dec 2026 21:38:52 -0500",
+        "headline_ja": "主演俳優からアカデミー賞監督へ、クリント・イーストウッド氏が96歳で死去",
         "en_summary": [
-          "The average age of first-time grandmothers in the United States has risen significantly since 1960.",
-          "Researchers found that the median age shifted from about 44 to roughly 58 years old.",
-          "This trend is largely driven by expanded access to birth control and women pursuing higher education.",
-          "As a result, older grandparents have fewer years of strong physical mobility to assist with childcare.",
-          "They also have less time to pass on family history and traditions to older grandchildren.",
-          "Although people live longer today, life expectancy increases do not fully make up for this delay."
+          "Hollywood icon Clint Eastwood has passed away at the age of 96.",
+          "He achieved massive popularity starring in famous Westerns such as A Fistful of Dollars.",
+          "He also earned broad acclaim for his role in the classic cop movie Dirty Harry.",
+          "Eastwood later successfully transitioned from a leading actor into an Oscar-winning director."
         ],
-        "ja_summary": "米国において、初めて孫を持つ女性の年齢が急速に上がっています。研究によると、初孫を迎える中央値の年齢は1960年の約44歳から現在の約58歳へと上昇しました。この変化は避妊へのアクセス拡大や女性の高等教育・キャリア追求が主な要因です。その結果、祖父母が体力的に活発な状態で育児を手伝う期間が短くなっています。また、孫が成長して会話を記憶できるようになる頃には、家族の歴史や文化を伝える時間が限られてしまいます。平均寿命が延びてはいるものの、出産年齢の高齢化を完全に補うことはできていません。",
+        "ja_summary": "ハリウッドの象徴的存在であったクリント・イーストウッド氏が96歳で死去しました。『荒野の用心棒』などの西部劇や、警察映画『ダーティハリー』の主演で世界的な大スターとなりました。その後、彼は主演俳優にとどまらず、アカデミー賞を受賞する映画監督としても大成功を収めました。",
         "vocab": [
           {
-            "word": "significantly",
-            "meaning_ja": "著しく、大幅に",
-            "example_en": "The average age of first-time grandmothers in the United States has risen significantly since 1960."
+            "word": "icon",
+            "meaning_ja": "象徴的存在、スター",
+            "example_en": "Hollywood icon Clint Eastwood has passed away at the age of 96."
           },
           {
-            "word": "median",
-            "meaning_ja": "中央値の",
-            "example_en": "Researchers found that the median age shifted from about 44 to roughly 58 years old."
+            "word": "popularity",
+            "meaning_ja": "人気、評判",
+            "example_en": "He achieved massive popularity starring in famous Westerns such as A Fistful of Dollars."
           },
           {
-            "word": "trend",
-            "meaning_ja": "傾向、トレンド",
-            "example_en": "This trend is largely driven by expanded access to birth control and women pursuing higher education."
+            "word": "acclaim",
+            "meaning_ja": "絶賛、高評価",
+            "example_en": "He also earned broad acclaim for his role in the classic cop movie Dirty Harry."
           },
           {
-            "word": "mobility",
-            "meaning_ja": "運動能力、可動性",
-            "example_en": "As a result, older grandparents have fewer years of strong physical mobility to assist with childcare."
+            "word": "transition",
+            "meaning_ja": "移行する、転身する",
+            "example_en": "Eastwood later successfully transitioned from a leading actor into an Oscar-winning director."
           },
           {
-            "word": "expectancy",
-            "meaning_ja": "期待（life expectancyで平均寿命）",
-            "example_en": "Although people live longer today, life expectancy increases do not fully make up for this delay."
+            "word": "director",
+            "meaning_ja": "（映画）監督",
+            "example_en": "Eastwood later successfully transitioned from a leading actor into an Oscar-winning director."
           }
         ],
-        "level": "B2",
-        "discussion_starter": "In your country, how involved are grandparents in daily childcare, and do you see similar trends of people becoming grandparents later in life?"
+        "level": "B1",
+        "discussion_starter": "Which of Clint Eastwood's movies or roles do you find most memorable, and why?"
       }
     ],
     "culture": [
       {
-        "title": "Clint Eastwood, colossus of American cinema over eight decades, dies aged 96",
-        "link": "https://www.theguardian.com/film/2026/dec/23/clint-eastwood-dies-actor-director-dead-aged-96",
-        "source": "Guardian Culture",
-        "published": "Wed, 23 Dec 2026 02:07:09 GMT",
-        "headline_ja": "米映画界の巨匠クリント・イーストウッド氏が96歳で死去",
+        "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
+        "link": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Entertainment & Arts",
+        "published": "Wed, 23 Dec 2026 16:02:19 GMT",
+        "headline_ja": "ハリウッドの巨匠クリント・イーストウッド監督・俳優が96歳で死去、世界中から哀悼の声",
         "en_summary": [
-          "Clint Eastwood, a legendary Hollywood actor and director, has passed away at the age of 96.",
-          "A family spokesperson confirmed that he died at his ranch in Carmel, California.",
-          "His long career spanned over eight decades, beginning with the television western series Rawhide.",
-          "He achieved international fame through Italian western films and the popular Dirty Harry cop movie series.",
-          "Eastwood later became an acclaimed director, winning Oscars for Unforgiven and Million Dollar Baby.",
-          "Tributes poured in from around the world to honor his monumental contributions to American cinema."
+          "Legendary actor and director Clint Eastwood has died of natural causes at the age of 96.",
+          "He appeared in more than 60 films over seven decades, becoming famous for his iconic Western and crime roles.",
+          "Eastwood also became an acclaimed director who won four Oscar awards for his films Unforgiven and Million Dollar Baby.",
+          "Following the news of his passing, many Hollywood stars paid tribute to his extraordinary talent and guidance.",
+          "Fellow filmmakers praised his authentic style, generosity, and unique artistic independence.",
+          "His immense contribution to American cinema will be remembered by fans and colleagues worldwide."
         ],
-        "ja_summary": "米映画界の巨匠クリント・イーストウッド氏がカリフォルニア州カーメルの自宅牧場で96歳で死去した。同氏の広報担当者が発表した。彼のキャリアは8世紀以上に及び、TV西部劇『ローハイド』で頭角を現した。その後、イタリア製西部劇や『ダーティハリー』シリーズで国際的な大スターとなった。さらに監督としても高い評価を受け、『許されざる者』と『ミリオンダラー・ベイビー』でアカデミー賞を受賞した。映画界に巨大な足跡を残した同氏に対し、世界中から追悼が寄せられている。",
+        "ja_summary": "俳優で映画監督のクリント・イーストウッド氏が、カリフォルニア州の自宅において96歳で自然死のため死去しました。70年以上にわたるキャリアで60本以上の映画に出演し、「荒野の用心棒」や「ダーティハリー」などの名作で国際的スターとなりました。監督としても「許されざる者」や「ミリオンダラー・ベイビー」で計4つのアカデミー賞を受賞するなど大きな偉業を成し遂げました。訃報を受け、スティーヴン・スピルバーグ監督やアーノルド・シュワルツェネッガー氏ら多くのハリウッド関係者や政治家が哀悼の意を表しています。",
         "vocab": [
           {
-            "word": "passed away",
-            "meaning_ja": "亡くなった、他界した",
-            "example_en": "Clint Eastwood, a legendary Hollywood actor and director, has passed away at the age of 96."
+            "word": "legendary",
+            "meaning_ja": "伝説的な、著名な",
+            "example_en": "Legendary actor and director Clint Eastwood has died of natural causes at the age of 96."
           },
           {
-            "word": "spokesperson",
-            "meaning_ja": "広報担当者、代弁者",
-            "example_en": "A family spokesperson confirmed that he died at his ranch in Carmel, California."
-          },
-          {
-            "word": "spanned",
-            "meaning_ja": "（期間などが）〜に及んだ",
-            "example_en": "His long career spanned over eight decades, beginning with the television western series Rawhide."
-          },
-          {
-            "word": "achieved",
-            "meaning_ja": "獲得した、成し遂げた",
-            "example_en": "He achieved international fame through Italian western films and the popular Dirty Harry cop movie series."
+            "word": "iconic",
+            "meaning_ja": "象徴的な、非常に有名な",
+            "example_en": "He appeared in more than 60 films over seven decades, becoming famous for his iconic Western and crime roles."
           },
           {
             "word": "acclaimed",
-            "meaning_ja": "絶賛された、高い評価を受けた",
-            "example_en": "Eastwood later became an acclaimed director, winning Oscars for Unforgiven and Million Dollar Baby."
+            "meaning_ja": "高く評価された、絶賛された",
+            "example_en": "Eastwood also became an acclaimed director who won four Oscar awards for his films Unforgiven and Million Dollar Baby."
+          },
+          {
+            "word": "tribute",
+            "meaning_ja": "賛辞、哀悼の言葉",
+            "example_en": "Following the news of his passing, many Hollywood stars paid tribute to his extraordinary talent and guidance."
+          },
+          {
+            "word": "independence",
+            "meaning_ja": "独立性、独自性",
+            "example_en": "Fellow filmmakers praised his authentic style, generosity, and unique artistic independence."
           }
         ],
         "level": "B2",
-        "discussion_starter": "Which Clint Eastwood movie or role do you think had the biggest impact on modern cinema?"
+        "discussion_starter": "Which Clint Eastwood movie or character do you think had the biggest influence on global cinema, and why?"
       },
       {
-        "title": "‘He certainly doesn’t fit the tech bro description’: who is the real Sam Altman?",
-        "link": "https://www.theguardian.com/film/2026/dec/23/sam-altman-artificial-movie",
-        "source": "Guardian Culture",
-        "published": "Wed, 23 Dec 2026 10:00:29 GMT",
-        "headline_ja": "OpenAI創業者サム・アルトマン氏の半生を描く伝記映画が公開へ",
+        "title": "BBC appeals to UN against Iran after being called 'military target'",
+        "link": "https://www.bbc.co.uk/news/articles/cm5yy3yleev6o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Entertainment & Arts",
+        "published": "Wed, 23 Dec 2026 20:17:22 GMT",
+        "headline_ja": "イランから「軍事標的」と名指しされたBBC、国連に緊急申し立て",
         "en_summary": [
-          "A new biopic titled Artificial tells the story of OpenAI founder Sam Altman.",
-          "Actor Andrew Garfield plays the role of Altman in the movie directed by Luca Guadagnino.",
-          "The film highlights how Altman was briefly fired and rehired during a boardroom coup in 2023.",
-          "Experts describe Altman as a calm and understated leader rather than a typical loud tech figure.",
-          "After dropping out of Stanford, he gained valuable credibility as a skilled networker in Silicon Valley.",
-          "He eventually co-founded OpenAI in 2015, helping spark the global artificial intelligence movement."
+          "The BBC has filed an urgent appeal with the United Nations after Iran labeled it a military target.",
+          "Iranian authorities recently declared the broadcaster a hostile network under new espionage laws.",
+          "Consequently, BBC Persian journalists face severe death threats, harassment, and intelligence operations aimed at silencing them.",
+          "The BBC emphasized that targeting journalists violates international law and constitutes a serious war crime.",
+          "In addition, family members living in Iran are being harassed to pressure exiled staff.",
+          "Media organizations are now calling on the international community to protect independent reporting."
         ],
-        "ja_summary": "OpenAIの創業者サム・アルトマン氏の半生を描く伝記映画『Artificial』が公開される。アンドリュー・ガーフィールドが主演を務め、ルカ・グァダニーノが監督を担当する。映画では、2023年の取締役会によるクーデターで同氏が解任・再任された騒動などが描かれる。専門家はアルトマン氏を、派手なIT起業家とは異なる静かで控えめなリーダーと評する。スタンフォード大学中退後、彼は卓越した人脈形成力でシリコンバレーでの信頼を築き、2015年にOpenAIを設立した。",
+        "ja_summary": "BBCはイラン当局から「軍事標的」および「敵対的メディア」と指名されたことを受け、国連に緊急申し立てを行いました。イランでは新スパイ法のもとで報道機関への弾圧が強まっており、問われた罪によっては死刑が適用されるおそれもあります。BBCペルシャ語放送の記者やその家族に対しては、死亡脅迫やハッキング、身柄確保を狙った圧力などの嫌がらせが深刻化しています。BBC側はジャーナリストを標的にすることは戦争犯罪にあたると強調し、国際社会に独立した報道を守る強硬な対応を求めています。",
         "vocab": [
           {
-            "word": "biopic",
-            "meaning_ja": "伝記映画",
-            "example_en": "A new biopic titled Artificial tells the story of OpenAI founder Sam Altman."
+            "word": "appeal",
+            "meaning_ja": "申し立て、訴え",
+            "example_en": "The BBC has filed an urgent appeal with the United Nations after Iran labeled it a military target."
           },
           {
-            "word": "highlights",
-            "meaning_ja": "〜を強調する、見どころとして描く",
-            "example_en": "The film highlights how Altman was briefly fired and rehired during a boardroom coup in 2023."
+            "word": "espionage",
+            "meaning_ja": "スパイ活動",
+            "example_en": "Iranian authorities recently declared the broadcaster a hostile network under new espionage laws."
           },
           {
-            "word": "understated",
-            "meaning_ja": "控えめな、主張しすぎない",
-            "example_en": "Experts describe Altman as a calm and understated leader rather than a typical loud tech figure."
+            "word": "harassment",
+            "meaning_ja": "嫌がらせ、脅迫行為",
+            "example_en": "Consequently, BBC Persian journalists face severe death threats, harassment, and intelligence operations aimed at silencing them."
           },
           {
-            "word": "credibility",
-            "meaning_ja": "信用、信頼性",
-            "example_en": "After dropping out of Stanford, he gained valuable credibility as a skilled networker in Silicon Valley."
+            "word": "constitutes",
+            "meaning_ja": "〜に該当する、〜を構成する",
+            "example_en": "The BBC emphasized that targeting journalists violates international law and constitutes a serious war crime."
           },
           {
-            "word": "co-founded",
-            "meaning_ja": "共同で設立した",
-            "example_en": "He eventually co-founded OpenAI in 2015, helping spark the global artificial intelligence movement."
+            "word": "exiled",
+            "meaning_ja": "国外に退去した、亡命中の",
+            "example_en": "In addition, family members living in Iran are being harassed to pressure exiled staff."
           }
         ],
-        "level": "B2",
-        "discussion_starter": "Do you think tech leaders like Sam Altman should be subject to more public oversight as AI technology advances?"
+        "level": "C1",
+        "discussion_starter": "How should international bodies and governments respond to states that threaten journalists operating from outside their borders?"
       }
     ]
   }
