@@ -1,279 +1,271 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "model": "gemini-3.6-flash",
   "categories": {
     "business": [
       {
-        "title": "US and China agree to extend trade truce by six months",
-        "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+        "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
+        "link": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
         "source": "BBC Business",
-        "published": "Thu, 24 Dec 2026 14:25:11 GMT",
-        "headline_ja": "米中両国、貿易停戦の6か月間延長に合意",
+        "published": "Thu, 24 Dec 2026 15:28:06 GMT",
+        "headline_ja": "英たばこ大手インペリアル、300億ポンドの買収提案受け入れへ　英株式市場脱退の懸念",
         "en_summary": [
-          "The US and China have agreed to extend their trade truce for six months until July.",
-          "American officials stated that the decision aims to avoid economic disruption and maintain stable relations.",
-          "Under the existing deal, China agreed to buy more agricultural goods and pause export controls on rare earths.",
-          "President Donald Trump noted that the extension helps avoid further escalation between the two major economies.",
-          "Meanwhile, Washington is considering new restrictions on advanced semiconductor exports to protect national security.",
-          "The extension gives both nations extra time to work through their remaining technology disputes."
+          "Imperial Brands is considering a £30bn takeover offer from a US and Japanese business consortium.",
+          "The British tobacco company has rejected four previous bids but is now minded to accept the new price.",
+          "Altria and Japan Tobacco want to combine forces to expand into new markets as global smoking rates decline.",
+          "If the deal goes ahead, Imperial Brands will leave the UK stock market by early next year.",
+          "Analysts warn that losing such a large firm would be another major blow to the London stock exchange.",
+          "A final decision on the transaction is expected by mid-January after further talks with shareholders and staff."
         ],
-        "ja_summary": "米中両国は、貿易停戦を6か月間延長し、少なくとも来年7月10日まで維持することで合意しました。米財務長官らは、この延長により経済的な混乱を回避し、重要な産業の再生に向けた取り組みを強化できると述べました。中国側も首脳会談での合意に基づき、経済関係の安定的な発展を図る姿勢を確認しています。これまでの合意で、中国は米国産農産物の輸入拡大やレアアースの輸出規制の停止を受け入れています。一方で、米国による最先端半導体の輸出規制強化などを巡る対立は残っており、今回の延長は両国に協議のための時間的猶予を与えることになります。",
+        "ja_summary": "英たばこ大手のインペリアル・ブランズ取締役会は、米アルトリアと日本たばこ産業（JT）による300億ポンドの買収提案を受け入れる意向を示しました。同社は過去4回の提案を拒否していましたが、新条件の支持に傾いています。世界的な喫煙率の低下に伴い、両社は提携を通じて新市場開拓や電子たばこ等の代替品分野を強化する狙いです。買収が成立すれば同社はロンドン証券取引所から上場廃止となります。近年大型上場企業の離脱が続く同市場にとって、高配当銘柄の失出は大きな打撃です。最終決定は株主や従業員との協議を経て1月中旬までに行われる見込みです。",
+        "vocab": [
+          {
+            "word": "consortium",
+            "meaning_ja": "共同企業体、コンソーシアム",
+            "example_en": "Imperial Brands is considering a £30bn takeover offer from a US and Japanese business consortium."
+          },
+          {
+            "word": "minded",
+            "meaning_ja": "〜する意向がある、〜に傾いている",
+            "example_en": "The British tobacco company has rejected four previous bids but is now minded to accept the new price."
+          },
+          {
+            "word": "combine forces",
+            "meaning_ja": "力を合わせる、提携する",
+            "example_en": "Altria and Japan Tobacco want to combine forces to expand into new markets as global smoking rates decline."
+          },
+          {
+            "word": "blow",
+            "meaning_ja": "打撃、ショック",
+            "example_en": "Analysts warn that losing such a large firm would be another major blow to the London stock exchange."
+          },
+          {
+            "word": "transaction",
+            "meaning_ja": "取引、買収案件",
+            "example_en": "A final decision on the transaction is expected by mid-January after further talks with shareholders and staff."
+          }
+        ],
+        "level": "B2",
+        "discussion_starter": "What impact do you think large foreign takeovers have on local financial markets and national economies?"
+      },
+      {
+        "title": "U.S. and China agree to extend their trade truce for 6 months",
+        "link": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce",
+        "source": "NPR Business",
+        "published": "Thu, 24 Dec 2026 01:33:05 -0500",
+        "headline_ja": "米中両国、貿易停戦を6か月間延長することで合意",
+        "en_summary": [
+          "The United States and China have agreed to extend their ongoing trade truce for an additional six months.",
+          "Under the agreement, both nations will maintain low tariff rates and ease export restrictions on critical materials like rare earths.",
+          "This decision follows a recent high-level summit between US President Donald Trump and Chinese leader Xi Jinping.",
+          "Officials stated that extending the deal helps prevent unnecessary economic disruption while key domestic industries recover.",
+          "However, new legislation passed by the US Congress targeting high-tech chip exports could create fresh friction between the countries.",
+          "Experts caution that underlying trade tensions might still escalate despite the temporary extension until July."
+        ],
+        "ja_summary": "米中両政府は、現在実施している貿易停戦を2027年7月まで6か月間延長することで合意しました。この合意により、両国は低水準の関税率を維持し、電気自動車や防衛機器に必要なレアアースなどの輸出規制を緩和します。今回の決定は、トランプ米大統領と中国の習近平国家主席による首脳会談を受けたものです。米高官らは経済的な混乱を避け、重要産業の復元に貢献すると評価しています。一方で、米議会が半導体輸出規制を強める法案を可決したことに対し中国側は反発しており、一時的な延長後も先端技術を巡る対立が再燃する懸念が残っています。",
         "vocab": [
           {
             "word": "extend",
             "meaning_ja": "延長する",
-            "example_en": "The US and China have agreed to extend their trade truce for six months until July."
+            "example_en": "The United States and China have agreed to extend their ongoing trade truce for an additional six months."
+          },
+          {
+            "word": "critical",
+            "meaning_ja": "極めて重要な、不可欠な",
+            "example_en": "Under the agreement, both nations will maintain low tariff rates and ease export restrictions on critical materials like rare earths."
+          },
+          {
+            "word": "summit",
+            "meaning_ja": "首脳会談",
+            "example_en": "This decision follows a recent high-level summit between US President Donald Trump and Chinese leader Xi Jinping."
           },
           {
             "word": "disruption",
             "meaning_ja": "混乱、中断",
-            "example_en": "American officials stated that the decision aims to avoid economic disruption and maintain stable relations."
+            "example_en": "Officials stated that extending the deal helps prevent unnecessary economic disruption while key domestic industries recover."
           },
           {
-            "word": "agricultural",
-            "meaning_ja": "農業の、農産物の",
-            "example_en": "Under the existing deal, China agreed to buy more agricultural goods and pause export controls on rare earths."
-          },
-          {
-            "word": "escalation",
-            "meaning_ja": "（対立などの）激化、拡大",
-            "example_en": "President Donald Trump noted that the extension helps avoid further escalation between the two major economies."
-          },
-          {
-            "word": "disputes",
-            "meaning_ja": "紛争、対立",
-            "example_en": "The extension gives both nations extra time to work through their remaining technology disputes."
+            "word": "friction",
+            "meaning_ja": "摩擦、あつれき",
+            "example_en": "However, new legislation passed by the US Congress targeting high-tech chip exports could create fresh friction between the countries."
           }
         ],
         "level": "B2",
-        "discussion_starter": "Do you think temporary trade truces can lead to long-term economic stability between major global powers?"
-      },
-      {
-        "title": "Tobacco group Imperial Brands ‘minded to recommend’ fifth takeover offer from rivals",
-        "link": "https://www.theguardian.com/business/2026/dec/24/imperial-brands-takeover-offer-altria-japanese-tobacco-ftse",
-        "source": "Guardian Business",
-        "published": "Thu, 24 Dec 2026 07:55:50 GMT",
-        "headline_ja": "英たばこ大手インペリアル、JT・アルトリア連合による302億ポンドの買収提案受け入れへ",
-        "en_summary": [
-          "Imperial Brands indicated it is likely to recommend a fifth takeover offer from Altria and Japan Tobacco.",
-          "The latest cash proposal values the UK tobacco company at 30.2 billion pounds.",
-          "The company board had previously rejected four lower bids from the two rival firms.",
-          "However, some investors argue that the new offer still undervalues the business.",
-          "Tobacco companies are pursuing consolidation to cut costs amid a global slowdown in cigarette sales.",
-          "The deadline for a final agreement has been extended to mid-January to allow ongoing discussions."
-        ],
-        "ja_summary": "英たばこ大手のインペリアル・ブランズは、米アルトリアと日本たばこ産業（JT）による5度目の買収提案を受け入れる意向を示しました。今回の提案は同社を302億ポンド（1株当たり40ポンド）と評価するもので、取締役会は過去4回の提案を拒否していましたが、株主への推奨に傾いています。しかし、一部の投資家やアナリストからは「企業価値が依然として不当に低く評価されている」との批判も上がっています。紙巻きたばこの販売減少が続く中、業界内ではコスト削減に向けた再編が進んでいます。正式なオファーに向けた協議の期限は1月15日まで延長されました。",
-        "vocab": [
-          {
-            "word": "recommend",
-            "meaning_ja": "推奨する、勧告する",
-            "example_en": "Imperial Brands indicated it is likely to recommend a fifth takeover offer from Altria and Japan Tobacco."
-          },
-          {
-            "word": "proposal",
-            "meaning_ja": "提案",
-            "example_en": "The latest cash proposal values the UK tobacco company at 30.2 billion pounds."
-          },
-          {
-            "word": "rejected",
-            "meaning_ja": "拒絶した、却下した",
-            "example_en": "The company board had previously rejected four lower bids from the two rival firms."
-          },
-          {
-            "word": "undervalues",
-            "meaning_ja": "（価値を）安く見積もる、過小評価する",
-            "example_en": "However, some investors argue that the new offer still undervalues the business."
-          },
-          {
-            "word": "consolidation",
-            "meaning_ja": "業界再編、統合",
-            "example_en": "Tobacco companies are pursuing consolidation to cut costs amid a global slowdown in cigarette sales."
-          }
-        ],
-        "level": "B2",
-        "discussion_starter": "How might major foreign takeovers of established domestic companies impact a country's stock market and economic presence?"
+        "discussion_starter": "How do ongoing trade tensions and high-tech export controls between major powers affect global supply chains?"
       }
     ],
     "lifestyle": [
       {
-        "title": "Who can take credit for baklava? It's a sticky question",
-        "link": "https://www.npr.org/2026/12/21/nx-s1-6062484/baklava",
-        "source": "NPR Arts & Life",
-        "published": "Wed, 23 Dec 2026 18:04:07 -0500",
-        "headline_ja": "バクラヴァの起源はどこ？ユネスコ無形文化遺産登録が呼んだ議論",
+        "title": "Phone sick: can a weekend away at a silent retreat calm my algorithm-addled brain?",
+        "link": "https://www.theguardian.com/lifeandstyle/2026/dec/26/phone-sick-can-a-weekend-away-at-a-silent-retreat-calm-my-algorithm-addled-brain",
+        "source": "Guardian Life & Style",
+        "published": "Fri, 25 Dec 2026 14:00:56 GMT",
+        "headline_ja": "デジタル中毒と燃え尽き症候群を防ぐ「サイレント・リトリート」体験記",
         "en_summary": [
-          "UNESCO recently added the sweet pastry baklava to its list of intangible cultural heritage.",
-          "However, the joint nomination by Turkey and Azerbaijan sparked a mild debate over its true origin.",
-          "Baklava is widely enjoyed across North Africa, the Mediterranean, and Central Asia in various regional styles.",
-          "Historical records trace written references back to the 15th-century Ottoman period, though older roots exist.",
-          "Similar desserts were created by ancient Greeks and medieval Arabs, showing its cross-cultural background.",
-          "Despite arguments over ownership, the pastry remains a shared symbol of celebration and goodwill today."
+          "The author joined a two-night silent retreat near Sydney to take a break from digital devices.",
+          "Silent activities are becoming increasingly popular to help reduce anxiety and emotional stress.",
+          "Participants handed in their mobile phones and agreed not to speak during their stay.",
+          "Time was kept by the sound of a gong instead of regular clocks or schedules.",
+          "The retreat included yoga meditation and nature connection sessions inspired by a Japanese practice.",
+          "This quiet experience provided a rare opportunity to escape constant online noise and avoid burnout."
         ],
-        "ja_summary": "ユネスコが伝統菓子バクラヴァを無形文化遺産に登録しましたが、トルコとアゼルバイジャンによる共同申請が発端となり起源を巡る論争を呼んでいます。バクラヴァは薄い生地にナッツとシロップを合わせた甘いパイで、北アフリカから中央アジアまで広く親しまれています。記録上の最古の言及は15世紀のオットマン帝国時代に遡りますが、古代ギリシャや中世アラブの影響を受けた複合的な歴史を持ちます。帰属を巡る主張は様々ですが、今日でもバクラヴァは国境を越えて幸福や善意を象徴する食べ物として愛されています。",
+        "ja_summary": "著者はデジタル機器の過剰利用から離れるため、シドニー近郊での2泊のサイレント・リトリートに参加しました。最近では、不安軽減や感情の調整に役立つとして、静寂を楽しむアクティビティが世界的に人気を集めています。参加者はスマートフォンを預け、滞在中の会話も禁止されます。時計の代わりにゴングの音で行動が指示され、時間の概念からも解放されます。プログラムにはヨガ瞑想や、日本の習慣に着想を得た自然体験が含まれていました。この静かな週末は、絶え間ない情報から離れ、燃え尽き症候群を防ぐ貴重な機会となりました。",
         "vocab": [
           {
-            "word": "heritage",
-            "meaning_ja": "遺産、継承物",
-            "example_en": "UNESCO recently added the sweet pastry baklava to its list of intangible cultural heritage."
+            "word": "retreat",
+            "meaning_ja": "リトリート、日常を離れた研修・静養",
+            "example_en": "The author joined a two-night silent retreat near Sydney to take a break from digital devices."
           },
           {
-            "word": "joint",
-            "meaning_ja": "共同の、連名の",
-            "example_en": "However, the joint nomination by Turkey and Azerbaijan sparked a mild debate over its true origin."
+            "word": "anxiety",
+            "meaning_ja": "不安、心配",
+            "example_en": "Silent activities are becoming increasingly popular to help reduce anxiety and emotional stress."
           },
           {
-            "word": "origin",
-            "meaning_ja": "起源、由来",
-            "example_en": "However, the joint nomination by Turkey and Azerbaijan sparked a mild debate over its true origin."
+            "word": "schedule",
+            "meaning_ja": "スケジュール、予定",
+            "example_en": "Time was kept by the sound of a gong instead of regular clocks or schedules."
           },
           {
-            "word": "trace",
-            "meaning_ja": "さかのぼる、追跡する",
-            "example_en": "Historical records trace written references back to the 15th-century Ottoman period, though older roots exist."
-          },
-          {
-            "word": "shared",
-            "meaning_ja": "共有された、共通の",
-            "example_en": "Despite arguments over ownership, the pastry remains a shared symbol of celebration and goodwill today."
+            "word": "burnout",
+            "meaning_ja": "燃え尽き症候群",
+            "example_en": "This quiet experience provided a rare opportunity to escape constant online noise and avoid burnout."
           }
         ],
         "level": "B2",
-        "discussion_starter": "Do you think traditional dishes should be officially claimed by specific countries, or should they be recognized as shared international heritage?"
+        "discussion_starter": "Would you be willing to try a weekend silent retreat without your phone, and why or why not?"
       },
       {
-        "title": "Clint Eastwood, who went from leading man to Oscar-winning director, dies at 96",
-        "link": "https://www.npr.org/2026/12/22/522888620/clint-eastwood-who-went-from-leading-man-to-oscar-winning-director-dies-at-96",
-        "source": "NPR Arts & Life",
-        "published": "Tue, 22 Dec 2026 21:38:52 -0500",
-        "headline_ja": "主演俳優からアカデミー賞監督へ、クリント・イーストウッド氏が96歳で死去",
+        "title": "‘Open the window afterwards’: how festive candles and incense could be a health risk",
+        "link": "https://www.theguardian.com/lifeandstyle/2026/dec/25/christmas-candles-incense-oil-diffusers-air-pollution-health-risk",
+        "source": "Guardian Life & Style",
+        "published": "Fri, 25 Dec 2026 11:00:51 GMT",
+        "headline_ja": "アロマキャンドルやお香が及ぼす室内空気汚染と健康リスク",
         "en_summary": [
-          "Hollywood icon Clint Eastwood has passed away at the age of 96.",
-          "He achieved massive popularity starring in famous Westerns such as A Fistful of Dollars.",
-          "He also earned broad acclaim for his role in the classic cop movie Dirty Harry.",
-          "Eastwood later successfully transitioned from a leading actor into an Oscar-winning director."
+          "A recent London study found that using scented candles and incense can harm indoor air quality.",
+          "Researchers measured high levels of fine particulate matter in many bedrooms during the test.",
+          "Pollution levels in candle-using homes exceeded safety guidelines on nearly forty percent of monitored days.",
+          "Experts note that people spend most of their time indoors without realizing scent products release chemicals.",
+          "Exposure to these chemical compounds can trigger health issues like migraines and reduced lung function.",
+          "Experts advise improving home ventilation when using fragranced items to protect overall health."
         ],
-        "ja_summary": "ハリウッドの象徴的存在であったクリント・イーストウッド氏が96歳で死去しました。『荒野の用心棒』などの西部劇や、警察映画『ダーティハリー』の主演で世界的な大スターとなりました。その後、彼は主演俳優にとどまらず、アカデミー賞を受賞する映画監督としても大成功を収めました。",
+        "ja_summary": "ロンドンで行われた調査により、アロマキャンドルやお香の使用が室内の空気質を著しく悪化させることが判明しました。研究チームが住宅を測定したところ、寝室などで微粒子物質の濃度の急上昇が確認されました。キャンドルを使用する家庭では、約40%の日で国際的な安全基準を超える汚染が記録されています。人々は人生の90%以上を室内で過ごしますが、香りの原因が化学物質であると意識していないことが多いと専門家は指摘します。これらの物質は頭痛や呼吸機能の低下を引き起こす可能性があるため、使用後の十分な換気が推奨されています。",
         "vocab": [
           {
-            "word": "icon",
-            "meaning_ja": "象徴的存在、スター",
-            "example_en": "Hollywood icon Clint Eastwood has passed away at the age of 96."
+            "word": "indoor",
+            "meaning_ja": "室内の",
+            "example_en": "A recent London study found that using scented candles and incense can harm indoor air quality."
           },
           {
-            "word": "popularity",
-            "meaning_ja": "人気、評判",
-            "example_en": "He achieved massive popularity starring in famous Westerns such as A Fistful of Dollars."
+            "word": "fine particulate matter",
+            "meaning_ja": "微粒子状物質（PM2.5など）",
+            "example_en": "Researchers measured high levels of fine particulate matter in many bedrooms during the test."
           },
           {
-            "word": "acclaim",
-            "meaning_ja": "絶賛、高評価",
-            "example_en": "He also earned broad acclaim for his role in the classic cop movie Dirty Harry."
+            "word": "exceed",
+            "meaning_ja": "超える、上回る",
+            "example_en": "Pollution levels in candle-using homes exceeded safety guidelines on nearly forty percent of monitored days."
           },
           {
-            "word": "transition",
-            "meaning_ja": "移行する、転身する",
-            "example_en": "Eastwood later successfully transitioned from a leading actor into an Oscar-winning director."
+            "word": "chemical",
+            "meaning_ja": "化学物質",
+            "example_en": "Experts note that people spend most of their time indoors without realizing scent products release chemicals."
           },
           {
-            "word": "director",
-            "meaning_ja": "（映画）監督",
-            "example_en": "Eastwood later successfully transitioned from a leading actor into an Oscar-winning director."
+            "word": "ventilation",
+            "meaning_ja": "換気",
+            "example_en": "Experts advise improving home ventilation when using fragranced items to protect overall health."
           }
         ],
-        "level": "B1",
-        "discussion_starter": "Which of Clint Eastwood's movies or roles do you find most memorable, and why?"
+        "level": "B2",
+        "discussion_starter": "How often do you use scented candles or diffusers at home, and will this research change your habits?"
       }
     ],
     "culture": [
       {
-        "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
-        "link": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Entertainment & Arts",
-        "published": "Wed, 23 Dec 2026 16:02:19 GMT",
-        "headline_ja": "ハリウッドの巨匠クリント・イーストウッド監督・俳優が96歳で死去、世界中から哀悼の声",
+        "title": "I gave my 10-year-old a CD player. It made her see music in a different light",
+        "link": "https://www.theguardian.com/thefilter-us/2026/dec/22/retradisc-portable-cd-player",
+        "source": "Guardian Culture",
+        "published": "Tue, 22 Dec 2026 20:15:12 GMT",
+        "headline_ja": "10歳の娘にCDプレーヤーを贈った結果、音楽への向き合い方が変化した理由",
         "en_summary": [
-          "Legendary actor and director Clint Eastwood has died of natural causes at the age of 96.",
-          "He appeared in more than 60 films over seven decades, becoming famous for his iconic Western and crime roles.",
-          "Eastwood also became an acclaimed director who won four Oscar awards for his films Unforgiven and Million Dollar Baby.",
-          "Following the news of his passing, many Hollywood stars paid tribute to his extraordinary talent and guidance.",
-          "Fellow filmmakers praised his authentic style, generosity, and unique artistic independence.",
-          "His immense contribution to American cinema will be remembered by fans and colleagues worldwide."
+          "A father bought his ten-year-old daughter a modern portable CD player called the Retradisc for her birthday.",
+          "He chose this device to reduce her screen time and introduce her to physical media.",
+          "The device combines retro design with modern features, such as Bluetooth connectivity and long battery life.",
+          "It also features tactile buttons rather than a scrollable touchscreen, making listening simple and intuitive.",
+          "His daughter quickly embraced the gadget, planning to take it on walks and skateboarding trips.",
+          "This update to classic audio tech offers children a focused way to enjoy music without digital distractions."
         ],
-        "ja_summary": "俳優で映画監督のクリント・イーストウッド氏が、カリフォルニア州の自宅において96歳で自然死のため死去しました。70年以上にわたるキャリアで60本以上の映画に出演し、「荒野の用心棒」や「ダーティハリー」などの名作で国際的スターとなりました。監督としても「許されざる者」や「ミリオンダラー・ベイビー」で計4つのアカデミー賞を受賞するなど大きな偉業を成し遂げました。訃報を受け、スティーヴン・スピルバーグ監督やアーノルド・シュワルツェネッガー氏ら多くのハリウッド関係者や政治家が哀悼の意を表しています。",
+        "ja_summary": "ある父親が10歳になる娘の誕生日に、Retradiscという現代版のポータブルCDプレーヤーをプレゼントしました。彼は娘をスマートフォンなどの画面から遠ざけ、自身が90年代に体験したような実体メディアで音楽を楽しむ機会を与えたいと考えました。この製品はレトロなデザインでありながら、Bluetooth接続や長いバッテリー持続時間などの最新機能を備えています。画面のタッチパネルではなく物理ボタン操作のため、シンプルで直感的に使用できます。娘はこの機器を大いに気に入り、スケートボードや散歩に持っていく計画を立てています。デジタル画面の誘惑なしに音楽へ集中できる選択肢として注目されています。",
         "vocab": [
           {
-            "word": "legendary",
-            "meaning_ja": "伝説的な、著名な",
-            "example_en": "Legendary actor and director Clint Eastwood has died of natural causes at the age of 96."
+            "word": "portable",
+            "meaning_ja": "持ち運び可能な、ポータブルの",
+            "example_en": "A father bought his ten-year-old daughter a modern portable CD player called the Retradisc for her birthday."
           },
           {
-            "word": "iconic",
-            "meaning_ja": "象徴的な、非常に有名な",
-            "example_en": "He appeared in more than 60 films over seven decades, becoming famous for his iconic Western and crime roles."
+            "word": "reduce",
+            "meaning_ja": "減らす、削減する",
+            "example_en": "He chose this device to reduce her screen time and introduce her to physical media."
           },
           {
-            "word": "acclaimed",
-            "meaning_ja": "高く評価された、絶賛された",
-            "example_en": "Eastwood also became an acclaimed director who won four Oscar awards for his films Unforgiven and Million Dollar Baby."
+            "word": "feature",
+            "meaning_ja": "特徴、機能（動詞：備えている）",
+            "example_en": "The device combines retro design with modern features, such as Bluetooth connectivity and long battery life."
           },
           {
-            "word": "tribute",
-            "meaning_ja": "賛辞、哀悼の言葉",
-            "example_en": "Following the news of his passing, many Hollywood stars paid tribute to his extraordinary talent and guidance."
+            "word": "intuitive",
+            "meaning_ja": "直感的な",
+            "example_en": "It also features tactile buttons rather than a scrollable touchscreen, making listening simple and intuitive."
           },
           {
-            "word": "independence",
-            "meaning_ja": "独立性、独自性",
-            "example_en": "Fellow filmmakers praised his authentic style, generosity, and unique artistic independence."
+            "word": "embrace",
+            "meaning_ja": "受容する、喜んで受け入れる",
+            "example_en": "His daughter quickly embraced the gadget, planning to take it on walks and skateboarding trips."
           }
         ],
         "level": "B2",
-        "discussion_starter": "Which Clint Eastwood movie or character do you think had the biggest influence on global cinema, and why?"
+        "discussion_starter": "Do you think offline technology like CD players or digital cameras can help children build better habits around media consumption?"
       },
       {
-        "title": "BBC appeals to UN against Iran after being called 'military target'",
-        "link": "https://www.bbc.co.uk/news/articles/cm5yy3yleev6o?at_medium=RSS&at_campaign=rss",
+        "title": "Harry Potter fans and critics give their verdicts on new TV show",
+        "link": "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo?at_medium=RSS&at_campaign=rss",
         "source": "BBC Entertainment & Arts",
-        "published": "Wed, 23 Dec 2026 20:17:22 GMT",
-        "headline_ja": "イランから「軍事標的」と名指しされたBBC、国連に緊急申し立て",
+        "published": "Fri, 25 Dec 2026 17:42:42 GMT",
+        "headline_ja": "新作ドラマ版『ハリー・ポッター』が配信開始、ファンと批評家の評価は賛否両論",
         "en_summary": [
-          "The BBC has filed an urgent appeal with the United Nations after Iran labeled it a military target.",
-          "Iranian authorities recently declared the broadcaster a hostile network under new espionage laws.",
-          "Consequently, BBC Persian journalists face severe death threats, harassment, and intelligence operations aimed at silencing them.",
-          "The BBC emphasized that targeting journalists violates international law and constitutes a serious war crime.",
-          "In addition, family members living in Iran are being harassed to pressure exiled staff.",
-          "Media organizations are now calling on the international community to protect independent reporting."
+          "HBO Max has released the first two episodes of the long-awaited Harry Potter television series.",
+          "The ambitious project plans to adapt all seven books over a ten-year period.",
+          "Dedicated fans praised the initial episodes for being faithful to the original books and incorporating extra character backstories.",
+          "Some viewers noted that the show is funnier and more realistic than the original feature films.",
+          "However, critical reactions remain mixed, with some reviewers feeling it lacks the original cinematic magic.",
+          "Weekly episodes will continue to air as the creators measure audience responses to this expanded adaptation."
         ],
-        "ja_summary": "BBCはイラン当局から「軍事標的」および「敵対的メディア」と指名されたことを受け、国連に緊急申し立てを行いました。イランでは新スパイ法のもとで報道機関への弾圧が強まっており、問われた罪によっては死刑が適用されるおそれもあります。BBCペルシャ語放送の記者やその家族に対しては、死亡脅迫やハッキング、身柄確保を狙った圧力などの嫌がらせが深刻化しています。BBC側はジャーナリストを標的にすることは戦争犯罪にあたると強調し、国際社会に独立した報道を守る強硬な対応を求めています。",
+        "ja_summary": "HBO Maxにて、期待を集めていた『ハリー・ポッター』の新作TVシリーズの最初の2話が配信されました。この長期的プロジェクトは、全7巻の原作を10年かけて映像化する計画です。熱心なファンの多くは、原作に忠実であり、映画で描かれなかったキャラクターの背景が盛り込まれている点を高く評価しています。また、映画版よりもコミカルでリアリティがあるという好意的な意見もあります。一方で、映画版ほどの魔法のような魅力がないと指摘する批評家の声もあり、評価は賛否両論です。今後も毎週新しいエピソードが公開される予定です。",
         "vocab": [
           {
-            "word": "appeal",
-            "meaning_ja": "申し立て、訴え",
-            "example_en": "The BBC has filed an urgent appeal with the United Nations after Iran labeled it a military target."
+            "word": "ambitious",
+            "meaning_ja": "野心的な、大規模な",
+            "example_en": "The ambitious project plans to adapt all seven books over a ten-year period."
           },
           {
-            "word": "espionage",
-            "meaning_ja": "スパイ活動",
-            "example_en": "Iranian authorities recently declared the broadcaster a hostile network under new espionage laws."
+            "word": "faithful",
+            "meaning_ja": "忠実な、原作通りの",
+            "example_en": "Dedicated fans praised the initial episodes for being faithful to the original books and incorporating extra character backstories."
           },
           {
-            "word": "harassment",
-            "meaning_ja": "嫌がらせ、脅迫行為",
-            "example_en": "Consequently, BBC Persian journalists face severe death threats, harassment, and intelligence operations aimed at silencing them."
+            "word": "realistic",
+            "meaning_ja": "現実的な、リアルな",
+            "example_en": "Some viewers noted that the show is funnier and more realistic than the original feature films."
           },
           {
-            "word": "constitutes",
-            "meaning_ja": "〜に該当する、〜を構成する",
-            "example_en": "The BBC emphasized that targeting journalists violates international law and constitutes a serious war crime."
-          },
-          {
-            "word": "exiled",
-            "meaning_ja": "国外に退去した、亡命中の",
-            "example_en": "In addition, family members living in Iran are being harassed to pressure exiled staff."
+            "word": "critical",
+            "meaning_ja": "批評家の、批判的な",
+            "example_en": "However, critical reactions remain mixed, with some reviewers feeling it lacks the original cinematic magic."
           }
         ],
-        "level": "C1",
-        "discussion_starter": "How should international bodies and governments respond to states that threaten journalists operating from outside their borders?"
+        "level": "B2",
+        "discussion_starter": "Why do you think entertainment companies choose to remake popular movies into TV series rather than creating original stories?"
       }
     ]
   }
