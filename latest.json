@@ -1,271 +1,276 @@
 {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "model": "gemini-3.6-flash",
   "categories": {
     "business": [
       {
-        "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
-        "link": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
+        "title": "China warns of global economic chaos over US chip law",
+        "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
         "source": "BBC Business",
-        "published": "Thu, 24 Dec 2026 15:28:06 GMT",
-        "headline_ja": "英たばこ大手インペリアル、300億ポンドの買収提案受け入れへ　英株式市場脱退の懸念",
+        "published": "Fri, 25 Dec 2026 14:01:20 GMT",
+        "headline_ja": "中国、米国の半導体規制法案による世界経済の混乱を警告",
         "en_summary": [
-          "Imperial Brands is considering a £30bn takeover offer from a US and Japanese business consortium.",
-          "The British tobacco company has rejected four previous bids but is now minded to accept the new price.",
-          "Altria and Japan Tobacco want to combine forces to expand into new markets as global smoking rates decline.",
-          "If the deal goes ahead, Imperial Brands will leave the UK stock market by early next year.",
-          "Analysts warn that losing such a large firm would be another major blow to the London stock exchange.",
-          "A final decision on the transaction is expected by mid-January after further talks with shareholders and staff."
+          "The United States passed new laws imposing stricter controls on computer chip exports to protect its technology.",
+          "China strongly criticized the move, warning it could cause severe disruption in global supply chains.",
+          "Chinese officials also threatened to take countermeasures to protect their national trade interests.",
+          "US President Donald Trump acknowledged that the legislation might trigger a large-scale trade war.",
+          "This dispute jeopardizes a recent agreement regarding rare earth mineral supplies from China.",
+          "International partners like the European Union and Japan also expressed concerns about lost business opportunities."
         ],
-        "ja_summary": "英たばこ大手のインペリアル・ブランズ取締役会は、米アルトリアと日本たばこ産業（JT）による300億ポンドの買収提案を受け入れる意向を示しました。同社は過去4回の提案を拒否していましたが、新条件の支持に傾いています。世界的な喫煙率の低下に伴い、両社は提携を通じて新市場開拓や電子たばこ等の代替品分野を強化する狙いです。買収が成立すれば同社はロンドン証券取引所から上場廃止となります。近年大型上場企業の離脱が続く同市場にとって、高配当銘柄の失出は大きな打撃です。最終決定は株主や従業員との協議を経て1月中旬までに行われる見込みです。",
+        "ja_summary": "米議会が半導体輸出に対する管理を強化する法案を可決したのを受け、中国政府は国際的なサプライチェーンに深刻な混乱が生じると強く反発しました。中国は自国の利益を守るために対抗措置をとる方針を示しています。トランプ米大統領は法案に署名する意向を示す一方、大規模な貿易戦争を引き起こす可能性を認めました。今回の対立により、レアアース供給を巡る米中間の停滞回避の協定が危機に瀕しています。また、ASMLなどの欧州企業や日本企業も中国への販売減少による悪影響を懸念しています。",
         "vocab": [
-          {
-            "word": "consortium",
-            "meaning_ja": "共同企業体、コンソーシアム",
-            "example_en": "Imperial Brands is considering a £30bn takeover offer from a US and Japanese business consortium."
-          },
-          {
-            "word": "minded",
-            "meaning_ja": "〜する意向がある、〜に傾いている",
-            "example_en": "The British tobacco company has rejected four previous bids but is now minded to accept the new price."
-          },
-          {
-            "word": "combine forces",
-            "meaning_ja": "力を合わせる、提携する",
-            "example_en": "Altria and Japan Tobacco want to combine forces to expand into new markets as global smoking rates decline."
-          },
-          {
-            "word": "blow",
-            "meaning_ja": "打撃、ショック",
-            "example_en": "Analysts warn that losing such a large firm would be another major blow to the London stock exchange."
-          },
-          {
-            "word": "transaction",
-            "meaning_ja": "取引、買収案件",
-            "example_en": "A final decision on the transaction is expected by mid-January after further talks with shareholders and staff."
-          }
-        ],
-        "level": "B2",
-        "discussion_starter": "What impact do you think large foreign takeovers have on local financial markets and national economies?"
-      },
-      {
-        "title": "U.S. and China agree to extend their trade truce for 6 months",
-        "link": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce",
-        "source": "NPR Business",
-        "published": "Thu, 24 Dec 2026 01:33:05 -0500",
-        "headline_ja": "米中両国、貿易停戦を6か月間延長することで合意",
-        "en_summary": [
-          "The United States and China have agreed to extend their ongoing trade truce for an additional six months.",
-          "Under the agreement, both nations will maintain low tariff rates and ease export restrictions on critical materials like rare earths.",
-          "This decision follows a recent high-level summit between US President Donald Trump and Chinese leader Xi Jinping.",
-          "Officials stated that extending the deal helps prevent unnecessary economic disruption while key domestic industries recover.",
-          "However, new legislation passed by the US Congress targeting high-tech chip exports could create fresh friction between the countries.",
-          "Experts caution that underlying trade tensions might still escalate despite the temporary extension until July."
-        ],
-        "ja_summary": "米中両政府は、現在実施している貿易停戦を2027年7月まで6か月間延長することで合意しました。この合意により、両国は低水準の関税率を維持し、電気自動車や防衛機器に必要なレアアースなどの輸出規制を緩和します。今回の決定は、トランプ米大統領と中国の習近平国家主席による首脳会談を受けたものです。米高官らは経済的な混乱を避け、重要産業の復元に貢献すると評価しています。一方で、米議会が半導体輸出規制を強める法案を可決したことに対し中国側は反発しており、一時的な延長後も先端技術を巡る対立が再燃する懸念が残っています。",
-        "vocab": [
-          {
-            "word": "extend",
-            "meaning_ja": "延長する",
-            "example_en": "The United States and China have agreed to extend their ongoing trade truce for an additional six months."
-          },
-          {
-            "word": "critical",
-            "meaning_ja": "極めて重要な、不可欠な",
-            "example_en": "Under the agreement, both nations will maintain low tariff rates and ease export restrictions on critical materials like rare earths."
-          },
-          {
-            "word": "summit",
-            "meaning_ja": "首脳会談",
-            "example_en": "This decision follows a recent high-level summit between US President Donald Trump and Chinese leader Xi Jinping."
-          },
           {
             "word": "disruption",
             "meaning_ja": "混乱、中断",
-            "example_en": "Officials stated that extending the deal helps prevent unnecessary economic disruption while key domestic industries recover."
+            "example_en": "China strongly criticized the move, warning it could cause severe disruption in global supply chains."
           },
           {
-            "word": "friction",
-            "meaning_ja": "摩擦、あつれき",
-            "example_en": "However, new legislation passed by the US Congress targeting high-tech chip exports could create fresh friction between the countries."
+            "word": "countermeasure",
+            "meaning_ja": "対抗措置、対策",
+            "example_en": "Chinese officials also threatened to take countermeasures to protect their national trade interests."
+          },
+          {
+            "word": "trigger",
+            "meaning_ja": "～を引き起こす、誘発する",
+            "example_en": "US President Donald Trump acknowledged that the legislation might trigger a large-scale trade war."
+          },
+          {
+            "word": "jeopardize",
+            "meaning_ja": "～を危うくする、危険にさらす",
+            "example_en": "This dispute jeopardizes a recent agreement regarding rare earth mineral supplies from China."
           }
         ],
         "level": "B2",
-        "discussion_starter": "How do ongoing trade tensions and high-tech export controls between major powers affect global supply chains?"
+        "discussion_starter": "Do you think strict export controls on advanced technology are necessary for national security, or do they do more harm to the global economy?"
+      },
+      {
+        "title": "‘Into the unknown’: Cologne closure to end 100 years of Ford making cars in Germany",
+        "link": "https://www.theguardian.com/business/2026/dec/26/factory-closure-ford-cologne-niehl-germany",
+        "source": "Guardian Business",
+        "published": "Sat, 26 Dec 2026 13:00:23 GMT",
+        "headline_ja": "フォード、ドイツでの100年にわたる車生産に幕：ケルン工場の閉鎖発表",
+        "en_summary": [
+          "Ford announced it will end all vehicle production at its Cologne plant in Germany by June 2028.",
+          "The decision will result in approximately 2,300 job losses and cost the company two billion euros.",
+          "This closure ends a historic 100-year era of Ford manufacturing automobiles within the country.",
+          "Ford executives blamed high German manufacturing costs and strong competition from Chinese electric vehicle makers.",
+          "Weak demand for the company's newest electric models also contributed to the facility becoming unprofitable.",
+          "Local union leaders and workers expressed shock, feeling that European car manufacturing faces an uncertain future."
+        ],
+        "ja_summary": "米自動車大手のフォードは、ドイツのケルン工場での車両生産を2028年6月までに全面的に停止すると発表しました。この決定により2,300人の雇用が削減され、同社には20億ユーロのコストが発生します。これにより、1926年から続いてきたドイツにおけるフォードの100年の自動車製造の歴史が幕を閉じます。経営陣は、高い人件費やエネルギーコストに加え、価格競争力を持つ中国製電気自動車（EV）との激しい競争、自社EVの需要低迷が理由であると説明しています。労働組合や地域社会には強い衝撃と不安が広がっています。",
+        "vocab": [
+          {
+            "word": "closure",
+            "meaning_ja": "閉鎖",
+            "example_en": "This closure ends a historic 100-year era of Ford manufacturing automobiles within the country."
+          },
+          {
+            "word": "executive",
+            "meaning_ja": "幹部、経営陣",
+            "example_en": "Ford executives blamed high German manufacturing costs and strong competition from Chinese electric vehicle makers."
+          },
+          {
+            "word": "competition",
+            "meaning_ja": "競争、競合関係",
+            "example_en": "Ford executives blamed high German manufacturing costs and strong competition from Chinese electric vehicle makers."
+          },
+          {
+            "word": "unprofitable",
+            "meaning_ja": "採算が合わない、不採算の",
+            "example_en": "Weak demand for the company's newest electric models also contributed to the facility becoming unprofitable."
+          },
+          {
+            "word": "uncertain",
+            "meaning_ja": "不確実な、不透明な",
+            "example_en": "Local union leaders and workers expressed shock, feeling that European car manufacturing faces an uncertain future."
+          }
+        ],
+        "level": "B2",
+        "discussion_starter": "How can traditional Western automakers remain competitive against lower-cost electric vehicle manufacturers from China?"
       }
     ],
     "lifestyle": [
       {
-        "title": "Phone sick: can a weekend away at a silent retreat calm my algorithm-addled brain?",
-        "link": "https://www.theguardian.com/lifeandstyle/2026/dec/26/phone-sick-can-a-weekend-away-at-a-silent-retreat-calm-my-algorithm-addled-brain",
+        "title": "The silver dollar: why 50-plus influencers are fashion and beauty’s hottest ticket",
+        "link": "https://www.theguardian.com/media/2026/dec/26/silver-dollar-influencers-50-plus-influencers-fashion-beauty",
         "source": "Guardian Life & Style",
-        "published": "Fri, 25 Dec 2026 14:00:56 GMT",
-        "headline_ja": "デジタル中毒と燃え尽き症候群を防ぐ「サイレント・リトリート」体験記",
+        "published": "Sat, 26 Dec 2026 15:00:24 GMT",
+        "headline_ja": "50代以上のシニアインフルエンサーがファッション・美容業界で引っ張りだこに",
         "en_summary": [
-          "The author joined a two-night silent retreat near Sydney to take a break from digital devices.",
-          "Silent activities are becoming increasingly popular to help reduce anxiety and emotional stress.",
-          "Participants handed in their mobile phones and agreed not to speak during their stay.",
-          "Time was kept by the sound of a gong instead of regular clocks or schedules.",
-          "The retreat included yoga meditation and nature connection sessions inspired by a Japanese practice.",
-          "This quiet experience provided a rare opportunity to escape constant online noise and avoid burnout."
+          "Fashion and beauty brands are increasingly working with female influencers over fifty years old.",
+          "Older digital creators now receive long-term business deals because of their large following and high spending power.",
+          "Industry experts note that consumers prefer seeing products tested by people of their own age group.",
+          "Consequently, companies are expanding their marketing to target a much wider and older demographic.",
+          "However, some creators worry that realistic opportunities could be threatened by artificial intelligence online.",
+          "They warn that hyper-realistic AI figures could create unrealistic standards and hurt real older influencers."
         ],
-        "ja_summary": "著者はデジタル機器の過剰利用から離れるため、シドニー近郊での2泊のサイレント・リトリートに参加しました。最近では、不安軽減や感情の調整に役立つとして、静寂を楽しむアクティビティが世界的に人気を集めています。参加者はスマートフォンを預け、滞在中の会話も禁止されます。時計の代わりにゴングの音で行動が指示され、時間の概念からも解放されます。プログラムにはヨガ瞑想や、日本の習慣に着想を得た自然体験が含まれていました。この静かな週末は、絶え間ない情報から離れ、燃え尽き症候群を防ぐ貴重な機会となりました。",
+        "ja_summary": "ファッションや美容のブランドが、50代以上の女性インフルエンサーとの提携を増やしています。高齢のデジタルクリエイターは多くのフォロワーを抱え、購買力の高い同世代の消費者に強い影響力を持っています。消費者も自分と同じ年代の人が商品を使う姿を求めており、企業はより幅広い年齢層へとマーケティングを拡大しています。しかし、業界内からはAIによって生成された完璧な高齢者画像の増加に対する懸念の声も上がっています。非現実的な基準が作られることで、本物の高齢女性クリエイターの活躍の場が奪われるリスクが指摘されています。",
         "vocab": [
           {
-            "word": "retreat",
-            "meaning_ja": "リトリート、日常を離れた研修・静養",
-            "example_en": "The author joined a two-night silent retreat near Sydney to take a break from digital devices."
+            "word": "increasingly",
+            "meaning_ja": "ますます、ますます多く",
+            "example_en": "Fashion and beauty brands are increasingly working with female influencers over fifty years old."
           },
           {
-            "word": "anxiety",
-            "meaning_ja": "不安、心配",
-            "example_en": "Silent activities are becoming increasingly popular to help reduce anxiety and emotional stress."
+            "word": "spending power",
+            "meaning_ja": "購買力",
+            "example_en": "Older digital creators now receive long-term business deals because of their large following and high spending power."
           },
           {
-            "word": "schedule",
-            "meaning_ja": "スケジュール、予定",
-            "example_en": "Time was kept by the sound of a gong instead of regular clocks or schedules."
+            "word": "demographic",
+            "meaning_ja": "層、年齢層、人口統計的グループ",
+            "example_en": "Consequently, companies are expanding their marketing to target a much wider and older demographic."
           },
           {
-            "word": "burnout",
-            "meaning_ja": "燃え尽き症候群",
-            "example_en": "This quiet experience provided a rare opportunity to escape constant online noise and avoid burnout."
+            "word": "threaten",
+            "meaning_ja": "〜を脅かす",
+            "example_en": "However, some creators worry that realistic opportunities could be threatened by artificial intelligence online."
+          },
+          {
+            "word": "unrealistic",
+            "meaning_ja": "非現実的な",
+            "example_en": "They warn that hyper-realistic AI figures could create unrealistic standards and hurt real older influencers."
           }
         ],
         "level": "B2",
-        "discussion_starter": "Would you be willing to try a weekend silent retreat without your phone, and why or why not?"
+        "discussion_starter": "Do you think brands in your country are doing enough to market products to older consumers?"
       },
       {
-        "title": "‘Open the window afterwards’: how festive candles and incense could be a health risk",
-        "link": "https://www.theguardian.com/lifeandstyle/2026/dec/25/christmas-candles-incense-oil-diffusers-air-pollution-health-risk",
+        "title": "Cash for cachet: tech bros are buying their way into fashion and film",
+        "link": "https://www.theguardian.com/technology/2026/dec/26/tech-bros-buying-their-way-into-fashion-film-silicon-valley",
         "source": "Guardian Life & Style",
-        "published": "Fri, 25 Dec 2026 11:00:51 GMT",
-        "headline_ja": "アロマキャンドルやお香が及ぼす室内空気汚染と健康リスク",
+        "published": "Sat, 26 Dec 2026 11:00:22 GMT",
+        "headline_ja": "IT大物がファッションや映画業界に進出：富だけでなく「文化の洗練」を求める動き",
         "en_summary": [
-          "A recent London study found that using scented candles and incense can harm indoor air quality.",
-          "Researchers measured high levels of fine particulate matter in many bedrooms during the test.",
-          "Pollution levels in candle-using homes exceeded safety guidelines on nearly forty percent of monitored days.",
-          "Experts note that people spend most of their time indoors without realizing scent products release chemicals.",
-          "Exposure to these chemical compounds can trigger health issues like migraines and reduced lung function.",
-          "Experts advise improving home ventilation when using fragranced items to protect overall health."
+          "Wealthy tech leaders from Silicon Valley are investing heavily in the film and fashion industries.",
+          "In the past, tech moguls preferred casual clothes like simple hoodies and basic jeans.",
+          "Today, many executives are adopting high fashion and luxury cashmere to demonstrate their status.",
+          "This shift happens as tech companies acquire struggling Hollywood studios and sponsor major fashion events.",
+          "Experts observe that tech leaders now care more about what their clothing communicates to society.",
+          "As artificial intelligence expands, these founders seek to build cultural authority along with their financial power."
         ],
-        "ja_summary": "ロンドンで行われた調査により、アロマキャンドルやお香の使用が室内の空気質を著しく悪化させることが判明しました。研究チームが住宅を測定したところ、寝室などで微粒子物質の濃度の急上昇が確認されました。キャンドルを使用する家庭では、約40%の日で国際的な安全基準を超える汚染が記録されています。人々は人生の90%以上を室内で過ごしますが、香りの原因が化学物質であると意識していないことが多いと専門家は指摘します。これらの物質は頭痛や呼吸機能の低下を引き起こす可能性があるため、使用後の十分な換気が推奨されています。",
+        "ja_summary": "シリコンバレーのIT長者たちが、映画やファッションといったクリエイティブ業界への投資を強めています。かつてはパーカーとジーンズというカジュアルな服装が一般的でしたが、現在の経営幹部は高級なファッションを取り入れるようになっています。ハリウッドのスタジオ買収や大規模なファッションイベントの誘致など、IT資金の影響力は拡大しています。専門家は、彼らが服装を通じて自らの社会的地位や影響力を誇示しようとしていると指摘します。生成AIの台頭に伴い、ITビジネスのリーダーたちは巨万の富だけでなく、文化的な権威も獲得しようとしています。",
         "vocab": [
           {
-            "word": "indoor",
-            "meaning_ja": "室内の",
-            "example_en": "A recent London study found that using scented candles and incense can harm indoor air quality."
+            "word": "invest",
+            "meaning_ja": "投資する",
+            "example_en": "Wealthy tech leaders from Silicon Valley are investing heavily in the film and fashion industries."
           },
           {
-            "word": "fine particulate matter",
-            "meaning_ja": "微粒子状物質（PM2.5など）",
-            "example_en": "Researchers measured high levels of fine particulate matter in many bedrooms during the test."
+            "word": "executive",
+            "meaning_ja": "経営幹部、役員",
+            "example_en": "Today, many executives are adopting high fashion and luxury cashmere to demonstrate their status."
           },
           {
-            "word": "exceed",
-            "meaning_ja": "超える、上回る",
-            "example_en": "Pollution levels in candle-using homes exceeded safety guidelines on nearly forty percent of monitored days."
+            "word": "acquire",
+            "meaning_ja": "買収する、取得する",
+            "example_en": "This shift happens as tech companies acquire struggling Hollywood studios and sponsor major fashion events."
           },
           {
-            "word": "chemical",
-            "meaning_ja": "化学物質",
-            "example_en": "Experts note that people spend most of their time indoors without realizing scent products release chemicals."
+            "word": "communicate",
+            "meaning_ja": "（メッセージや印象を）伝える",
+            "example_en": "Experts observe that tech leaders now care more about what their clothing communicates to society."
           },
           {
-            "word": "ventilation",
-            "meaning_ja": "換気",
-            "example_en": "Experts advise improving home ventilation when using fragranced items to protect overall health."
+            "word": "authority",
+            "meaning_ja": "権威、影響力",
+            "example_en": "As artificial intelligence expands, these founders seek to build cultural authority along with their financial power."
           }
         ],
         "level": "B2",
-        "discussion_starter": "How often do you use scented candles or diffusers at home, and will this research change your habits?"
+        "discussion_starter": "How do you think the personal style of top business executives affects their company's image?"
       }
     ],
     "culture": [
       {
-        "title": "I gave my 10-year-old a CD player. It made her see music in a different light",
-        "link": "https://www.theguardian.com/thefilter-us/2026/dec/22/retradisc-portable-cd-player",
-        "source": "Guardian Culture",
-        "published": "Tue, 22 Dec 2026 20:15:12 GMT",
-        "headline_ja": "10歳の娘にCDプレーヤーを贈った結果、音楽への向き合い方が変化した理由",
+        "title": "Harry Potter HBO show streamed by 2.7m fans in UK as Christmas Day viewing falls on TV channels",
+        "link": "https://www.bbc.co.uk/news/articles/cm3ee3xqj5l3o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Entertainment & Arts",
+        "published": "Sat, 26 Dec 2026 16:34:51 GMT",
+        "headline_ja": "HBO新作『ハリー・ポッター』が英国で270万人視聴、クリスマス地上波テレビの視聴者減少が鮮明に",
         "en_summary": [
-          "A father bought his ten-year-old daughter a modern portable CD player called the Retradisc for her birthday.",
-          "He chose this device to reduce her screen time and introduce her to physical media.",
-          "The device combines retro design with modern features, such as Bluetooth connectivity and long battery life.",
-          "It also features tactile buttons rather than a scrollable touchscreen, making listening simple and intuitive.",
-          "His daughter quickly embraced the gadget, planning to take it on walks and skateboarding trips.",
-          "This update to classic audio tech offers children a focused way to enjoy music without digital distractions."
+          "Traditional Christmas Day television viewing habits in the UK are shifting toward online platforms.",
+          "The premiere of the new Harry Potter series attracted 2.7 million UK viewers on its first day.",
+          "It made history as the first streaming-only program to rank among the top ten most-watched Christmas shows.",
+          "Meanwhile, the King's annual Christmas message remained the most popular broadcast with over five million viewers.",
+          "Overall TV viewership on Christmas Day continues a long-term decline compared to past years.",
+          "This trend highlights how streaming content is replacing conventional television broadcasts during holiday periods."
         ],
-        "ja_summary": "ある父親が10歳になる娘の誕生日に、Retradiscという現代版のポータブルCDプレーヤーをプレゼントしました。彼は娘をスマートフォンなどの画面から遠ざけ、自身が90年代に体験したような実体メディアで音楽を楽しむ機会を与えたいと考えました。この製品はレトロなデザインでありながら、Bluetooth接続や長いバッテリー持続時間などの最新機能を備えています。画面のタッチパネルではなく物理ボタン操作のため、シンプルで直感的に使用できます。娘はこの機器を大いに気に入り、スケートボードや散歩に持っていく計画を立てています。デジタル画面の誘惑なしに音楽へ集中できる選択肢として注目されています。",
+        "ja_summary": "英国のクリスマスにおける伝統的なテレビ視聴習慣に変化が生じています。HBO Maxの新作ドラマ『ハリー・ポッター』の第1話は配信初日に英国で270万人以上に視聴され、配信専用番組として初めて当日の視聴率トップ10に入る快挙を成し遂げました。一方、国王チャールズ3世の恒例のクリスマスメッセージは合算で500万人以上を集め首位を維持しました。しかし全体として地上波テレビのクリスマス視聴者数は長期的な減少傾向にあり、高視聴率を誇る番組数は減少しています。休日のエンターテインメント消費が配信サービスへ大きく移行していることが示されています。",
         "vocab": [
           {
-            "word": "portable",
-            "meaning_ja": "持ち運び可能な、ポータブルの",
-            "example_en": "A father bought his ten-year-old daughter a modern portable CD player called the Retradisc for her birthday."
+            "word": "shift",
+            "meaning_ja": "移行する、変化する",
+            "example_en": "Traditional Christmas Day television viewing habits in the UK are shifting toward online platforms."
           },
           {
-            "word": "reduce",
-            "meaning_ja": "減らす、削減する",
-            "example_en": "He chose this device to reduce her screen time and introduce her to physical media."
+            "word": "premiere",
+            "meaning_ja": "初公開、初回放送",
+            "example_en": "The premiere of the new Harry Potter series attracted 2.7 million UK viewers on its first day."
           },
           {
-            "word": "feature",
-            "meaning_ja": "特徴、機能（動詞：備えている）",
-            "example_en": "The device combines retro design with modern features, such as Bluetooth connectivity and long battery life."
+            "word": "rank",
+            "meaning_ja": "ランクインする、位置する",
+            "example_en": "It made history as the first streaming-only program to rank among the top ten most-watched Christmas shows."
           },
           {
-            "word": "intuitive",
-            "meaning_ja": "直感的な",
-            "example_en": "It also features tactile buttons rather than a scrollable touchscreen, making listening simple and intuitive."
+            "word": "broadcast",
+            "meaning_ja": "放送、放送番組",
+            "example_en": "Meanwhile, the King's annual Christmas message remained the most popular broadcast with over five million viewers."
           },
           {
-            "word": "embrace",
-            "meaning_ja": "受容する、喜んで受け入れる",
-            "example_en": "His daughter quickly embraced the gadget, planning to take it on walks and skateboarding trips."
+            "word": "decline",
+            "meaning_ja": "減少、低下",
+            "example_en": "Overall TV viewership on Christmas Day continues a long-term decline compared to past years."
           }
         ],
         "level": "B2",
-        "discussion_starter": "Do you think offline technology like CD players or digital cameras can help children build better habits around media consumption?"
+        "discussion_starter": "How have your entertainment consumption habits changed during holiday periods over the last few years?"
       },
       {
-        "title": "Harry Potter fans and critics give their verdicts on new TV show",
-        "link": "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo?at_medium=RSS&at_campaign=rss",
+        "title": "Wham's Last Christmas makes history as the 75th Christmas number one",
+        "link": "https://www.bbc.co.uk/news/articles/cqy778zkn448o?at_medium=RSS&at_campaign=rss",
         "source": "BBC Entertainment & Arts",
-        "published": "Fri, 25 Dec 2026 17:42:42 GMT",
-        "headline_ja": "新作ドラマ版『ハリー・ポッター』が配信開始、ファンと批評家の評価は賛否両論",
+        "published": "Fri, 25 Dec 2026 15:19:36 GMT",
+        "headline_ja": "ワム！の「ラスト・クリスマス」が史上初3度目の全英クリスマス首位、ストリーミング時代に名曲が快挙",
         "en_summary": [
-          "HBO Max has released the first two episodes of the long-awaited Harry Potter television series.",
-          "The ambitious project plans to adapt all seven books over a ten-year period.",
-          "Dedicated fans praised the initial episodes for being faithful to the original books and incorporating extra character backstories.",
-          "Some viewers noted that the show is funnier and more realistic than the original feature films.",
-          "However, critical reactions remain mixed, with some reviewers feeling it lacks the original cinematic magic.",
-          "Weekly episodes will continue to air as the creators measure audience responses to this expanded adaptation."
+          "Wham!'s festive classic \"Last Christmas\" achieved the UK Christmas number one spot for a historic third time.",
+          "The track collected nearly 20 million streams in a week during a fan campaign honoring George Michael.",
+          "A special vinyl re-release helped the song outperform its closest competitor by almost 30 percent.",
+          "All proceeds from the sales are distributed to charitable causes via the George Michael Fund.",
+          "Older tracks continue to dominate the holiday charts because streaming services favor nostalgia.",
+          "As a result, newly composed Christmas songs face significant challenges in reaching top chart positions."
         ],
-        "ja_summary": "HBO Maxにて、期待を集めていた『ハリー・ポッター』の新作TVシリーズの最初の2話が配信されました。この長期的プロジェクトは、全7巻の原作を10年かけて映像化する計画です。熱心なファンの多くは、原作に忠実であり、映画で描かれなかったキャラクターの背景が盛り込まれている点を高く評価しています。また、映画版よりもコミカルでリアリティがあるという好意的な意見もあります。一方で、映画版ほどの魔法のような魅力がないと指摘する批評家の声もあり、評価は賛否両論です。今後も毎週新しいエピソードが公開される予定です。",
+        "ja_summary": "ワム！の代表曲「ラスト・クリスマス」が、同一録音として史上初めて3回目の全英クリスマス・チャート1位を獲得しました。ジョージ・マイケルの没後10年を記念したファンの運動や限定レコードの再発が後押しし、1週間で約2,000万回の再生数を記録しました。本楽曲は累計6億6,000万回以上再生された英国史上最高のクリスマス曲となり、全収益は慈善基金へ寄付されます。近年はストリーミングの浸透に伴うノスタルジー志向により過去の名曲がチャートを独占する傾向が強く、新曲が上位に入るハードルは高くなっています。",
         "vocab": [
           {
-            "word": "ambitious",
-            "meaning_ja": "野心的な、大規模な",
-            "example_en": "The ambitious project plans to adapt all seven books over a ten-year period."
+            "word": "classic",
+            "meaning_ja": "定番の名曲、名作",
+            "example_en": "Wham!'s festive classic \"Last Christmas\" achieved the UK Christmas number one spot for a historic third time."
           },
           {
-            "word": "faithful",
-            "meaning_ja": "忠実な、原作通りの",
-            "example_en": "Dedicated fans praised the initial episodes for being faithful to the original books and incorporating extra character backstories."
+            "word": "campaign",
+            "meaning_ja": "運動、キャンペーン",
+            "example_en": "The track collected nearly 20 million streams in a week during a fan campaign honoring George Michael."
           },
           {
-            "word": "realistic",
-            "meaning_ja": "現実的な、リアルな",
-            "example_en": "Some viewers noted that the show is funnier and more realistic than the original feature films."
+            "word": "outperform",
+            "meaning_ja": "〜を上回る、凌駕する",
+            "example_en": "A special vinyl re-release helped the song outperform its closest competitor by almost 30 percent."
           },
           {
-            "word": "critical",
-            "meaning_ja": "批評家の、批判的な",
-            "example_en": "However, critical reactions remain mixed, with some reviewers feeling it lacks the original cinematic magic."
+            "word": "proceeds",
+            "meaning_ja": "収益金、売上高",
+            "example_en": "All proceeds from the sales are distributed to charitable causes via the George Michael Fund."
+          },
+          {
+            "word": "dominate",
+            "meaning_ja": "独占する、支配する",
+            "example_en": "Older tracks continue to dominate the holiday charts because streaming services favor nostalgia."
           }
         ],
         "level": "B2",
-        "discussion_starter": "Why do you think entertainment companies choose to remake popular movies into TV series rather than creating original stories?"
+        "discussion_starter": "Why do you think nostalgic music and classic holiday songs remain so popular compared to newly released music?"
       }
     ]
   }
