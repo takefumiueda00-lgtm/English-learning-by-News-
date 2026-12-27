@@ -1,276 +1,278 @@
 {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "model": "gemini-3.6-flash",
   "categories": {
     "business": [
       {
-        "title": "China warns of global economic chaos over US chip law",
-        "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Business",
-        "published": "Fri, 25 Dec 2026 14:01:20 GMT",
-        "headline_ja": "中国、米国の半導体規制法案による世界経済の混乱を警告",
+        "title": "How AI companies can avoid paying their fair share",
+        "link": "https://www.npr.org/sections/planet-money/2026/12/25/nx-s1-6090043/how-ai-companies-can-avoid-paying-their-fair-share",
+        "source": "NPR Business",
+        "published": "Fri, 25 Dec 2026 07:00:00 -0500",
+        "headline_ja": "AI企業が妥当な税負担を回避する仕組みとは",
         "en_summary": [
-          "The United States passed new laws imposing stricter controls on computer chip exports to protect its technology.",
-          "China strongly criticized the move, warning it could cause severe disruption in global supply chains.",
-          "Chinese officials also threatened to take countermeasures to protect their national trade interests.",
-          "US President Donald Trump acknowledged that the legislation might trigger a large-scale trade war.",
-          "This dispute jeopardizes a recent agreement regarding rare earth mineral supplies from China.",
-          "International partners like the European Union and Japan also expressed concerns about lost business opportunities."
+          "A new report explains how artificial intelligence firms can reduce their U.S. tax burden.",
+          "The paper outlines nine strategies that allow these businesses to leverage existing tax rules.",
+          "As a result, the industry holds a unique position to avoid paying a fair share of taxes."
         ],
-        "ja_summary": "米議会が半導体輸出に対する管理を強化する法案を可決したのを受け、中国政府は国際的なサプライチェーンに深刻な混乱が生じると強く反発しました。中国は自国の利益を守るために対抗措置をとる方針を示しています。トランプ米大統領は法案に署名する意向を示す一方、大規模な貿易戦争を引き起こす可能性を認めました。今回の対立により、レアアース供給を巡る米中間の停滞回避の協定が危機に瀕しています。また、ASMLなどの欧州企業や日本企業も中国への販売減少による悪影響を懸念しています。",
+        "ja_summary": "新しい論文によると、人工知能（AI）業界は米国の税制を自社に都合よく利用できる特別な立場にあります。この調査報告では、企業が現在の税制を活用して自社の税負担を軽減し、正当な額の税金支払いを回避するための9つの方法が説明されています。",
         "vocab": [
           {
-            "word": "disruption",
-            "meaning_ja": "混乱、中断",
-            "example_en": "China strongly criticized the move, warning it could cause severe disruption in global supply chains."
+            "word": "firm",
+            "meaning_ja": "企業、会社",
+            "example_en": "A new report explains how artificial intelligence firms can reduce their U.S. tax burden."
           },
           {
-            "word": "countermeasure",
-            "meaning_ja": "対抗措置、対策",
-            "example_en": "Chinese officials also threatened to take countermeasures to protect their national trade interests."
+            "word": "tax burden",
+            "meaning_ja": "税負担",
+            "example_en": "A new report explains how artificial intelligence firms can reduce their U.S. tax burden."
           },
           {
-            "word": "trigger",
-            "meaning_ja": "～を引き起こす、誘発する",
-            "example_en": "US President Donald Trump acknowledged that the legislation might trigger a large-scale trade war."
+            "word": "outline",
+            "meaning_ja": "〜の要点を述べる、概説する",
+            "example_en": "The paper outlines nine strategies that allow these businesses to leverage existing tax rules."
           },
           {
-            "word": "jeopardize",
-            "meaning_ja": "～を危うくする、危険にさらす",
-            "example_en": "This dispute jeopardizes a recent agreement regarding rare earth mineral supplies from China."
+            "word": "leverage",
+            "meaning_ja": "〜を活用する、利用する",
+            "example_en": "The paper outlines nine strategies that allow these businesses to leverage existing tax rules."
+          },
+          {
+            "word": "unique",
+            "meaning_ja": "独特な、独自の",
+            "example_en": "As a result, the industry holds a unique position to avoid paying a fair share of taxes."
           }
         ],
-        "level": "B2",
-        "discussion_starter": "Do you think strict export controls on advanced technology are necessary for national security, or do they do more harm to the global economy?"
+        "level": "B1",
+        "discussion_starter": "Do you think governments should create new tax regulations specifically for AI companies?"
       },
       {
-        "title": "‘Into the unknown’: Cologne closure to end 100 years of Ford making cars in Germany",
-        "link": "https://www.theguardian.com/business/2026/dec/26/factory-closure-ford-cologne-niehl-germany",
-        "source": "Guardian Business",
-        "published": "Sat, 26 Dec 2026 13:00:23 GMT",
-        "headline_ja": "フォード、ドイツでの100年にわたる車生産に幕：ケルン工場の閉鎖発表",
+        "title": "Nvidia to hire first-ever compliance officer after scandal",
+        "link": "https://www.npr.org/2026/12/22/nx-s1-6078543-e1/nvidia-to-hire-first-ever-compliance-officer-after-scandal",
+        "source": "NPR Business",
+        "published": "Tue, 22 Dec 2026 17:05:39 -0500",
+        "headline_ja": "エヌビディアが不祥事を受け初の最高コンプライアンス責任者を起用へ",
         "en_summary": [
-          "Ford announced it will end all vehicle production at its Cologne plant in Germany by June 2028.",
-          "The decision will result in approximately 2,300 job losses and cost the company two billion euros.",
-          "This closure ends a historic 100-year era of Ford manufacturing automobiles within the country.",
-          "Ford executives blamed high German manufacturing costs and strong competition from Chinese electric vehicle makers.",
-          "Weak demand for the company's newest electric models also contributed to the facility becoming unprofitable.",
-          "Local union leaders and workers expressed shock, feeling that European car manufacturing faces an uncertain future."
+          "Nvidia announced plans to hire its first chief compliance officer following a recent scandal.",
+          "The decision comes after questions arose regarding the leadership of CEO Jensen Huang.",
+          "Compliance officers help companies follow laws, enforce ethics rules, and prevent unethical behavior.",
+          "Although Nvidia already has compliance workers, it previously lacked an executive in a dedicated leadership role.",
+          "Some industry experts doubt the new hire will solve the company's legal and ethical problems.",
+          "They note that top executives themselves are the main source of trouble, making the job undesirable for candidates."
         ],
-        "ja_summary": "米自動車大手のフォードは、ドイツのケルン工場での車両生産を2028年6月までに全面的に停止すると発表しました。この決定により2,300人の雇用が削減され、同社には20億ユーロのコストが発生します。これにより、1926年から続いてきたドイツにおけるフォードの100年の自動車製造の歴史が幕を閉じます。経営陣は、高い人件費やエネルギーコストに加え、価格競争力を持つ中国製電気自動車（EV）との激しい競争、自社EVの需要低迷が理由であると説明しています。労働組合や地域社会には強い衝撃と不安が広がっています。",
+        "ja_summary": "米エヌビディアは、ジェンスン・ファンCEOの指導力や不祥事を巡る問題を受け、同社初となる最高コンプライアンス責任者（CCO）を設ける計画を発表しました。コンプライアンス責任者は、法律の順守や倫理規定の維持、輸出管理などを担います。同社には専門の報告チームは存在したものの、経営幹部レベルの最高責任者は不在でした。しかし専門家は、トラブルの主な原因が最高経営陣や取締役会自身にあるため、CCOを置いても問題解決にはならず、優秀な人材がこの職を敬遠する可能性があると指摘しています。",
         "vocab": [
           {
-            "word": "closure",
-            "meaning_ja": "閉鎖",
-            "example_en": "This closure ends a historic 100-year era of Ford manufacturing automobiles within the country."
+            "word": "scandal",
+            "meaning_ja": "不祥事、スキャンダル",
+            "example_en": "Nvidia announced plans to hire its first chief compliance officer following a recent scandal."
           },
           {
-            "word": "executive",
-            "meaning_ja": "幹部、経営陣",
-            "example_en": "Ford executives blamed high German manufacturing costs and strong competition from Chinese electric vehicle makers."
+            "word": "compliance",
+            "meaning_ja": "法令順守、コンプライアンス",
+            "example_en": "Nvidia announced plans to hire its first chief compliance officer following a recent scandal."
           },
           {
-            "word": "competition",
-            "meaning_ja": "競争、競合関係",
-            "example_en": "Ford executives blamed high German manufacturing costs and strong competition from Chinese electric vehicle makers."
+            "word": "unethical",
+            "meaning_ja": "非倫理的な、道徳に反する",
+            "example_en": "Compliance officers help companies follow laws, enforce ethics rules, and prevent unethical behavior."
           },
           {
-            "word": "unprofitable",
-            "meaning_ja": "採算が合わない、不採算の",
-            "example_en": "Weak demand for the company's newest electric models also contributed to the facility becoming unprofitable."
+            "word": "dedicated",
+            "meaning_ja": "専任の、特化した",
+            "example_en": "Although Nvidia already has compliance workers, it previously lacked an executive in a dedicated leadership role."
           },
           {
-            "word": "uncertain",
-            "meaning_ja": "不確実な、不透明な",
-            "example_en": "Local union leaders and workers expressed shock, feeling that European car manufacturing faces an uncertain future."
+            "word": "undesirable",
+            "meaning_ja": "望ましくない、避けたい",
+            "example_en": "They note that top executives themselves are the main source of trouble, making the job undesirable for candidates."
           }
         ],
         "level": "B2",
-        "discussion_starter": "How can traditional Western automakers remain competitive against lower-cost electric vehicle manufacturers from China?"
+        "discussion_starter": "What steps can a company take to ensure that top executives follow strict ethical standards?"
       }
     ],
     "lifestyle": [
       {
-        "title": "The silver dollar: why 50-plus influencers are fashion and beauty’s hottest ticket",
-        "link": "https://www.theguardian.com/media/2026/dec/26/silver-dollar-influencers-50-plus-influencers-fashion-beauty",
-        "source": "Guardian Life & Style",
-        "published": "Sat, 26 Dec 2026 15:00:24 GMT",
-        "headline_ja": "50代以上のシニアインフルエンサーがファッション・美容業界で引っ張りだこに",
+        "title": "A growing movement urges people to mend their clothes instead of buying new",
+        "link": "https://www.npr.org/2026/12/25/nx-s1-6085477/a-growing-movement-urges-people-to-mend-their-clothes-instead-of-buying-new",
+        "source": "NPR Arts & Life",
+        "published": "Fri, 25 Dec 2026 19:35:23 -0500",
+        "headline_ja": "衣類を捨てずに修理して長く着る「修繕運動」が拡大",
         "en_summary": [
-          "Fashion and beauty brands are increasingly working with female influencers over fifty years old.",
-          "Older digital creators now receive long-term business deals because of their large following and high spending power.",
-          "Industry experts note that consumers prefer seeing products tested by people of their own age group.",
-          "Consequently, companies are expanding their marketing to target a much wider and older demographic.",
-          "However, some creators worry that realistic opportunities could be threatened by artificial intelligence online.",
-          "They warn that hyper-realistic AI figures could create unrealistic standards and hurt real older influencers."
+          "A growing movement encourages people to repair their clothing rather than throwing it away.",
+          "Huge amounts of old clothes end up in landfills or get shipped overseas every year.",
+          "For example, one Goodwill center in Ohio receives 43 million pounds of textiles annually, but only half can be resold.",
+          "To reduce environmental waste, local groups and libraries are holding practical workshops to teach sewing skills.",
+          "Experts note that younger generations like Gen Z are driving this resurgence by choosing sustainable fashion options.",
+          "As awareness increases, more communities may adopt mending to keep garments wearable for much longer."
         ],
-        "ja_summary": "ファッションや美容のブランドが、50代以上の女性インフルエンサーとの提携を増やしています。高齢のデジタルクリエイターは多くのフォロワーを抱え、購買力の高い同世代の消費者に強い影響力を持っています。消費者も自分と同じ年代の人が商品を使う姿を求めており、企業はより幅広い年齢層へとマーケティングを拡大しています。しかし、業界内からはAIによって生成された完璧な高齢者画像の増加に対する懸念の声も上がっています。非現実的な基準が作られることで、本物の高齢女性クリエイターの活躍の場が奪われるリスクが指摘されています。",
+        "ja_summary": "服を捨てずに修理して長く着る「修繕運動」が広がりを見せています。毎年大量の古着が埋め立て地に処分される中、持続可能な社会を目指す動きが注目されています。例えば、オハイオ州の施設には年間約4300万ポンドの繊維製品が届きますが、再販売できるのは約半分にとどまります。この課題に対処するため、地域団体や図書館では裁縫技術を教えるワークショップが開催されています。特にZ世代を中心に環境意識が高まっており、洋服を修繕して大切に使う文化が復活しつつあります。",
         "vocab": [
           {
-            "word": "increasingly",
-            "meaning_ja": "ますます、ますます多く",
-            "example_en": "Fashion and beauty brands are increasingly working with female influencers over fifty years old."
+            "word": "repair",
+            "meaning_ja": "〜を修理・修繕する",
+            "example_en": "A growing movement encourages people to repair their clothing rather than throwing it away."
           },
           {
-            "word": "spending power",
-            "meaning_ja": "購買力",
-            "example_en": "Older digital creators now receive long-term business deals because of their large following and high spending power."
+            "word": "landfill",
+            "meaning_ja": "ゴミ埋め立て地",
+            "example_en": "Huge amounts of old clothes end up in landfills or get shipped overseas every year."
           },
           {
-            "word": "demographic",
-            "meaning_ja": "層、年齢層、人口統計的グループ",
-            "example_en": "Consequently, companies are expanding their marketing to target a much wider and older demographic."
+            "word": "textile",
+            "meaning_ja": "織物、繊維製品",
+            "example_en": "For example, one Goodwill center in Ohio receives 43 million pounds of textiles annually, but only half can be resold."
           },
           {
-            "word": "threaten",
-            "meaning_ja": "〜を脅かす",
-            "example_en": "However, some creators worry that realistic opportunities could be threatened by artificial intelligence online."
+            "word": "workshop",
+            "meaning_ja": "体験型講習会、ワークショップ",
+            "example_en": "To reduce environmental waste, local groups and libraries are holding practical workshops to teach sewing skills."
           },
           {
-            "word": "unrealistic",
-            "meaning_ja": "非現実的な",
-            "example_en": "They warn that hyper-realistic AI figures could create unrealistic standards and hurt real older influencers."
+            "word": "resurgence",
+            "meaning_ja": "復活、再起",
+            "example_en": "Experts note that younger generations like Gen Z are driving this resurgence by choosing sustainable fashion options."
           }
         ],
         "level": "B2",
-        "discussion_starter": "Do you think brands in your country are doing enough to market products to older consumers?"
+        "discussion_starter": "Do you repair your damaged clothes, or do you prefer buying new ones when they wear out?"
       },
       {
-        "title": "Cash for cachet: tech bros are buying their way into fashion and film",
-        "link": "https://www.theguardian.com/technology/2026/dec/26/tech-bros-buying-their-way-into-fashion-film-silicon-valley",
-        "source": "Guardian Life & Style",
-        "published": "Sat, 26 Dec 2026 11:00:22 GMT",
-        "headline_ja": "IT大物がファッションや映画業界に進出：富だけでなく「文化の洗練」を求める動き",
+        "title": "Faith leaders warn AI personhood would harm society",
+        "link": "https://www.npr.org/2026/12/25/nx-s1-6092077/faith-leaders-legal-personhood-ai-artificial-intelligence",
+        "source": "NPR Arts & Life",
+        "published": "Fri, 25 Dec 2026 17:23:20 -0500",
+        "headline_ja": "宗教指導者らが警告、AIへの法的権利付与は社会に悪影響",
         "en_summary": [
-          "Wealthy tech leaders from Silicon Valley are investing heavily in the film and fashion industries.",
-          "In the past, tech moguls preferred casual clothes like simple hoodies and basic jeans.",
-          "Today, many executives are adopting high fashion and luxury cashmere to demonstrate their status.",
-          "This shift happens as tech companies acquire struggling Hollywood studios and sponsor major fashion events.",
-          "Experts observe that tech leaders now care more about what their clothing communicates to society.",
-          "As artificial intelligence expands, these founders seek to build cultural authority along with their financial power."
+          "Diverse faith leaders have signed an open letter opposing legal personhood for artificial intelligence.",
+          "They warn that granting legal rights to AI could lead to emotional manipulation of users.",
+          "The letter also cautions that human relationships and family formation could be negatively affected.",
+          "Concerns grew after Delaware proposed allowing companies to be managed entirely by AI agents.",
+          "Critics argue such rules would protect tech corporations from being held liable for damages.",
+          "As public anxiety increases, several states and religious figures are urging stricter limits on AI development."
         ],
-        "ja_summary": "シリコンバレーのIT長者たちが、映画やファッションといったクリエイティブ業界への投資を強めています。かつてはパーカーとジーンズというカジュアルな服装が一般的でしたが、現在の経営幹部は高級なファッションを取り入れるようになっています。ハリウッドのスタジオ買収や大規模なファッションイベントの誘致など、IT資金の影響力は拡大しています。専門家は、彼らが服装を通じて自らの社会的地位や影響力を誇示しようとしていると指摘します。生成AIの台頭に伴い、ITビジネスのリーダーたちは巨万の富だけでなく、文化的な権威も獲得しようとしています。",
+        "ja_summary": "多様な宗教指導者たちが、人工知能（AI）に法的個人権を与えることに反対する公開書簡を発表しました。彼らは、AIに人権のような権利を認めると、利用者が感情的に操作される恐れがあると警告しています。また、この動きが人間同士の人間関係や家族の形成を損なう可能性も指摘されています。背景には、デラウェア州がAIのみで運営される企業の設立を認める法案を検討していることがあります。批判派は、企業が損害賠償責任から免れる危険性を懸念しており、法的規制を求める声が高まっています。",
         "vocab": [
           {
-            "word": "invest",
-            "meaning_ja": "投資する",
-            "example_en": "Wealthy tech leaders from Silicon Valley are investing heavily in the film and fashion industries."
+            "word": "legal",
+            "meaning_ja": "法律上の、法的な",
+            "example_en": "Diverse faith leaders have signed an open letter opposing legal personhood for artificial intelligence."
           },
           {
-            "word": "executive",
-            "meaning_ja": "経営幹部、役員",
-            "example_en": "Today, many executives are adopting high fashion and luxury cashmere to demonstrate their status."
+            "word": "manipulation",
+            "meaning_ja": "操作、誘導",
+            "example_en": "They warn that granting legal rights to AI could lead to emotional manipulation of users."
           },
           {
-            "word": "acquire",
-            "meaning_ja": "買収する、取得する",
-            "example_en": "This shift happens as tech companies acquire struggling Hollywood studios and sponsor major fashion events."
+            "word": "relationship",
+            "meaning_ja": "人間関係、関係性",
+            "example_en": "The letter also cautions that human relationships and family formation could be negatively affected."
           },
           {
-            "word": "communicate",
-            "meaning_ja": "（メッセージや印象を）伝える",
-            "example_en": "Experts observe that tech leaders now care more about what their clothing communicates to society."
+            "word": "propose",
+            "meaning_ja": "〜を提案する、発議する",
+            "example_en": "Concerns grew after Delaware proposed allowing companies to be managed entirely by AI agents."
           },
           {
-            "word": "authority",
-            "meaning_ja": "権威、影響力",
-            "example_en": "As artificial intelligence expands, these founders seek to build cultural authority along with their financial power."
+            "word": "liable",
+            "meaning_ja": "法的責任がある",
+            "example_en": "Critics argue such rules would protect tech corporations from being held liable for damages."
           }
         ],
         "level": "B2",
-        "discussion_starter": "How do you think the personal style of top business executives affects their company's image?"
+        "discussion_starter": "What legal boundaries or regulations do you think should be put in place for advanced AI systems?"
       }
     ],
     "culture": [
       {
-        "title": "Harry Potter HBO show streamed by 2.7m fans in UK as Christmas Day viewing falls on TV channels",
-        "link": "https://www.bbc.co.uk/news/articles/cm3ee3xqj5l3o?at_medium=RSS&at_campaign=rss",
+        "title": "Deluxe albums are keeping us hooked - for better or worse",
+        "link": "https://www.bbc.co.uk/news/articles/cwkgrr57p8l2o?at_medium=RSS&at_campaign=rss",
         "source": "BBC Entertainment & Arts",
-        "published": "Sat, 26 Dec 2026 16:34:51 GMT",
-        "headline_ja": "HBO新作『ハリー・ポッター』が英国で270万人視聴、クリスマス地上波テレビの視聴者減少が鮮明に",
+        "published": "Sun, 27 Dec 2026 07:36:04 GMT",
+        "headline_ja": "「デラックス盤」アルバムが音楽界で流行　収益拡大と作品価値を巡り賛否",
         "en_summary": [
-          "Traditional Christmas Day television viewing habits in the UK are shifting toward online platforms.",
-          "The premiere of the new Harry Potter series attracted 2.7 million UK viewers on its first day.",
-          "It made history as the first streaming-only program to rank among the top ten most-watched Christmas shows.",
-          "Meanwhile, the King's annual Christmas message remained the most popular broadcast with over five million viewers.",
-          "Overall TV viewership on Christmas Day continues a long-term decline compared to past years.",
-          "This trend highlights how streaming content is replacing conventional television broadcasts during holiday periods."
+          "Many famous musicians are releasing deluxe albums with extra tracks to boost their streaming numbers.",
+          "Data shows that these re-releases significantly increase listener interest in the original music.",
+          "However, music critics warn that some bonus songs are just low-quality leftover tracks.",
+          "For example, Taylor Swift faced harsh reviews for her additional songs, yet her album still returned to number one.",
+          "Some artists explain that selling extra songs is necessary to earn income in a costly industry.",
+          "Meanwhile, other musicians prefer to leave their completed projects unchanged."
         ],
-        "ja_summary": "英国のクリスマスにおける伝統的なテレビ視聴習慣に変化が生じています。HBO Maxの新作ドラマ『ハリー・ポッター』の第1話は配信初日に英国で270万人以上に視聴され、配信専用番組として初めて当日の視聴率トップ10に入る快挙を成し遂げました。一方、国王チャールズ3世の恒例のクリスマスメッセージは合算で500万人以上を集め首位を維持しました。しかし全体として地上波テレビのクリスマス視聴者数は長期的な減少傾向にあり、高視聴率を誇る番組数は減少しています。休日のエンターテインメント消費が配信サービスへ大きく移行していることが示されています。",
+        "ja_summary": "2026年の音楽業界では、追加曲を含んだ「デラックス盤」の再リリースが再生数やチャート順位を伸ばす手法として流行しています。データによると、デラックス盤の投入により元作品の視聴時間は大幅に増加します。一方で、単なる残り物の楽曲を追加しているだけだと批判する音楽評論家も存在します。テイラー・スウィフトのように厳しい評価を受けつつも首位を獲得する例がある中、背景には収益確保という現実的な理由を挙げるアーティストもいれば、完成した作品を変更したくないと考える歌手もおり、評価は分かれています。",
         "vocab": [
           {
-            "word": "shift",
-            "meaning_ja": "移行する、変化する",
-            "example_en": "Traditional Christmas Day television viewing habits in the UK are shifting toward online platforms."
+            "word": "release",
+            "meaning_ja": "〜を発売する、リリースする",
+            "example_en": "Data shows that these re-releases significantly increase listener interest in the original music."
           },
           {
-            "word": "premiere",
-            "meaning_ja": "初公開、初回放送",
-            "example_en": "The premiere of the new Harry Potter series attracted 2.7 million UK viewers on its first day."
+            "word": "significantly",
+            "meaning_ja": "大幅に、著しく",
+            "example_en": "Data shows that these re-releases significantly increase listener interest in the original music."
           },
           {
-            "word": "rank",
-            "meaning_ja": "ランクインする、位置する",
-            "example_en": "It made history as the first streaming-only program to rank among the top ten most-watched Christmas shows."
+            "word": "leftover",
+            "meaning_ja": "残り物、余り物",
+            "example_en": "However, music critics warn that some bonus songs are just low-quality leftover tracks."
           },
           {
-            "word": "broadcast",
-            "meaning_ja": "放送、放送番組",
-            "example_en": "Meanwhile, the King's annual Christmas message remained the most popular broadcast with over five million viewers."
+            "word": "income",
+            "meaning_ja": "収入、所得",
+            "example_en": "Some artists explain that selling extra songs is necessary to earn income in a costly industry."
           },
           {
-            "word": "decline",
-            "meaning_ja": "減少、低下",
-            "example_en": "Overall TV viewership on Christmas Day continues a long-term decline compared to past years."
+            "word": "project",
+            "meaning_ja": "作品、プロジェクト",
+            "example_en": "Meanwhile, other musicians prefer to leave their completed projects unchanged."
           }
         ],
         "level": "B2",
-        "discussion_starter": "How have your entertainment consumption habits changed during holiday periods over the last few years?"
+        "discussion_starter": "Do you think artists should release deluxe albums with extra tracks, or should they leave their original albums untouched?"
       },
       {
-        "title": "Wham's Last Christmas makes history as the 75th Christmas number one",
-        "link": "https://www.bbc.co.uk/news/articles/cqy778zkn448o?at_medium=RSS&at_campaign=rss",
+        "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
+        "link": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
         "source": "BBC Entertainment & Arts",
-        "published": "Fri, 25 Dec 2026 15:19:36 GMT",
-        "headline_ja": "ワム！の「ラスト・クリスマス」が史上初3度目の全英クリスマス首位、ストリーミング時代に名曲が快挙",
+        "published": "Sun, 27 Dec 2026 15:37:15 GMT",
+        "headline_ja": "カメルーンの会場で群衆事故　コンサート前に21人以上が死亡",
         "en_summary": [
-          "Wham!'s festive classic \"Last Christmas\" achieved the UK Christmas number one spot for a historic third time.",
-          "The track collected nearly 20 million streams in a week during a fan campaign honoring George Michael.",
-          "A special vinyl re-release helped the song outperform its closest competitor by almost 30 percent.",
-          "All proceeds from the sales are distributed to charitable causes via the George Michael Fund.",
-          "Older tracks continue to dominate the holiday charts because streaming services favor nostalgia.",
-          "As a result, newly composed Christmas songs face significant challenges in reaching top chart positions."
+          "At least 21 people died in a dangerous crowd crush before a concert in Cameroon.",
+          "The tragic incident occurred at a stadium where French rapper Tiakola was scheduled to perform.",
+          "More than 15,000 fans gathered, and people began pushing each other to get inside the venue.",
+          "Most of the victims who died or suffered injuries were reported to be young women.",
+          "Government officials held an emergency meeting after the disaster to investigate the cause of the crush.",
+          "The artist was on an African tour, but he has not yet made an official statement about the tragedy."
         ],
-        "ja_summary": "ワム！の代表曲「ラスト・クリスマス」が、同一録音として史上初めて3回目の全英クリスマス・チャート1位を獲得しました。ジョージ・マイケルの没後10年を記念したファンの運動や限定レコードの再発が後押しし、1週間で約2,000万回の再生数を記録しました。本楽曲は累計6億6,000万回以上再生された英国史上最高のクリスマス曲となり、全収益は慈善基金へ寄付されます。近年はストリーミングの浸透に伴うノスタルジー志向により過去の名曲がチャートを独占する傾向が強く、新曲が上位に入るハードルは高くなっています。",
+        "ja_summary": "カメルーンの首都ヤウンデのスタジアムで、フランス人ラッパーのチアコラ氏の公演前に群衆事故が発生し、少なくとも21人が死亡、31人が負傷しました。会場には予定されていた1万5000人を上回る観客が集まり、入場時に激しい押し合いが起きたと報じられています。犠牲者の多くは若い女性で、窒息や過密状態による失神が見られました。政府は緊急会議を開催し、事故原因の調査を進めています。今回の公演はアフリカツアーの一環でしたが、アーティスト側からの公式コメントはまだ出されていません。",
         "vocab": [
           {
-            "word": "classic",
-            "meaning_ja": "定番の名曲、名作",
-            "example_en": "Wham!'s festive classic \"Last Christmas\" achieved the UK Christmas number one spot for a historic third time."
+            "word": "tragic",
+            "meaning_ja": "悲劇的な、痛ましい",
+            "example_en": "The tragic incident occurred at a stadium where French rapper Tiakola was scheduled to perform."
           },
           {
-            "word": "campaign",
-            "meaning_ja": "運動、キャンペーン",
-            "example_en": "The track collected nearly 20 million streams in a week during a fan campaign honoring George Michael."
+            "word": "gather",
+            "meaning_ja": "集まる",
+            "example_en": "More than 15,000 fans gathered, and people began pushing each other to get inside the venue."
           },
           {
-            "word": "outperform",
-            "meaning_ja": "〜を上回る、凌駕する",
-            "example_en": "A special vinyl re-release helped the song outperform its closest competitor by almost 30 percent."
+            "word": "victim",
+            "meaning_ja": "被害者、犠牲者",
+            "example_en": "Most of the victims who died or suffered injuries were reported to be young women."
           },
           {
-            "word": "proceeds",
-            "meaning_ja": "収益金、売上高",
-            "example_en": "All proceeds from the sales are distributed to charitable causes via the George Michael Fund."
+            "word": "emergency",
+            "meaning_ja": "緊急の、非常時の",
+            "example_en": "Government officials held an emergency meeting after the disaster to investigate the cause of the crush."
           },
           {
-            "word": "dominate",
-            "meaning_ja": "独占する、支配する",
-            "example_en": "Older tracks continue to dominate the holiday charts because streaming services favor nostalgia."
+            "word": "statement",
+            "meaning_ja": "声明、コメント",
+            "example_en": "The artist was on an African tour, but he has not yet made an official statement about the tragedy."
           }
         ],
-        "level": "B2",
-        "discussion_starter": "Why do you think nostalgic music and classic holiday songs remain so popular compared to newly released music?"
+        "level": "B1",
+        "discussion_starter": "What safety measures should event organizers take to prevent crowd crushes at large concerts?"
       }
     ]
   }
