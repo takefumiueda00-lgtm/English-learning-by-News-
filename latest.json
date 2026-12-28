@@ -1,278 +1,280 @@
 {
-  "date": "2026-12-28",
-  "model": "gemini-3.6-flash",
+  "date": "2026-12-29",
+  "model": "gemini-3.5-flash-lite",
   "categories": {
     "business": [
       {
-        "title": "How AI companies can avoid paying their fair share",
-        "link": "https://www.npr.org/sections/planet-money/2026/12/25/nx-s1-6090043/how-ai-companies-can-avoid-paying-their-fair-share",
-        "source": "NPR Business",
-        "published": "Fri, 25 Dec 2026 07:00:00 -0500",
-        "headline_ja": "AI企業が妥当な税負担を回避する仕組みとは",
+        "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+        "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business",
+        "published": "Mon, 28 Dec 2026 08:29:23 GMT",
+        "headline_ja": "トランプ氏、AI半導体の対中輸出規制法案への署名を拒否",
         "en_summary": [
-          "A new report explains how artificial intelligence firms can reduce their U.S. tax burden.",
-          "The paper outlines nine strategies that allow these businesses to leverage existing tax rules.",
-          "As a result, the industry holds a unique position to avoid paying a fair share of taxes."
+          "US President Donald Trump stated he will not sign a new bill restricting AI chip exports to China.",
+          "Although he opposes the legislation, he plans to allow it to pass without his signature.",
+          "The bill aims to consolidate controls on semiconductor equipment sales to protect national security.",
+          "Trump warned that these restrictions could spark a trade war and damage the American economy.",
+          "He also sparked controversy by suggesting that Taiwan is part of China, drawing criticism from Taiwanese officials.",
+          "Experts believe Trump fears ruining his relationship with Chinese President Xi Jinping during trade negotiations."
         ],
-        "ja_summary": "新しい論文によると、人工知能（AI）業界は米国の税制を自社に都合よく利用できる特別な立場にあります。この調査報告では、企業が現在の税制を活用して自社の税負担を軽減し、正当な額の税金支払いを回避するための9つの方法が説明されています。",
+        "ja_summary": "トランプ米大統領は、中国へのAI半導体輸出を強く制限する新法案に署名しない意向を表明しました。この法案は国家安全保障の強化を目的に議会を通過したものですが、トランプ氏は米中関係に甚大な損害を与えるとして反対しています。ただし法案の成立自体は阻まず、無署名のまま成立させる方針です。また、トランプ氏が台湾を中国の一部を示唆する発言をしたことで台湾側が反発しています。専門家は、習近平国家主席との関係維持や今後の貿易交渉への悪影響を心配した判断だと分析しています。",
         "vocab": [
           {
-            "word": "firm",
-            "meaning_ja": "企業、会社",
-            "example_en": "A new report explains how artificial intelligence firms can reduce their U.S. tax burden."
+            "word": "restrict",
+            "meaning_ja": "制限する、規制する",
+            "example_en": "US President Donald Trump stated he will not sign a new bill restricting AI chip exports to China."
           },
           {
-            "word": "tax burden",
-            "meaning_ja": "税負担",
-            "example_en": "A new report explains how artificial intelligence firms can reduce their U.S. tax burden."
+            "word": "legislation",
+            "meaning_ja": "法律、法案",
+            "example_en": "Although he opposes the legislation, he plans to allow it to pass without his signature."
           },
           {
-            "word": "outline",
-            "meaning_ja": "〜の要点を述べる、概説する",
-            "example_en": "The paper outlines nine strategies that allow these businesses to leverage existing tax rules."
+            "word": "consolidate",
+            "meaning_ja": "統合する、一本化する",
+            "example_en": "The bill aims to consolidate controls on semiconductor equipment sales to protect national security."
           },
           {
-            "word": "leverage",
-            "meaning_ja": "〜を活用する、利用する",
-            "example_en": "The paper outlines nine strategies that allow these businesses to leverage existing tax rules."
+            "word": "controversy",
+            "meaning_ja": "物議、論争",
+            "example_en": "He also sparked controversy by suggesting that Taiwan is part of China, drawing criticism from Taiwanese officials."
           },
           {
-            "word": "unique",
-            "meaning_ja": "独特な、独自の",
-            "example_en": "As a result, the industry holds a unique position to avoid paying a fair share of taxes."
-          }
-        ],
-        "level": "B1",
-        "discussion_starter": "Do you think governments should create new tax regulations specifically for AI companies?"
-      },
-      {
-        "title": "Nvidia to hire first-ever compliance officer after scandal",
-        "link": "https://www.npr.org/2026/12/22/nx-s1-6078543-e1/nvidia-to-hire-first-ever-compliance-officer-after-scandal",
-        "source": "NPR Business",
-        "published": "Tue, 22 Dec 2026 17:05:39 -0500",
-        "headline_ja": "エヌビディアが不祥事を受け初の最高コンプライアンス責任者を起用へ",
-        "en_summary": [
-          "Nvidia announced plans to hire its first chief compliance officer following a recent scandal.",
-          "The decision comes after questions arose regarding the leadership of CEO Jensen Huang.",
-          "Compliance officers help companies follow laws, enforce ethics rules, and prevent unethical behavior.",
-          "Although Nvidia already has compliance workers, it previously lacked an executive in a dedicated leadership role.",
-          "Some industry experts doubt the new hire will solve the company's legal and ethical problems.",
-          "They note that top executives themselves are the main source of trouble, making the job undesirable for candidates."
-        ],
-        "ja_summary": "米エヌビディアは、ジェンスン・ファンCEOの指導力や不祥事を巡る問題を受け、同社初となる最高コンプライアンス責任者（CCO）を設ける計画を発表しました。コンプライアンス責任者は、法律の順守や倫理規定の維持、輸出管理などを担います。同社には専門の報告チームは存在したものの、経営幹部レベルの最高責任者は不在でした。しかし専門家は、トラブルの主な原因が最高経営陣や取締役会自身にあるため、CCOを置いても問題解決にはならず、優秀な人材がこの職を敬遠する可能性があると指摘しています。",
-        "vocab": [
-          {
-            "word": "scandal",
-            "meaning_ja": "不祥事、スキャンダル",
-            "example_en": "Nvidia announced plans to hire its first chief compliance officer following a recent scandal."
-          },
-          {
-            "word": "compliance",
-            "meaning_ja": "法令順守、コンプライアンス",
-            "example_en": "Nvidia announced plans to hire its first chief compliance officer following a recent scandal."
-          },
-          {
-            "word": "unethical",
-            "meaning_ja": "非倫理的な、道徳に反する",
-            "example_en": "Compliance officers help companies follow laws, enforce ethics rules, and prevent unethical behavior."
-          },
-          {
-            "word": "dedicated",
-            "meaning_ja": "専任の、特化した",
-            "example_en": "Although Nvidia already has compliance workers, it previously lacked an executive in a dedicated leadership role."
-          },
-          {
-            "word": "undesirable",
-            "meaning_ja": "望ましくない、避けたい",
-            "example_en": "They note that top executives themselves are the main source of trouble, making the job undesirable for candidates."
+            "word": "negotiation",
+            "meaning_ja": "交渉",
+            "example_en": "Experts believe Trump fears ruining his relationship with Chinese President Xi Jinping during trade negotiations."
           }
         ],
         "level": "B2",
-        "discussion_starter": "What steps can a company take to ensure that top executives follow strict ethical standards?"
+        "discussion_starter": "Do you think national security concerns should outweigh potential economic damage when regulating technology exports to foreign countries?"
+      },
+      {
+        "title": "Demand for cash jumps in Canada after cyber-attack warning",
+        "link": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business",
+        "published": "Thu, 24 Dec 2026 19:16:27 GMT",
+        "headline_ja": "カナダで現金需要が急増、サイバー攻撃への警戒呼びかけを受け",
+        "en_summary": [
+          "Demand for physical cash has increased in Canada following government advice on cyber-attacks.",
+          "Authorities advised citizens to keep extra cash in case digital banking systems suffer an outage.",
+          "As a result, some bank branches and cash machines experienced temporary shortages of bills.",
+          "Financial experts clarified that the issue is a logistics challenge rather than a bank solvency problem.",
+          "Industry representatives reassured the public that banks are working quickly to manage customer demand.",
+          "Meanwhile, officials reminded people that holding large amounts of cash at home raises risks like theft."
+        ],
+        "ja_summary": "カナダでサイバー攻撃によるオンライン決済の停止に備えるよう政府が呼びかけたことを受け、現金の引き出し需要が急増しています。多くの市民が銀行やATMに押し寄せたため、一部の店舗では紙幣が一時的に不足する事態が発生しました。業界団体や専門家は、今回の問題は銀行の支払能力の問題ではなく、物流や補給の遅れによるものだと説明しています。銀行側は現金需要の変動に対応するため速やかに供給を進めていると強調しました。一方で、当局は自宅に多額の現金を保管することは盗難などのリスクを伴うと注意を促しています。",
+        "vocab": [
+          {
+            "word": "physical",
+            "meaning_ja": "実物の、物理的な",
+            "example_en": "Demand for physical cash has increased in Canada following government advice on cyber-attacks."
+          },
+          {
+            "word": "outage",
+            "meaning_ja": "システム停止、停電",
+            "example_en": "Authorities advised citizens to keep extra cash in case digital banking systems suffer an outage."
+          },
+          {
+            "word": "shortage",
+            "meaning_ja": "不足、欠乏",
+            "example_en": "As a result, some bank branches and cash machines experienced temporary shortages of bills."
+          },
+          {
+            "word": "solvency",
+            "meaning_ja": "支払能力、返済能力",
+            "example_en": "Financial experts clarified that the issue is a logistics challenge rather than a bank solvency problem."
+          },
+          {
+            "word": "theft",
+            "meaning_ja": "盗難、窃盗",
+            "example_en": "Meanwhile, officials reminded people that holding large amounts of cash at home raises risks like theft."
+          }
+        ],
+        "level": "B2",
+        "discussion_starter": "How much physical cash do you usually keep at home for emergencies, and do you think digital-only banking poses significant risks?"
       }
     ],
     "lifestyle": [
       {
-        "title": "A growing movement urges people to mend their clothes instead of buying new",
-        "link": "https://www.npr.org/2026/12/25/nx-s1-6085477/a-growing-movement-urges-people-to-mend-their-clothes-instead-of-buying-new",
-        "source": "NPR Arts & Life",
-        "published": "Fri, 25 Dec 2026 19:35:23 -0500",
-        "headline_ja": "衣類を捨てずに修理して長く着る「修繕運動」が拡大",
+        "title": "Return, regift, resell: what to do with presents you don’t want",
+        "link": "https://www.theguardian.com/australia-news/2026/dec/29/return-regift-resale-what-to-do-with-presents-you-dont-want",
+        "source": "Guardian Life & Style",
+        "published": "Mon, 28 Dec 2026 14:00:22 GMT",
+        "headline_ja": "使わない贈り物の活用法：返品、再ギフト、転売",
         "en_summary": [
-          "A growing movement encourages people to repair their clothing rather than throwing it away.",
-          "Huge amounts of old clothes end up in landfills or get shipped overseas every year.",
-          "For example, one Goodwill center in Ohio receives 43 million pounds of textiles annually, but only half can be resold.",
-          "To reduce environmental waste, local groups and libraries are holding practical workshops to teach sewing skills.",
-          "Experts note that younger generations like Gen Z are driving this resurgence by choosing sustainable fashion options.",
-          "As awareness increases, more communities may adopt mending to keep garments wearable for much longer."
+          "Many people receive holiday gifts that they do not actually want or use.",
+          "In Australia, more than a quarter of people get unwanted Christmas presents every year.",
+          "These unused gifts cause consumers to waste over one billion dollars.",
+          "Although getting a refund can be difficult, there are alternative options available.",
+          "People can regift, resell, or find other creative ways to use these items.",
+          "Giving unwanted presents a new purpose helps prevent them from gathering dust."
         ],
-        "ja_summary": "服を捨てずに修理して長く着る「修繕運動」が広がりを見せています。毎年大量の古着が埋め立て地に処分される中、持続可能な社会を目指す動きが注目されています。例えば、オハイオ州の施設には年間約4300万ポンドの繊維製品が届きますが、再販売できるのは約半分にとどまります。この課題に対処するため、地域団体や図書館では裁縫技術を教えるワークショップが開催されています。特にZ世代を中心に環境意識が高まっており、洋服を修繕して大切に使う文化が復活しつつあります。",
+        "ja_summary": "多くの人が使わないクリスマスプレゼントを受け取っています。オーストラリアでは、毎年4分の1以上の人々が使わない贈り物を受け取っており、その総額は10億ドル以上の浪費になると推定されています。返金してもらうことが難しい場合でも、不用品を無駄にしないための選択肢は多く存在します。例えば、別の人に譲ったり転売したりすることで、贈り物に新しい活用法を見つけることができます。ホコリをかぶらせてしまう前に、別の形で有効活用することが推奨されています。",
         "vocab": [
           {
-            "word": "repair",
-            "meaning_ja": "〜を修理・修繕する",
-            "example_en": "A growing movement encourages people to repair their clothing rather than throwing it away."
+            "word": "quarter",
+            "meaning_ja": "4分の1",
+            "example_en": "In Australia, more than a quarter of people get unwanted Christmas presents every year."
           },
           {
-            "word": "landfill",
-            "meaning_ja": "ゴミ埋め立て地",
-            "example_en": "Huge amounts of old clothes end up in landfills or get shipped overseas every year."
+            "word": "waste",
+            "meaning_ja": "無駄にする、浪費する",
+            "example_en": "These unused gifts cause consumers to waste over one billion dollars."
           },
           {
-            "word": "textile",
-            "meaning_ja": "織物、繊維製品",
-            "example_en": "For example, one Goodwill center in Ohio receives 43 million pounds of textiles annually, but only half can be resold."
+            "word": "refund",
+            "meaning_ja": "払い戻し、返金",
+            "example_en": "Although getting a refund can be difficult, there are alternative options available."
           },
           {
-            "word": "workshop",
-            "meaning_ja": "体験型講習会、ワークショップ",
-            "example_en": "To reduce environmental waste, local groups and libraries are holding practical workshops to teach sewing skills."
+            "word": "regift",
+            "meaning_ja": "（もらった贈り物を）別の人に贈る",
+            "example_en": "People can regift, resell, or find other creative ways to use these items."
           },
           {
-            "word": "resurgence",
-            "meaning_ja": "復活、再起",
-            "example_en": "Experts note that younger generations like Gen Z are driving this resurgence by choosing sustainable fashion options."
+            "word": "dust",
+            "meaning_ja": "ほこり",
+            "example_en": "Giving unwanted presents a new purpose helps prevent them from gathering dust."
           }
         ],
-        "level": "B2",
-        "discussion_starter": "Do you repair your damaged clothes, or do you prefer buying new ones when they wear out?"
+        "level": "B1",
+        "discussion_starter": "What do you usually do when you receive a gift that you know you will never use?"
       },
       {
-        "title": "Faith leaders warn AI personhood would harm society",
-        "link": "https://www.npr.org/2026/12/25/nx-s1-6092077/faith-leaders-legal-personhood-ai-artificial-intelligence",
-        "source": "NPR Arts & Life",
-        "published": "Fri, 25 Dec 2026 17:23:20 -0500",
-        "headline_ja": "宗教指導者らが警告、AIへの法的権利付与は社会に悪影響",
+        "title": "The resolution I kept: I decided to call my dad once a week – and our connection deepened",
+        "link": "https://www.theguardian.com/lifeandstyle/2026/dec/28/the-resolution-i-kept-i-decided-to-call-my-dad-once-a-week-and-our-connection-deepened",
+        "source": "Guardian Life & Style",
+        "published": "Mon, 28 Dec 2026 10:00:18 GMT",
+        "headline_ja": "守り通した新年の抱負：週1回の父への電話が深めた親子の絆",
         "en_summary": [
-          "Diverse faith leaders have signed an open letter opposing legal personhood for artificial intelligence.",
-          "They warn that granting legal rights to AI could lead to emotional manipulation of users.",
-          "The letter also cautions that human relationships and family formation could be negatively affected.",
-          "Concerns grew after Delaware proposed allowing companies to be managed entirely by AI agents.",
-          "Critics argue such rules would protect tech corporations from being held liable for damages.",
-          "As public anxiety increases, several states and religious figures are urging stricter limits on AI development."
+          "The author grew up calling her mother because her father always froze on the phone.",
+          "After her mother died from cancer, talking to her quiet father felt difficult and lonely.",
+          "Several years later, the author started sharing details about her daily life during a casual call.",
+          "She realized that maintaining a regular connection was more important than having deep conversations.",
+          "Now, she calls her father at least once a week to exchange simple updates.",
+          "This weekly habit has significantly deepened their relationship and brought them closer together."
         ],
-        "ja_summary": "多様な宗教指導者たちが、人工知能（AI）に法的個人権を与えることに反対する公開書簡を発表しました。彼らは、AIに人権のような権利を認めると、利用者が感情的に操作される恐れがあると警告しています。また、この動きが人間同士の人間関係や家族の形成を損なう可能性も指摘されています。背景には、デラウェア州がAIのみで運営される企業の設立を認める法案を検討していることがあります。批判派は、企業が損害賠償責任から免れる危険性を懸念しており、法的規制を求める声が高まっています。",
+        "ja_summary": "著者は子供の頃、電話で言葉に詰まってしまう父親ではなく、いつも話好きな母親に電話をかけていました。しかし母親がガンで他界した後、口数の少ない父親と電話で話すのは難しく、寂しさを感じていました。24歳になったある日、著者は通勤中に父親へ電話し、自分から日常の出来事を一方的に話し始めました。会話の内容自体よりも、お互いの存在を感じ合うことが大切だと気づいたからです。それ以来、週に1回電話する習慣を続け、親子の絆を深めています。",
         "vocab": [
           {
-            "word": "legal",
-            "meaning_ja": "法律上の、法的な",
-            "example_en": "Diverse faith leaders have signed an open letter opposing legal personhood for artificial intelligence."
+            "word": "froze",
+            "meaning_ja": "（緊張などで）フリーズした、言葉に詰まった",
+            "example_en": "The author grew up calling her mother because her father always froze on the phone."
           },
           {
-            "word": "manipulation",
-            "meaning_ja": "操作、誘導",
-            "example_en": "They warn that granting legal rights to AI could lead to emotional manipulation of users."
+            "word": "quiet",
+            "meaning_ja": "口数の少ない、静かな",
+            "example_en": "After her mother died from cancer, talking to her quiet father felt difficult and lonely."
           },
           {
-            "word": "relationship",
-            "meaning_ja": "人間関係、関係性",
-            "example_en": "The letter also cautions that human relationships and family formation could be negatively affected."
+            "word": "casual",
+            "meaning_ja": "気軽な、日常的な",
+            "example_en": "Several years later, the author started sharing details about her daily life during a casual call."
           },
           {
-            "word": "propose",
-            "meaning_ja": "〜を提案する、発議する",
-            "example_en": "Concerns grew after Delaware proposed allowing companies to be managed entirely by AI agents."
+            "word": "connection",
+            "meaning_ja": "つながり、関係",
+            "example_en": "She realized that maintaining a regular connection was more important than having deep conversations."
           },
           {
-            "word": "liable",
-            "meaning_ja": "法的責任がある",
-            "example_en": "Critics argue such rules would protect tech corporations from being held liable for damages."
+            "word": "habit",
+            "meaning_ja": "習慣",
+            "example_en": "This weekly habit has significantly deepened their relationship and brought them closer together."
           }
         ],
         "level": "B2",
-        "discussion_starter": "What legal boundaries or regulations do you think should be put in place for advanced AI systems?"
+        "discussion_starter": "How do you usually stay in touch with family members who are not very talkative?"
       }
     ],
     "culture": [
       {
-        "title": "Deluxe albums are keeping us hooked - for better or worse",
-        "link": "https://www.bbc.co.uk/news/articles/cwkgrr57p8l2o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Entertainment & Arts",
-        "published": "Sun, 27 Dec 2026 07:36:04 GMT",
-        "headline_ja": "「デラックス盤」アルバムが音楽界で流行　収益拡大と作品価値を巡り賛否",
+        "title": "‘I feel like a walking miracle’: from Terrigal to Tokyo, Boy Soda closes out the year on a high",
+        "link": "https://www.theguardian.com/music/2026/dec/24/i-feel-like-a-walking-miracle-from-terrigal-to-tokyo-boy-soda-closes-out-the-year-on-a-high",
+        "source": "Guardian Culture",
+        "published": "Wed, 23 Dec 2026 14:00:34 GMT",
+        "headline_ja": "オーストラリアのアーティスト、ボイ・ソーダがブレイクを果たした1年を振り返る",
         "en_summary": [
-          "Many famous musicians are releasing deluxe albums with extra tracks to boost their streaming numbers.",
-          "Data shows that these re-releases significantly increase listener interest in the original music.",
-          "However, music critics warn that some bonus songs are just low-quality leftover tracks.",
-          "For example, Taylor Swift faced harsh reviews for her additional songs, yet her album still returned to number one.",
-          "Some artists explain that selling extra songs is necessary to earn income in a costly industry.",
-          "Meanwhile, other musicians prefer to leave their completed projects unchanged."
+          "Brae Luafalealo, known as Boy Soda, struggled for years to establish his music career while working a retail job to pay rent.",
+          "The Australian artist experienced a breakthrough year, winning an Aria award and performing at major festivals and on the COLORS platform.",
+          "His parents encouraged his passion for music despite coming from a small coastal town without an R&B community.",
+          "He finally released his debut album, Soulstar, featuring vulnerable tracks about personal loss, family struggles, and his supportive father.",
+          "Luafalealo now feels like a walking miracle after achieving the success he always dreamed of in the music industry."
         ],
-        "ja_summary": "2026年の音楽業界では、追加曲を含んだ「デラックス盤」の再リリースが再生数やチャート順位を伸ばす手法として流行しています。データによると、デラックス盤の投入により元作品の視聴時間は大幅に増加します。一方で、単なる残り物の楽曲を追加しているだけだと批判する音楽評論家も存在します。テイラー・スウィフトのように厳しい評価を受けつつも首位を獲得する例がある中、背景には収益確保という現実的な理由を挙げるアーティストもいれば、完成した作品を変更したくないと考える歌手もおり、評価は分かれています。",
+        "ja_summary": "ボイ・ソーダとして知られるブレイ・ルアファレアロは、家賃を払うために小売店で働きながら何年もの間音楽キャリアを築くために奮闘しました。このオーストラリア人アーティストは今年、アリア賞を受賞し、主要なフェスティバルやCOLORSプラットフォームに出演するなど、飛躍的な年を経験しました。R&Bコミュニティのない小さな海岸沿いの町出身であるにもかかわらず、両親は彼の音楽への情熱を奨励しました。彼はついにデビューアルバム『Soulstar』をリリースし、個人的な喪失感、家族の葛藤、そして支えてくれた父親についての心に響く楽曲を収録しました。ルアファレアロは、音楽業界で常に夢見ていた成功を収めた今、まるで歩く奇跡のように感じています。",
         "vocab": [
           {
-            "word": "release",
-            "meaning_ja": "〜を発売する、リリースする",
-            "example_en": "Data shows that these re-releases significantly increase listener interest in the original music."
+            "word": "struggled",
+            "meaning_ja": "奮闘した、苦労した",
+            "example_en": "Brae Luafalealo, known as Boy Soda, struggled for years to establish his music career while working a retail job to pay rent."
           },
           {
-            "word": "significantly",
-            "meaning_ja": "大幅に、著しく",
-            "example_en": "Data shows that these re-releases significantly increase listener interest in the original music."
+            "word": "breakthrough",
+            "meaning_ja": "飛躍、大躍進",
+            "example_en": "The Australian artist experienced a breakthrough year, winning an Aria award and performing at major festivals and on the COLORS platform."
           },
           {
-            "word": "leftover",
-            "meaning_ja": "残り物、余り物",
-            "example_en": "However, music critics warn that some bonus songs are just low-quality leftover tracks."
+            "word": "community",
+            "meaning_ja": "コミュニティ、地域社会",
+            "example_en": "His parents encouraged his passion for music despite coming from a small coastal town without an R&B community."
           },
           {
-            "word": "income",
-            "meaning_ja": "収入、所得",
-            "example_en": "Some artists explain that selling extra songs is necessary to earn income in a costly industry."
+            "word": "debut",
+            "meaning_ja": "デビュー",
+            "example_en": "He finally released his debut album, Soulstar, featuring vulnerable tracks about personal loss, family struggles, and his supportive father."
           },
           {
-            "word": "project",
-            "meaning_ja": "作品、プロジェクト",
-            "example_en": "Meanwhile, other musicians prefer to leave their completed projects unchanged."
+            "word": "success",
+            "meaning_ja": "成功",
+            "example_en": "Luafalealo now feels like a walking miracle after achieving the success he always dreamed of in the music industry."
           }
         ],
         "level": "B2",
-        "discussion_starter": "Do you think artists should release deluxe albums with extra tracks, or should they leave their original albums untouched?"
+        "discussion_starter": "How can balancing a regular job and pursuing a creative career shape an artist's work?"
       },
       {
-        "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
-        "link": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+        "title": "Bruce Willis' wife calls for US dementia registry",
+        "link": "https://www.bbc.co.uk/news/articles/cm4ggpd407ljo?at_medium=RSS&at_campaign=rss",
         "source": "BBC Entertainment & Arts",
-        "published": "Sun, 27 Dec 2026 15:37:15 GMT",
-        "headline_ja": "カメルーンの会場で群衆事故　コンサート前に21人以上が死亡",
+        "published": "Fri, 25 Dec 2026 21:01:04 GMT",
+        "headline_ja": "ブルース・ウィリスの妻が全米認知症登録制度の創設を要請",
         "en_summary": [
-          "At least 21 people died in a dangerous crowd crush before a concert in Cameroon.",
-          "The tragic incident occurred at a stadium where French rapper Tiakola was scheduled to perform.",
-          "More than 15,000 fans gathered, and people began pushing each other to get inside the venue.",
-          "Most of the victims who died or suffered injuries were reported to be young women.",
-          "Government officials held an emergency meeting after the disaster to investigate the cause of the crush.",
-          "The artist was on an African tour, but he has not yet made an official statement about the tragedy."
+          "Emma Heming Willis is urging US lawmakers to establish a national dementia registry to track frontotemporal dementia cases.",
+          "The famous actor Bruce Willis was diagnosed with the degenerative disease more than three years ago and can no longer speak his iconic movie lines.",
+          "Frontotemporal dementia affects an estimated 50,000 to 60,000 people in the United States, mostly hitting individuals under sixty years old.",
+          "Other neurological conditions like Parkinson's disease already have national registries, while FTD data remains largely hidden.",
+          "A lack of reliable patient data discourages pharmaceutical companies from investing in research and clinical trials for this condition.",
+          "Heming Willis believes that congressional action can transform this invisible public health concern into a measurable priority."
         ],
-        "ja_summary": "カメルーンの首都ヤウンデのスタジアムで、フランス人ラッパーのチアコラ氏の公演前に群衆事故が発生し、少なくとも21人が死亡、31人が負傷しました。会場には予定されていた1万5000人を上回る観客が集まり、入場時に激しい押し合いが起きたと報じられています。犠牲者の多くは若い女性で、窒息や過密状態による失神が見られました。政府は緊急会議を開催し、事故原因の調査を進めています。今回の公演はアフリカツアーの一環でしたが、アーティスト側からの公式コメントはまだ出されていません。",
+        "ja_summary": "エマ・ヘミング・ウィリスは、米国の議員に対し、前頭側頭型認知症の症例を追跡するための全国的な認知症登録制度の創設を強く求めています。有名な俳優であるブルース・ウィリスは3年以上前にこの変性疾患と診断され、もはや象徴的な映画のセリフを話すことができません。前頭側頭型認知症は米国で推定5万から6万人に影響を与えており、主に60歳未満の人々を襲います。パーキンソン病などの他の神経学的疾患にはすでに全国的な登録制度がありますが、FTDのデータは大部分が隠されたままです。信頼できる患者データの欠如は、製薬会社がこの疾患の研究や臨床試験に投資することを思いとどまらせています。ヘミング・ウィリスは、議会の行動によって、この見えない公衆衛生上の懸念を測定可能な優先事項に変えることができると信じています。",
         "vocab": [
           {
-            "word": "tragic",
-            "meaning_ja": "悲劇的な、痛ましい",
-            "example_en": "The tragic incident occurred at a stadium where French rapper Tiakola was scheduled to perform."
+            "word": "lawmakers",
+            "meaning_ja": "議員、立法府のメンバー",
+            "example_en": "Emma Heming Willis is urging US lawmakers to establish a national dementia registry to track frontotemporal dementia cases."
           },
           {
-            "word": "gather",
-            "meaning_ja": "集まる",
-            "example_en": "More than 15,000 fans gathered, and people began pushing each other to get inside the venue."
+            "word": "diagnosed",
+            "meaning_ja": "診断された",
+            "example_en": "The famous actor Bruce Willis was diagnosed with the degenerative disease more than three years ago and can no longer speak his iconic movie lines."
           },
           {
-            "word": "victim",
-            "meaning_ja": "被害者、犠牲者",
-            "example_en": "Most of the victims who died or suffered injuries were reported to be young women."
+            "word": "estimated",
+            "meaning_ja": "推定される",
+            "example_en": "Frontotemporal dementia affects an estimated 50,000 to 60,000 people in the United States, mostly hitting individuals under sixty years old."
           },
           {
-            "word": "emergency",
-            "meaning_ja": "緊急の、非常時の",
-            "example_en": "Government officials held an emergency meeting after the disaster to investigate the cause of the crush."
+            "word": "research",
+            "meaning_ja": "研究",
+            "example_en": "A lack of reliable patient data discourages pharmaceutical companies from investing in research and clinical trials for this condition."
           },
           {
-            "word": "statement",
-            "meaning_ja": "声明、コメント",
-            "example_en": "The artist was on an African tour, but he has not yet made an official statement about the tragedy."
+            "word": "priority",
+            "meaning_ja": "優先事項",
+            "example_en": "Heming Willis believes that congressional action can transform this invisible public health concern into a measurable priority."
           }
         ],
-        "level": "B1",
-        "discussion_starter": "What safety measures should event organizers take to prevent crowd crushes at large concerts?"
+        "level": "B2",
+        "discussion_starter": "Why is tracking patient populations through a national registry crucial for medical research and pharmaceutical investment?"
       }
     ]
   }
