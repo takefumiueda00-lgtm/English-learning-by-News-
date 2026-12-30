@@ -1,280 +1,276 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "model": "gemini-3.5-flash-lite",
   "categories": {
     "business": [
       {
-        "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-        "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+        "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+        "link": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
         "source": "BBC Business",
-        "published": "Mon, 28 Dec 2026 08:29:23 GMT",
-        "headline_ja": "トランプ氏、AI半導体の対中輸出規制法案への署名を拒否",
+        "published": "Mon, 28 Dec 2026 03:37:58 GMT",
+        "headline_ja": "シンガポール、エヌビディア製チップをめぐるスキャンダルでメガスピード社を起訴",
         "en_summary": [
-          "US President Donald Trump stated he will not sign a new bill restricting AI chip exports to China.",
-          "Although he opposes the legislation, he plans to allow it to pass without his signature.",
-          "The bill aims to consolidate controls on semiconductor equipment sales to protect national security.",
-          "Trump warned that these restrictions could spark a trade war and damage the American economy.",
-          "He also sparked controversy by suggesting that Taiwan is part of China, drawing criticism from Taiwanese officials.",
-          "Experts believe Trump fears ruining his relationship with Chinese President Xi Jinping during trade negotiations."
+          "Singapore has brought criminal charges against Megaspeed in the Nvidia chip scandal.",
+          "The technology firm allegedly conspired to transfer servers containing restricted chips to China.",
+          "Megaspeed faces heavy fines if convicted of moving criminal proceeds.",
+          "The US is also investigating the firm for possible export control violations.",
+          "Singapore police report that several other companies and individuals are facing charges.",
+          "Legal proceedings will continue after an eight-week adjournment was granted."
         ],
-        "ja_summary": "トランプ米大統領は、中国へのAI半導体輸出を強く制限する新法案に署名しない意向を表明しました。この法案は国家安全保障の強化を目的に議会を通過したものですが、トランプ氏は米中関係に甚大な損害を与えるとして反対しています。ただし法案の成立自体は阻まず、無署名のまま成立させる方針です。また、トランプ氏が台湾を中国の一部を示唆する発言をしたことで台湾側が反発しています。専門家は、習近平国家主席との関係維持や今後の貿易交渉への悪影響を心配した判断だと分析しています。",
+        "ja_summary": "シンガポールは、エヌビディア製チップを巡るスキャンダルに関連して、テクノロジー企業のメガスピードを刑事訴追した最初の国となった。同社は、規制対象となったチップを含むサーバーを中国へ不正に移転したとして起訴されている。有罪となった場合、同社は多額の罰金に直面する可能性がある。アメリカもまた、輸出管理違反の疑いで同社を調査中である。シンガポール警察は、他にも複数の企業や個人が起訴されていると発表した。裁判所の審理は8週間の延期が認められた後、継続される予定である。",
         "vocab": [
           {
-            "word": "restrict",
-            "meaning_ja": "制限する、規制する",
-            "example_en": "US President Donald Trump stated he will not sign a new bill restricting AI chip exports to China."
+            "word": "charges",
+            "meaning_ja": "刑事起訴、容疑",
+            "example_en": "Singapore has brought criminal charges against Megaspeed in the Nvidia chip scandal."
           },
           {
-            "word": "legislation",
-            "meaning_ja": "法律、法案",
-            "example_en": "Although he opposes the legislation, he plans to allow it to pass without his signature."
+            "word": "firm",
+            "meaning_ja": "企業、会社",
+            "example_en": "The technology firm allegedly conspired to transfer servers containing restricted chips to China."
           },
           {
-            "word": "consolidate",
-            "meaning_ja": "統合する、一本化する",
-            "example_en": "The bill aims to consolidate controls on semiconductor equipment sales to protect national security."
+            "word": "fines",
+            "meaning_ja": "罰金",
+            "example_en": "Megaspeed faces heavy fines if convicted of moving criminal proceeds."
           },
           {
-            "word": "controversy",
-            "meaning_ja": "物議、論争",
-            "example_en": "He also sparked controversy by suggesting that Taiwan is part of China, drawing criticism from Taiwanese officials."
+            "word": "investigating",
+            "meaning_ja": "調査している",
+            "example_en": "The US is also investigating the firm for possible export control violations."
           },
           {
-            "word": "negotiation",
-            "meaning_ja": "交渉",
-            "example_en": "Experts believe Trump fears ruining his relationship with Chinese President Xi Jinping during trade negotiations."
+            "word": "proceedings",
+            "meaning_ja": "法的手続、訴訟",
+            "example_en": "Legal proceedings will continue after an eight-week adjournment was granted."
           }
         ],
         "level": "B2",
-        "discussion_starter": "Do you think national security concerns should outweigh potential economic damage when regulating technology exports to foreign countries?"
+        "discussion_starter": "How should governments balance promoting advanced technology industries with strictly enforcing export controls and national security regulations?"
       },
       {
-        "title": "Demand for cash jumps in Canada after cyber-attack warning",
-        "link": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Business",
-        "published": "Thu, 24 Dec 2026 19:16:27 GMT",
-        "headline_ja": "カナダで現金需要が急増、サイバー攻撃への警戒呼びかけを受け",
+        "title": "Musk, Zuckerberg, Altman, Amodei to face US congressional hearing on AI",
+        "link": "https://www.theguardian.com/us-news/2026/dec/29/congressional-hearing-ai-musk-zuckerberg-altman-amodei",
+        "source": "Guardian Business",
+        "published": "Tue, 29 Dec 2026 18:11:47 GMT",
+        "headline_ja": "マスク氏やザッカーバーグ氏ら、AIに関する米議会の公聴会へ出席へ",
         "en_summary": [
-          "Demand for physical cash has increased in Canada following government advice on cyber-attacks.",
-          "Authorities advised citizens to keep extra cash in case digital banking systems suffer an outage.",
-          "As a result, some bank branches and cash machines experienced temporary shortages of bills.",
-          "Financial experts clarified that the issue is a logistics challenge rather than a bank solvency problem.",
-          "Industry representatives reassured the public that banks are working quickly to manage customer demand.",
-          "Meanwhile, officials reminded people that holding large amounts of cash at home raises risks like theft."
+          "Major technology executives will testify before US lawmakers in February regarding artificial intelligence.",
+          "Democrats are preparing an ambitious push to regulate the rapidly growing technology.",
+          "The hearing addresses rising concerns over safety risks, energy use, and datacenters.",
+          "The proposed crackdown could spark a confrontation with the Trump administration.",
+          "Export controls on advanced chips have further complicated national security debates.",
+          "Industry leaders remain divided on how AI systems should be governed."
         ],
-        "ja_summary": "カナダでサイバー攻撃によるオンライン決済の停止に備えるよう政府が呼びかけたことを受け、現金の引き出し需要が急増しています。多くの市民が銀行やATMに押し寄せたため、一部の店舗では紙幣が一時的に不足する事態が発生しました。業界団体や専門家は、今回の問題は銀行の支払能力の問題ではなく、物流や補給の遅れによるものだと説明しています。銀行側は現金需要の変動に対応するため速やかに供給を進めていると強調しました。一方で、当局は自宅に多額の現金を保管することは盗難などのリスクを伴うと注意を促しています。",
+        "ja_summary": "主要なテクノロジー企業の経営者たちが、2月に人工知能に関する米議会の公聴会で証言することになった。民主党は急速に成長する技術を規制するため、大規模な法整備を準備している。今回の公聴会では、安全性への懸念、エネルギー消費、データセンターに関する問題が取り上げられる。提案されている規制強化は、トランプ政権との対立を引き起こす可能性がある。先進的チップに対する輸出管理も、国家安全保障を巡る議論をさらに複雑にしている。業界のリーダーたちの間では、AIシステムをどのように管理すべきかについて意見が分かれている。",
         "vocab": [
           {
-            "word": "physical",
-            "meaning_ja": "実物の、物理的な",
-            "example_en": "Demand for physical cash has increased in Canada following government advice on cyber-attacks."
+            "word": "executives",
+            "meaning_ja": "役員、経営幹部",
+            "example_en": "Major technology executives will testify before US lawmakers in February regarding artificial intelligence."
           },
           {
-            "word": "outage",
-            "meaning_ja": "システム停止、停電",
-            "example_en": "Authorities advised citizens to keep extra cash in case digital banking systems suffer an outage."
+            "word": "regulate",
+            "meaning_ja": "規制する",
+            "example_en": "Democrats are preparing an ambitious push to regulate the rapidly growing technology."
           },
           {
-            "word": "shortage",
-            "meaning_ja": "不足、欠乏",
-            "example_en": "As a result, some bank branches and cash machines experienced temporary shortages of bills."
+            "word": "concerns",
+            "meaning_ja": "懸念、心配",
+            "example_en": "The hearing addresses rising concerns over safety risks, energy use, and datacenters."
           },
           {
-            "word": "solvency",
-            "meaning_ja": "支払能力、返済能力",
-            "example_en": "Financial experts clarified that the issue is a logistics challenge rather than a bank solvency problem."
+            "word": "administration",
+            "meaning_ja": "政権、政府",
+            "example_en": "The proposed crackdown could spark a confrontation with the Trump administration."
           },
           {
-            "word": "theft",
-            "meaning_ja": "盗難、窃盗",
-            "example_en": "Meanwhile, officials reminded people that holding large amounts of cash at home raises risks like theft."
+            "word": "divided",
+            "meaning_ja": "意見が分かれた",
+            "example_en": "Industry leaders remain divided on how AI systems should be governed."
           }
         ],
         "level": "B2",
-        "discussion_starter": "How much physical cash do you usually keep at home for emergencies, and do you think digital-only banking poses significant risks?"
+        "discussion_starter": "Do you think strict government regulation of artificial intelligence will hinder innovation or is it necessary for public safety?"
       }
     ],
     "lifestyle": [
       {
-        "title": "Return, regift, resell: what to do with presents you don’t want",
-        "link": "https://www.theguardian.com/australia-news/2026/dec/29/return-regift-resale-what-to-do-with-presents-you-dont-want",
+        "title": "Ten careers, two decades: how ‘stability stacking’ helped me be an artist",
+        "link": "https://www.theguardian.com/wellness/2026/dec/29/stability-stacking-jobs-artists",
         "source": "Guardian Life & Style",
-        "published": "Mon, 28 Dec 2026 14:00:22 GMT",
-        "headline_ja": "使わない贈り物の活用法：返品、再ギフト、転売",
+        "published": "Tue, 29 Dec 2026 14:00:55 GMT",
+        "headline_ja": "安定を重ねる働き方：20年間、芸術家を目指して複数のキャリアを歩んだ女性の記録",
         "en_summary": [
-          "Many people receive holiday gifts that they do not actually want or use.",
-          "In Australia, more than a quarter of people get unwanted Christmas presents every year.",
-          "These unused gifts cause consumers to waste over one billion dollars.",
-          "Although getting a refund can be difficult, there are alternative options available.",
-          "People can regift, resell, or find other creative ways to use these items.",
-          "Giving unwanted presents a new purpose helps prevent them from gathering dust."
+          "A writer and visual artist shares her journey of working multiple jobs to support her creative passions.",
+          "Growing up in poverty, she held at least ten different careers over twenty years while pursuing art on the side.",
+          "She recently earned about ten thousand dollars a year from journalism, though she still relies on her day job.",
+          "Watching a television series about an author choosing art over marriage inspired her to reflect on her path.",
+          "Experts call this financial strategy stability stacking, where workers combine multiple income sources to survive.",
+          "Data shows that career stacking is especially common among artists compared to other professional fields today."
         ],
-        "ja_summary": "多くの人が使わないクリスマスプレゼントを受け取っています。オーストラリアでは、毎年4分の1以上の人々が使わない贈り物を受け取っており、その総額は10億ドル以上の浪費になると推定されています。返金してもらうことが難しい場合でも、不用品を無駄にしないための選択肢は多く存在します。例えば、別の人に譲ったり転売したりすることで、贈り物に新しい活用法を見つけることができます。ホコリをかぶらせてしまう前に、別の形で有効活用することが推奨されています。",
+        "ja_summary": "ある芸術家兼ライターが、創作活動を続けるために20年間で10以上の異なる職業を経験した道のりを語っている。貧しい家庭に育った彼女は、生活費を稼ぎながらアートや執筆を両立させるため、様々な非クリエイティブな仕事に従事してきた。現在でも本業を手放すことはできないが、近年はジャーナリズム活動からも収入を得ている。1901年の小説に基づくテレビドラマを見たことが、彼女に自身のキャリアを見つめ直すきっかけを与えた。専門家は、このように複数の収入源を重ねる働き方を「スタビリティ・スタッキング」と呼んでおり、この現象は現代の労働市場、特に芸術家の間で広く見られる傾向である。",
         "vocab": [
           {
-            "word": "quarter",
-            "meaning_ja": "4分の1",
-            "example_en": "In Australia, more than a quarter of people get unwanted Christmas presents every year."
+            "word": "creative",
+            "meaning_ja": "創造的な",
+            "example_en": "A writer and visual artist shares her journey of working multiple jobs to support her creative passions."
           },
           {
-            "word": "waste",
-            "meaning_ja": "無駄にする、浪費する",
-            "example_en": "These unused gifts cause consumers to waste over one billion dollars."
+            "word": "poverty",
+            "meaning_ja": "貧困",
+            "example_en": "Growing up in poverty, she held at least ten different careers over twenty years while pursuing art on the side."
           },
           {
-            "word": "refund",
-            "meaning_ja": "払い戻し、返金",
-            "example_en": "Although getting a refund can be difficult, there are alternative options available."
+            "word": "strategy",
+            "meaning_ja": "戦略",
+            "example_en": "Experts call this financial strategy stability stacking, where workers combine multiple income sources to survive."
           },
           {
-            "word": "regift",
-            "meaning_ja": "（もらった贈り物を）別の人に贈る",
-            "example_en": "People can regift, resell, or find other creative ways to use these items."
-          },
-          {
-            "word": "dust",
-            "meaning_ja": "ほこり",
-            "example_en": "Giving unwanted presents a new purpose helps prevent them from gathering dust."
-          }
-        ],
-        "level": "B1",
-        "discussion_starter": "What do you usually do when you receive a gift that you know you will never use?"
-      },
-      {
-        "title": "The resolution I kept: I decided to call my dad once a week – and our connection deepened",
-        "link": "https://www.theguardian.com/lifeandstyle/2026/dec/28/the-resolution-i-kept-i-decided-to-call-my-dad-once-a-week-and-our-connection-deepened",
-        "source": "Guardian Life & Style",
-        "published": "Mon, 28 Dec 2026 10:00:18 GMT",
-        "headline_ja": "守り通した新年の抱負：週1回の父への電話が深めた親子の絆",
-        "en_summary": [
-          "The author grew up calling her mother because her father always froze on the phone.",
-          "After her mother died from cancer, talking to her quiet father felt difficult and lonely.",
-          "Several years later, the author started sharing details about her daily life during a casual call.",
-          "She realized that maintaining a regular connection was more important than having deep conversations.",
-          "Now, she calls her father at least once a week to exchange simple updates.",
-          "This weekly habit has significantly deepened their relationship and brought them closer together."
-        ],
-        "ja_summary": "著者は子供の頃、電話で言葉に詰まってしまう父親ではなく、いつも話好きな母親に電話をかけていました。しかし母親がガンで他界した後、口数の少ない父親と電話で話すのは難しく、寂しさを感じていました。24歳になったある日、著者は通勤中に父親へ電話し、自分から日常の出来事を一方的に話し始めました。会話の内容自体よりも、お互いの存在を感じ合うことが大切だと気づいたからです。それ以来、週に1回電話する習慣を続け、親子の絆を深めています。",
-        "vocab": [
-          {
-            "word": "froze",
-            "meaning_ja": "（緊張などで）フリーズした、言葉に詰まった",
-            "example_en": "The author grew up calling her mother because her father always froze on the phone."
-          },
-          {
-            "word": "quiet",
-            "meaning_ja": "口数の少ない、静かな",
-            "example_en": "After her mother died from cancer, talking to her quiet father felt difficult and lonely."
-          },
-          {
-            "word": "casual",
-            "meaning_ja": "気軽な、日常的な",
-            "example_en": "Several years later, the author started sharing details about her daily life during a casual call."
-          },
-          {
-            "word": "connection",
-            "meaning_ja": "つながり、関係",
-            "example_en": "She realized that maintaining a regular connection was more important than having deep conversations."
-          },
-          {
-            "word": "habit",
-            "meaning_ja": "習慣",
-            "example_en": "This weekly habit has significantly deepened their relationship and brought them closer together."
+            "word": "common",
+            "meaning_ja": "一般的な、よくある",
+            "example_en": "Data shows that career stacking is especially common among artists compared to other professional fields today."
           }
         ],
         "level": "B2",
-        "discussion_starter": "How do you usually stay in touch with family members who are not very talkative?"
+        "discussion_starter": "How do you balance financial stability with pursuing your personal passions or creative projects?"
+      },
+      {
+        "title": "‘Ozempic cigarettes’: women are picking up skinny cigs – for the look",
+        "link": "https://www.theguardian.com/lifeandstyle/2026/dec/29/skinny-cigarettes-women",
+        "source": "Guardian Life & Style",
+        "published": "Tue, 29 Dec 2026 12:00:50 GMT",
+        "headline_ja": "「オゼンピック・シガレット」：若い女性たちの間で細いタバコが人気を集める背景",
+        "en_summary": [
+          "Some young women are romantically embracing thin cigarettes as a fashionable accessory and a rebellious symbol.",
+          "A social media manager popularized the term Ozempic cigarettes after purchasing them during a trip abroad.",
+          "Pop culture icons and musicians frequently display these slim cigarette packs in public and on social media platforms.",
+          "Despite falling smoking rates overall, tobacco imagery remains common in modern entertainment and media content.",
+          "Tobacco companies state there is no intentional marketing push behind the slim cigarette trend this year.",
+          "Supporters view these stylish cigarettes not as a regular habit, but as a bold statement of attitude."
+        ],
+        "ja_summary": "細いタバコがファッショナブルなアクセサリーや反逆の象徴として、一部の若い女性たちの間で再び人気を集めている。あるSNSマネージャーが海外旅行中に細いタバコを購入し、それを「オゼンピック・シガレット」と呼んで広めたことがきっかけとなった。ポップカルチャーのアイコンやミュージシャンたちも、細いタバコのパッケージを公の場やSNSで頻繁に露出させている。全体の喫煙率は低下しているものの、エンターテインメント業界におけるタバコの描写はいまだに多く見られる。たばこ会社は意図的なマーケティングを行っていないと主張しているが、愛好家たちはこれを単なる習慣ではなく自己表現の手段として楽しんでいる。",
+        "vocab": [
+          {
+            "word": "fashionable",
+            "meaning_ja": "流行の、おしゃれな",
+            "example_en": "Some young women are romantically embracing thin cigarettes as a fashionable accessory and a rebellious symbol."
+          },
+          {
+            "word": "popularized",
+            "meaning_ja": "普及させた、一般に広めた",
+            "example_en": "A social media manager popularized the term Ozempic cigarettes after purchasing them during a trip abroad."
+          },
+          {
+            "word": "media",
+            "meaning_ja": "メディア、媒体",
+            "example_en": "A social media manager popularized the term Ozempic cigarettes after purchasing them during a trip abroad."
+          },
+          {
+            "word": "intentional",
+            "meaning_ja": "意図的な",
+            "example_en": "Tobacco companies state there is no intentional marketing push behind the slim cigarette trend this year."
+          },
+          {
+            "word": "habit",
+            "meaning_ja": "習慣、癖",
+            "example_en": "Supporters view these stylish cigarettes not as a regular habit, but as a bold statement of attitude."
+          }
+        ],
+        "level": "B2",
+        "discussion_starter": "Why do you think vintage trends and harmful habits sometimes make a comeback through social media?"
       }
     ],
     "culture": [
       {
-        "title": "‘I feel like a walking miracle’: from Terrigal to Tokyo, Boy Soda closes out the year on a high",
-        "link": "https://www.theguardian.com/music/2026/dec/24/i-feel-like-a-walking-miracle-from-terrigal-to-tokyo-boy-soda-closes-out-the-year-on-a-high",
-        "source": "Guardian Culture",
-        "published": "Wed, 23 Dec 2026 14:00:34 GMT",
-        "headline_ja": "オーストラリアのアーティスト、ボイ・ソーダがブレイクを果たした1年を振り返る",
+        "title": "Harry Potter series reaches 46.8m global viewers, Skydance says",
+        "link": "https://www.bbc.co.uk/news/articles/cqvggpd4z5dvo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Entertainment & Arts",
+        "published": "Tue, 29 Dec 2026 11:27:13 GMT",
+        "headline_ja": "ハリー・ポッターのテレビシリーズが世界で4680万人の視聴者を獲得",
         "en_summary": [
-          "Brae Luafalealo, known as Boy Soda, struggled for years to establish his music career while working a retail job to pay rent.",
-          "The Australian artist experienced a breakthrough year, winning an Aria award and performing at major festivals and on the COLORS platform.",
-          "His parents encouraged his passion for music despite coming from a small coastal town without an R&B community.",
-          "He finally released his debut album, Soulstar, featuring vulnerable tracks about personal loss, family struggles, and his supportive father.",
-          "Luafalealo now feels like a walking miracle after achieving the success he always dreamed of in the music industry."
+          "The new Harry Potter TV series achieved massive global success after its Christmas Day release.",
+          "HBO owners Skydance reported that the show reached over 46.8 million viewers initially.",
+          "Dominic McLaughlin, Alastair Stout, and Arabella Stanton star as the main trio in the adaptation.",
+          "Producers aim to cover all seven books over a ten-year production schedule.",
+          "Controversy surrounded the casting of Paapa Essiedu as Professor Snape, which sparked racist abuse.",
+          "Author J.K. Rowling strongly defended the actor's casting against online criticism."
         ],
-        "ja_summary": "ボイ・ソーダとして知られるブレイ・ルアファレアロは、家賃を払うために小売店で働きながら何年もの間音楽キャリアを築くために奮闘しました。このオーストラリア人アーティストは今年、アリア賞を受賞し、主要なフェスティバルやCOLORSプラットフォームに出演するなど、飛躍的な年を経験しました。R&Bコミュニティのない小さな海岸沿いの町出身であるにもかかわらず、両親は彼の音楽への情熱を奨励しました。彼はついにデビューアルバム『Soulstar』をリリースし、個人的な喪失感、家族の葛藤、そして支えてくれた父親についての心に響く楽曲を収録しました。ルアファレアロは、音楽業界で常に夢見ていた成功を収めた今、まるで歩く奇跡のように感じています。",
+        "ja_summary": "ハリー・ポッターの新テレビシリーズがクリスマスに配信され、世界中で4,680万人以上の視聴者を獲得しました。スカイダンス社によると、これはHBOのシリーズ初回としては過去最高の記録を大幅に更新するものです。制作陣は、原作の全7巻を10年間かけて丁寧に映像化していく計画を立てています。一方で、セブルス・スネイプ役に起用されたパープ・エスィエドゥの配役を巡っては、一部で議論や心ない批判も巻き起こりました。原作者のJ・K・ローリング氏はこの配役を強く支持し、俳優の演技力を最優先すべきだと主張しました。本作は今後もさらなるシーズン展開が予定されており、世界的な注目を集め続けています。",
         "vocab": [
           {
-            "word": "struggled",
-            "meaning_ja": "奮闘した、苦労した",
-            "example_en": "Brae Luafalealo, known as Boy Soda, struggled for years to establish his music career while working a retail job to pay rent."
+            "word": "series",
+            "meaning_ja": "シリーズ、番組",
+            "example_en": "The new Harry Potter TV series achieved massive global success after its Christmas Day release."
           },
           {
-            "word": "breakthrough",
-            "meaning_ja": "飛躍、大躍進",
-            "example_en": "The Australian artist experienced a breakthrough year, winning an Aria award and performing at major festivals and on the COLORS platform."
+            "word": "viewers",
+            "meaning_ja": "視聴者",
+            "example_en": "HBO owners Skydance reported that the show reached over 46.8 million viewers initially."
           },
           {
-            "word": "community",
-            "meaning_ja": "コミュニティ、地域社会",
-            "example_en": "His parents encouraged his passion for music despite coming from a small coastal town without an R&B community."
+            "word": "star",
+            "meaning_ja": "主演する、出演する",
+            "example_en": "Dominic McLaughlin, Alastair Stout, and Arabella Stanton star as the main trio in the adaptation."
           },
           {
-            "word": "debut",
-            "meaning_ja": "デビュー",
-            "example_en": "He finally released his debut album, Soulstar, featuring vulnerable tracks about personal loss, family struggles, and his supportive father."
+            "word": "production",
+            "meaning_ja": "制作、生産",
+            "example_en": "Producers aim to cover all seven books over a ten-year production schedule."
           },
           {
-            "word": "success",
-            "meaning_ja": "成功",
-            "example_en": "Luafalealo now feels like a walking miracle after achieving the success he always dreamed of in the music industry."
+            "word": "criticism",
+            "meaning_ja": "批判",
+            "example_en": "Author J.K. Rowling strongly defended the actor's casting against online criticism."
           }
         ],
         "level": "B2",
-        "discussion_starter": "How can balancing a regular job and pursuing a creative career shape an artist's work?"
+        "discussion_starter": "How do you feel about book adaptations that change aspects of beloved characters, and does casting ever influence your decision to watch a show?"
       },
       {
-        "title": "Bruce Willis' wife calls for US dementia registry",
-        "link": "https://www.bbc.co.uk/news/articles/cm4ggpd407ljo?at_medium=RSS&at_campaign=rss",
+        "title": "BBC faces probe over claims £9m cuts could breach Welsh language standards",
+        "link": "https://www.bbc.co.uk/news/articles/cxg55y535y61o?at_medium=RSS&at_campaign=rss",
         "source": "BBC Entertainment & Arts",
-        "published": "Fri, 25 Dec 2026 21:01:04 GMT",
-        "headline_ja": "ブルース・ウィリスの妻が全米認知症登録制度の創設を要請",
+        "published": "Tue, 29 Dec 2026 11:00:35 GMT",
+        "headline_ja": "BBC、ウェールズ語放送の削減めぐり調査に直面",
         "en_summary": [
-          "Emma Heming Willis is urging US lawmakers to establish a national dementia registry to track frontotemporal dementia cases.",
-          "The famous actor Bruce Willis was diagnosed with the degenerative disease more than three years ago and can no longer speak his iconic movie lines.",
-          "Frontotemporal dementia affects an estimated 50,000 to 60,000 people in the United States, mostly hitting individuals under sixty years old.",
-          "Other neurological conditions like Parkinson's disease already have national registries, while FTD data remains largely hidden.",
-          "A lack of reliable patient data discourages pharmaceutical companies from investing in research and clinical trials for this condition.",
-          "Heming Willis believes that congressional action can transform this invisible public health concern into a measurable priority."
+          "The BBC is facing an official investigation over planned budget cuts to its Welsh medium services.",
+          "The corporation announced reductions to save nine million pounds by the 2027 to 2028 period.",
+          "Campaign group Cymdeithas yr Iaith argued that these cuts would severely impact the Welsh language.",
+          "BBC Wales maintained that it has not broken any laws amid significant financial challenges.",
+          "Broadcasting is generally excluded from standard rules, but strategic decisions may still apply.",
+          "The Welsh language commissioner will examine whether the corporation properly assessed the impact."
         ],
-        "ja_summary": "エマ・ヘミング・ウィリスは、米国の議員に対し、前頭側頭型認知症の症例を追跡するための全国的な認知症登録制度の創設を強く求めています。有名な俳優であるブルース・ウィリスは3年以上前にこの変性疾患と診断され、もはや象徴的な映画のセリフを話すことができません。前頭側頭型認知症は米国で推定5万から6万人に影響を与えており、主に60歳未満の人々を襲います。パーキンソン病などの他の神経学的疾患にはすでに全国的な登録制度がありますが、FTDのデータは大部分が隠されたままです。信頼できる患者データの欠如は、製薬会社がこの疾患の研究や臨床試験に投資することを思いとどまらせています。ヘミング・ウィリスは、議会の行動によって、この見えない公衆衛生上の懸念を測定可能な優先事項に変えることができると信じています。",
+        "ja_summary": "BBCは、ウェールズ語ラジオ放送の予算削減計画が言語基準に違反しているとして、調査を受けています。BBCは2027年度までに900万ポンドの経費削減を目指していますが、これがウェールズ語のサービス縮小につながると指摘されています。キャンペーン団体であるシムディハス・イ・ライスは、ウェールズ語コンテンツが英語に比べて希少であるため、削減による打撃がはるかに大きいと訴えました。一方、BBCウェールズ側は財政難を認めつつも、法律違反やウェールズ語軽視にはあたらないと反論しています。今後は、ウェールズ語コミッショナーの調査によって、今回の削減方針が法的な義務や言語への影響評価を正しく満たしているかどうかが判断されます。",
         "vocab": [
           {
-            "word": "lawmakers",
-            "meaning_ja": "議員、立法府のメンバー",
-            "example_en": "Emma Heming Willis is urging US lawmakers to establish a national dementia registry to track frontotemporal dementia cases."
+            "word": "investigation",
+            "meaning_ja": "調査、捜査",
+            "example_en": "The BBC is facing an official investigation over planned budget cuts to its Welsh medium services."
           },
           {
-            "word": "diagnosed",
-            "meaning_ja": "診断された",
-            "example_en": "The famous actor Bruce Willis was diagnosed with the degenerative disease more than three years ago and can no longer speak his iconic movie lines."
+            "word": "cuts",
+            "meaning_ja": "削減",
+            "example_en": "The BBC is facing an official investigation over planned budget cuts to its Welsh medium services."
           },
           {
-            "word": "estimated",
-            "meaning_ja": "推定される",
-            "example_en": "Frontotemporal dementia affects an estimated 50,000 to 60,000 people in the United States, mostly hitting individuals under sixty years old."
+            "word": "language",
+            "meaning_ja": "言語",
+            "example_en": "Campaign group Cymdeithas yr Iaith argued that these cuts would severely impact the Welsh language."
           },
           {
-            "word": "research",
-            "meaning_ja": "研究",
-            "example_en": "A lack of reliable patient data discourages pharmaceutical companies from investing in research and clinical trials for this condition."
+            "word": "financial",
+            "meaning_ja": "財政上の、金融の",
+            "example_en": "BBC Wales maintained that it has not broken any laws amid significant financial challenges."
           },
           {
-            "word": "priority",
-            "meaning_ja": "優先事項",
-            "example_en": "Heming Willis believes that congressional action can transform this invisible public health concern into a measurable priority."
+            "word": "decisions",
+            "meaning_ja": "決定",
+            "example_en": "Broadcasting is generally excluded from standard rules, but strategic decisions may still apply."
           }
         ],
         "level": "B2",
-        "discussion_starter": "Why is tracking patient populations through a national registry crucial for medical research and pharmaceutical investment?"
+        "discussion_starter": "What responsibilities do public broadcasters have to protect minority languages when facing severe financial pressures?"
       }
     ]
   }
