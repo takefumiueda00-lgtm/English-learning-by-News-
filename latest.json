@@ -1,276 +1,276 @@
 {
-  "date": "2026-12-30",
-  "model": "gemini-3.5-flash-lite",
+  "date": "2026-12-31",
+  "model": "gemini-3.6-flash",
   "categories": {
     "business": [
       {
-        "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-        "link": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+        "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
+        "link": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
         "source": "BBC Business",
-        "published": "Mon, 28 Dec 2026 03:37:58 GMT",
-        "headline_ja": "シンガポール、エヌビディア製チップをめぐるスキャンダルでメガスピード社を起訴",
+        "published": "Wed, 30 Dec 2026 16:27:31 GMT",
+        "headline_ja": "グッチ親会社トップ、上客を「搾乳」例えで非難浴び謝罪",
         "en_summary": [
-          "Singapore has brought criminal charges against Megaspeed in the Nvidia chip scandal.",
-          "The technology firm allegedly conspired to transfer servers containing restricted chips to China.",
-          "Megaspeed faces heavy fines if convicted of moving criminal proceeds.",
-          "The US is also investigating the firm for possible export control violations.",
-          "Singapore police report that several other companies and individuals are facing charges.",
-          "Legal proceedings will continue after an eight-week adjournment was granted."
+          "The head of Gucci's parent company had to apologize after comments from a meeting were leaked.",
+          "He had called wealthy customers crazy and said the firm milked them like cows.",
+          "The top executive admitted his remarks were wrong and stated that he went too far.",
+          "Experts warn that offended clients might now switch to a rival luxury brand.",
+          "This scandal comes as the luxury sector faces a major business downturn.",
+          "Other leaders in the company have also recently faced criticism for making insensitive comments about customers."
         ],
-        "ja_summary": "シンガポールは、エヌビディア製チップを巡るスキャンダルに関連して、テクノロジー企業のメガスピードを刑事訴追した最初の国となった。同社は、規制対象となったチップを含むサーバーを中国へ不正に移転したとして起訴されている。有罪となった場合、同社は多額の罰金に直面する可能性がある。アメリカもまた、輸出管理違反の疑いで同社を調査中である。シンガポール警察は、他にも複数の企業や個人が起訴されていると発表した。裁判所の審理は8週間の延期が認められた後、継続される予定である。",
+        "ja_summary": "グッチの親会社であるケリングのトップ、ルカ・デ・メオ氏が、高額消費者を「牛のように搾乳している」などと発言した映像が流出し、謝罪しました。同氏は社内会議で、年間数万ユーロを使う顧客を「狂っている」と表現していました。発言発覚後、同社の株価は一時4％下落しました。専門家は、顧客が侮辱されたと感じ、競合ブランドへ乗り換えるリスクを指摘しています。今回の不祥事は、中国市場の失速などによる高級品業界全体の業績低迷の中で発生しました。過去にも同社幹部が不適切な発言をして謝罪しており、ブランドイメージへの影響が懸念されています。",
         "vocab": [
           {
-            "word": "charges",
-            "meaning_ja": "刑事起訴、容疑",
-            "example_en": "Singapore has brought criminal charges against Megaspeed in the Nvidia chip scandal."
+            "word": "apologize",
+            "meaning_ja": "謝罪する",
+            "example_en": "The head of Gucci's parent company had to apologize after comments from a meeting were leaked."
           },
           {
-            "word": "firm",
-            "meaning_ja": "企業、会社",
-            "example_en": "The technology firm allegedly conspired to transfer servers containing restricted chips to China."
+            "word": "executive",
+            "meaning_ja": "幹部、経営責任者",
+            "example_en": "The top executive admitted his remarks were wrong and stated that he went too far."
           },
           {
-            "word": "fines",
-            "meaning_ja": "罰金",
-            "example_en": "Megaspeed faces heavy fines if convicted of moving criminal proceeds."
+            "word": "remark",
+            "meaning_ja": "発言、意見",
+            "example_en": "The top executive admitted his remarks were wrong and stated that he went too far."
           },
           {
-            "word": "investigating",
-            "meaning_ja": "調査している",
-            "example_en": "The US is also investigating the firm for possible export control violations."
+            "word": "rival",
+            "meaning_ja": "競合する、ライバル",
+            "example_en": "Experts warn that offended clients might now switch to a rival luxury brand."
           },
           {
-            "word": "proceedings",
-            "meaning_ja": "法的手続、訴訟",
-            "example_en": "Legal proceedings will continue after an eight-week adjournment was granted."
+            "word": "downturn",
+            "meaning_ja": "業績不振、景気後退",
+            "example_en": "This scandal comes as the luxury sector faces a major business downturn."
           }
         ],
         "level": "B2",
-        "discussion_starter": "How should governments balance promoting advanced technology industries with strictly enforcing export controls and national security regulations?"
+        "discussion_starter": "How should luxury brands handle executive missteps to regain the trust of their high-spending customers?"
       },
       {
-        "title": "Musk, Zuckerberg, Altman, Amodei to face US congressional hearing on AI",
-        "link": "https://www.theguardian.com/us-news/2026/dec/29/congressional-hearing-ai-musk-zuckerberg-altman-amodei",
-        "source": "Guardian Business",
-        "published": "Tue, 29 Dec 2026 18:11:47 GMT",
-        "headline_ja": "マスク氏やザッカーバーグ氏ら、AIに関する米議会の公聴会へ出席へ",
+        "title": "Google says cutting-edge AI code stolen in Christmas hack",
+        "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business",
+        "published": "Wed, 30 Dec 2026 10:47:35 GMT",
+        "headline_ja": "グーグル、最先端AIのソースコードがクリスマスに盗難被害",
         "en_summary": [
-          "Major technology executives will testify before US lawmakers in February regarding artificial intelligence.",
-          "Democrats are preparing an ambitious push to regulate the rapidly growing technology.",
-          "The hearing addresses rising concerns over safety risks, energy use, and datacenters.",
-          "The proposed crackdown could spark a confrontation with the Trump administration.",
-          "Export controls on advanced chips have further complicated national security debates.",
-          "Industry leaders remain divided on how AI systems should be governed."
+          "Google reported that hackers stole source code for two advanced AI models during a Christmas cyber breach.",
+          "The attacker exploited an employee credential to access a digital testing environment.",
+          "The stolen code belonged to the Gemini 4 Hydrogen and Carbon systems, which perform autonomous tasks.",
+          "Google said it blocked the attack quickly and found no evidence of stolen customer data.",
+          "However, experts warn the stolen code could help a competitor improve its own AI technology.",
+          "Google is now working with the FBI to investigate the security vulnerability and find the attacker."
         ],
-        "ja_summary": "主要なテクノロジー企業の経営者たちが、2月に人工知能に関する米議会の公聴会で証言することになった。民主党は急速に成長する技術を規制するため、大規模な法整備を準備している。今回の公聴会では、安全性への懸念、エネルギー消費、データセンターに関する問題が取り上げられる。提案されている規制強化は、トランプ政権との対立を引き起こす可能性がある。先進的チップに対する輸出管理も、国家安全保障を巡る議論をさらに複雑にしている。業界のリーダーたちの間では、AIシステムをどのように管理すべきかについて意見が分かれている。",
+        "ja_summary": "グーグルは、クリスマス期間中のサイバー攻撃により、最新のAIモデル2つのソースコードが盗まれたと発表しました。攻撃者は従業員の認証情報の脆弱性を突き、テストプラットフォームへの侵入に成功しました。流出したのは、自律的なタスク処理を得意とする「Gemini 4 Hydrogen」と「Carbon」のコードです。同社は攻撃の遮断に成功し、顧客データの流出やコードの改ざんは確認されていないとしています。しかし専門家は、盗まれた技術が競合他社のAI開発に悪用される懸念を表明しています。グーグルは現在、FBIと協力して攻撃者の特定と捜査を進めています。",
         "vocab": [
           {
-            "word": "executives",
-            "meaning_ja": "役員、経営幹部",
-            "example_en": "Major technology executives will testify before US lawmakers in February regarding artificial intelligence."
+            "word": "breach",
+            "meaning_ja": "（セキュリティの）侵害、破られ",
+            "example_en": "Google reported that hackers stole source code for two advanced AI models during a Christmas cyber breach."
           },
           {
-            "word": "regulate",
-            "meaning_ja": "規制する",
-            "example_en": "Democrats are preparing an ambitious push to regulate the rapidly growing technology."
+            "word": "credential",
+            "meaning_ja": "認証情報（IDやパスワードなど）",
+            "example_en": "The attacker exploited an employee credential to access a digital testing environment."
           },
           {
-            "word": "concerns",
-            "meaning_ja": "懸念、心配",
-            "example_en": "The hearing addresses rising concerns over safety risks, energy use, and datacenters."
+            "word": "autonomous",
+            "meaning_ja": "自律的な、自動の",
+            "example_en": "The stolen code belonged to the Gemini 4 Hydrogen and Carbon systems, which perform autonomous tasks."
           },
           {
-            "word": "administration",
-            "meaning_ja": "政権、政府",
-            "example_en": "The proposed crackdown could spark a confrontation with the Trump administration."
+            "word": "competitor",
+            "meaning_ja": "競合他社、ライバル",
+            "example_en": "However, experts warn the stolen code could help a competitor improve its own AI technology."
           },
           {
-            "word": "divided",
-            "meaning_ja": "意見が分かれた",
-            "example_en": "Industry leaders remain divided on how AI systems should be governed."
+            "word": "vulnerability",
+            "meaning_ja": "脆弱性、弱点",
+            "example_en": "Google is now working with the FBI to investigate the security vulnerability and find the attacker."
           }
         ],
         "level": "B2",
-        "discussion_starter": "Do you think strict government regulation of artificial intelligence will hinder innovation or is it necessary for public safety?"
+        "discussion_starter": "What measures should major technology companies take to protect their core intellectual property from sophisticated cyberattacks?"
       }
     ],
     "lifestyle": [
       {
-        "title": "Ten careers, two decades: how ‘stability stacking’ helped me be an artist",
-        "link": "https://www.theguardian.com/wellness/2026/dec/29/stability-stacking-jobs-artists",
+        "title": "Gucci battles PR disaster after boss says top customers ‘milked like cows’",
+        "link": "https://www.theguardian.com/business/2026/dec/30/boss-of-gucci-owner-kering-top-customers-milk-like-cows-in-leaked-video",
         "source": "Guardian Life & Style",
-        "published": "Tue, 29 Dec 2026 14:00:55 GMT",
-        "headline_ja": "安定を重ねる働き方：20年間、芸術家を目指して複数のキャリアを歩んだ女性の記録",
+        "published": "Wed, 30 Dec 2026 17:57:32 GMT",
+        "headline_ja": "グッチCEOの過激発言が流出、株価下落で広報危機に直面",
         "en_summary": [
-          "A writer and visual artist shares her journey of working multiple jobs to support her creative passions.",
-          "Growing up in poverty, she held at least ten different careers over twenty years while pursuing art on the side.",
-          "She recently earned about ten thousand dollars a year from journalism, though she still relies on her day job.",
-          "Watching a television series about an author choosing art over marriage inspired her to reflect on her path.",
-          "Experts call this financial strategy stability stacking, where workers combine multiple income sources to survive.",
-          "Data shows that career stacking is especially common among artists compared to other professional fields today."
+          "The chief executive of Gucci's owner, Luca de Meo, faces a major public relations crisis after making controversial comments about top clients.",
+          "In a leaked video, he described wealthy customers who spend huge sums as crazy and said the company milks them like cows.",
+          "The insensitive remarks caused the company's share price to drop significantly on the stock market.",
+          "Earlier reports also revealed that he had blamed employees for the luxury brand's falling sales.",
+          "To limit the damage, de Meo posted an apology video online, stating that he intended to criticize the company rather than the buyers.",
+          "Despite the ongoing backlash, the controlling family continues to support him as he tries to reverse declining sales."
         ],
-        "ja_summary": "ある芸術家兼ライターが、創作活動を続けるために20年間で10以上の異なる職業を経験した道のりを語っている。貧しい家庭に育った彼女は、生活費を稼ぎながらアートや執筆を両立させるため、様々な非クリエイティブな仕事に従事してきた。現在でも本業を手放すことはできないが、近年はジャーナリズム活動からも収入を得ている。1901年の小説に基づくテレビドラマを見たことが、彼女に自身のキャリアを見つめ直すきっかけを与えた。専門家は、このように複数の収入源を重ねる働き方を「スタビリティ・スタッキング」と呼んでおり、この現象は現代の労働市場、特に芸術家の間で広く見られる傾向である。",
+        "ja_summary": "グッチの親会社ケリングの最高経営責任者（CEO）であるルカ・デ・メオ氏が、上顧客を「狂っている」「絞り尽くす」などと表現した発言動画が流出し、深刻な広報危機に直面しています。この発言を受けてケリングの株価は下落し、同氏は以前にも不振の責任を従業員になすりつけていたことが報じられていました。デ・メオ氏はSNSで顧客ではなく自社を批判する意図だったと謝罪動画を投稿しました。業績低迷が続く中、創業家一族は現在も同氏の支援を継続する姿勢を示しています。",
         "vocab": [
           {
-            "word": "creative",
-            "meaning_ja": "創造的な",
-            "example_en": "A writer and visual artist shares her journey of working multiple jobs to support her creative passions."
+            "word": "controversial",
+            "meaning_ja": "物議を醸す、波紋を広げる",
+            "example_en": "The chief executive of Gucci's owner, Luca de Meo, faces a major public relations crisis after making controversial comments about top clients."
           },
           {
-            "word": "poverty",
-            "meaning_ja": "貧困",
-            "example_en": "Growing up in poverty, she held at least ten different careers over twenty years while pursuing art on the side."
+            "word": "leak",
+            "meaning_ja": "情報漏洩（する）、流出（する）",
+            "example_en": "In a leaked video, he described wealthy customers who spend huge sums as crazy and said the company milks them like cows."
           },
           {
-            "word": "strategy",
-            "meaning_ja": "戦略",
-            "example_en": "Experts call this financial strategy stability stacking, where workers combine multiple income sources to survive."
+            "word": "blame",
+            "meaning_ja": "〜の責任にする、非難する",
+            "example_en": "Earlier reports also revealed that he had blamed employees for the luxury brand's falling sales."
           },
           {
-            "word": "common",
-            "meaning_ja": "一般的な、よくある",
-            "example_en": "Data shows that career stacking is especially common among artists compared to other professional fields today."
+            "word": "apology",
+            "meaning_ja": "謝罪、お詫び",
+            "example_en": "To limit the damage, de Meo posted an apology video online, stating that he intended to criticize the company rather than the buyers."
+          },
+          {
+            "word": "backlash",
+            "meaning_ja": "猛反発、逆風",
+            "example_en": "Despite the ongoing backlash, the controlling family continues to support him as he tries to reverse declining sales."
           }
         ],
         "level": "B2",
-        "discussion_starter": "How do you balance financial stability with pursuing your personal passions or creative projects?"
+        "discussion_starter": "How should luxury brand executives balance candid internal executive communication with their public brand image?"
       },
       {
-        "title": "‘Ozempic cigarettes’: women are picking up skinny cigs – for the look",
-        "link": "https://www.theguardian.com/lifeandstyle/2026/dec/29/skinny-cigarettes-women",
+        "title": "Misinformation ‘on steroids’: what health slopaganda did to us in 2026",
+        "link": "https://www.theguardian.com/wellness/2026/dec/30/health-ai-slopaganda",
         "source": "Guardian Life & Style",
-        "published": "Tue, 29 Dec 2026 12:00:50 GMT",
-        "headline_ja": "「オゼンピック・シガレット」：若い女性たちの間で細いタバコが人気を集める背景",
+        "published": "Wed, 30 Dec 2026 17:00:26 GMT",
+        "headline_ja": "生成AIによる偽の健康情報が横行、億単位の被害が発生",
         "en_summary": [
-          "Some young women are romantically embracing thin cigarettes as a fashionable accessory and a rebellious symbol.",
-          "A social media manager popularized the term Ozempic cigarettes after purchasing them during a trip abroad.",
-          "Pop culture icons and musicians frequently display these slim cigarette packs in public and on social media platforms.",
-          "Despite falling smoking rates overall, tobacco imagery remains common in modern entertainment and media content.",
-          "Tobacco companies state there is no intentional marketing push behind the slim cigarette trend this year.",
-          "Supporters view these stylish cigarettes not as a regular habit, but as a bold statement of attitude."
+          "Artificial intelligence is accelerating the spread of misleading health and wellness advice across social media platforms.",
+          "Creators use generative tools to easily produce fake influencers, including simulated doctors and celebrities.",
+          "These artificial accounts promote unregulated supplements and extreme diets by delivering convincing sales pitches.",
+          "The fraudulent practice has already cost consumers hundreds of millions of dollars globally.",
+          "Studies show that most people struggle to identify deepfake images, leaving many users vulnerable to deception.",
+          "Experts warn that urgent measures and stronger digital literacy are needed to combat this growing threat."
         ],
-        "ja_summary": "細いタバコがファッショナブルなアクセサリーや反逆の象徴として、一部の若い女性たちの間で再び人気を集めている。あるSNSマネージャーが海外旅行中に細いタバコを購入し、それを「オゼンピック・シガレット」と呼んで広めたことがきっかけとなった。ポップカルチャーのアイコンやミュージシャンたちも、細いタバコのパッケージを公の場やSNSで頻繁に露出させている。全体の喫煙率は低下しているものの、エンターテインメント業界におけるタバコの描写はいまだに多く見られる。たばこ会社は意図的なマーケティングを行っていないと主張しているが、愛好家たちはこれを単なる習慣ではなく自己表現の手段として楽しんでいる。",
+        "ja_summary": "生成AIの普及に伴い、SNS上で誤った健康情報やヘルスケア詐欺が急増しています。悪質な制作者はAIを駆使して架空の医師や有名人のアバターを作成し、規制されていないサプリメントや過激なダイエット法を拡散しています。これにより世界中で多額の詐欺被害が発生しており、芸能人がディープフェイク動画に騙される事例も報告されています。研究によると多くの人が生成AIの真偽を見抜くことが難しいため、専門家はデジタルリテラシーの強化と対策の必要性を訴えています。",
         "vocab": [
           {
-            "word": "fashionable",
-            "meaning_ja": "流行の、おしゃれな",
-            "example_en": "Some young women are romantically embracing thin cigarettes as a fashionable accessory and a rebellious symbol."
+            "word": "simulated",
+            "meaning_ja": "模擬の、人工の",
+            "example_en": "Creators use generative tools to easily produce fake influencers, including simulated doctors and celebrities."
           },
           {
-            "word": "popularized",
-            "meaning_ja": "普及させた、一般に広めた",
-            "example_en": "A social media manager popularized the term Ozempic cigarettes after purchasing them during a trip abroad."
+            "word": "unregulated",
+            "meaning_ja": "規制されていない、無認可の",
+            "example_en": "These artificial accounts promote unregulated supplements and extreme diets by delivering convincing sales pitches."
           },
           {
-            "word": "media",
-            "meaning_ja": "メディア、媒体",
-            "example_en": "A social media manager popularized the term Ozempic cigarettes after purchasing them during a trip abroad."
+            "word": "fraudulent",
+            "meaning_ja": "詐欺的な、不正な",
+            "example_en": "The fraudulent practice has already cost consumers hundreds of millions of dollars globally."
           },
           {
-            "word": "intentional",
-            "meaning_ja": "意図的な",
-            "example_en": "Tobacco companies state there is no intentional marketing push behind the slim cigarette trend this year."
-          },
-          {
-            "word": "habit",
-            "meaning_ja": "習慣、癖",
-            "example_en": "Supporters view these stylish cigarettes not as a regular habit, but as a bold statement of attitude."
+            "word": "vulnerable",
+            "meaning_ja": "騙されやすい、脆弱な",
+            "example_en": "Studies show that most people struggle to identify deepfake images, leaving many users vulnerable to deception."
           }
         ],
         "level": "B2",
-        "discussion_starter": "Why do you think vintage trends and harmful habits sometimes make a comeback through social media?"
+        "discussion_starter": "What responsibilities should social media platforms have in regulating AI-generated avatars promoting health products?"
       }
     ],
     "culture": [
       {
-        "title": "Harry Potter series reaches 46.8m global viewers, Skydance says",
-        "link": "https://www.bbc.co.uk/news/articles/cqvggpd4z5dvo?at_medium=RSS&at_campaign=rss",
+        "title": "New Dune film to be released in China despite cancellation of premiere",
+        "link": "https://www.bbc.co.uk/news/articles/cvzeede52dldo?at_medium=RSS&at_campaign=rss",
         "source": "BBC Entertainment & Arts",
-        "published": "Tue, 29 Dec 2026 11:27:13 GMT",
-        "headline_ja": "ハリー・ポッターのテレビシリーズが世界で4680万人の視聴者を獲得",
+        "published": "Wed, 30 Dec 2026 12:51:21 GMT",
+        "headline_ja": "『デューン3』、プレミア中止も中国での劇場公開が決定",
         "en_summary": [
-          "The new Harry Potter TV series achieved massive global success after its Christmas Day release.",
-          "HBO owners Skydance reported that the show reached over 46.8 million viewers initially.",
-          "Dominic McLaughlin, Alastair Stout, and Arabella Stanton star as the main trio in the adaptation.",
-          "Producers aim to cover all seven books over a ten-year production schedule.",
-          "Controversy surrounded the casting of Paapa Essiedu as Professor Snape, which sparked racist abuse.",
-          "Author J.K. Rowling strongly defended the actor's casting against online criticism."
+          "The new movie Dune: Part Three will open in Chinese cinemas despite the cancellation of its premiere.",
+          "Official schedules confirm that the film will have its release on 31 December 2026.",
+          "Regulators had previously stopped preview screenings due to a controversy over comments by the costume designer.",
+          "She stated that an outfit worn by actor Timothée Chalamet was inspired by the Dalai Lama.",
+          "Beijing considers the exiled Tibetan leader to be a dangerous separatist.",
+          "China remains a key market, as the previous two films brought in millions of dollars in ticket sales."
         ],
-        "ja_summary": "ハリー・ポッターの新テレビシリーズがクリスマスに配信され、世界中で4,680万人以上の視聴者を獲得しました。スカイダンス社によると、これはHBOのシリーズ初回としては過去最高の記録を大幅に更新するものです。制作陣は、原作の全7巻を10年間かけて丁寧に映像化していく計画を立てています。一方で、セブルス・スネイプ役に起用されたパープ・エスィエドゥの配役を巡っては、一部で議論や心ない批判も巻き起こりました。原作者のJ・K・ローリング氏はこの配役を強く支持し、俳優の演技力を最優先すべきだと主張しました。本作は今後もさらなるシーズン展開が予定されており、世界的な注目を集め続けています。",
+        "ja_summary": "映画『デューン 砂の惑星』の第3作が、プレミア試写会の中止にもかかわらず、予定通り中国で劇場公開されることになりました。公開決定に先立ち、衣装デザイナーが主役の衣装についてチベットの亡命指導者ダライ・ラマ14世に着想を得たと発言したことが問題視され、試写会が取りやめになっていました。中国政府はダライ・ラマを「分裂主義者」とみなしており、政治的過敏さから試写会が撤回された模様です。前2作が中国で数千万ドル規模の興行収入を記録した重要な市場であるため、予定通りの一般公開は関係者にとって安堵の決定となりました。",
         "vocab": [
           {
-            "word": "series",
-            "meaning_ja": "シリーズ、番組",
-            "example_en": "The new Harry Potter TV series achieved massive global success after its Christmas Day release."
+            "word": "cancellation",
+            "meaning_ja": "中止、取り消し",
+            "example_en": "The new movie Dune: Part Three will open in Chinese cinemas despite the cancellation of its premiere."
           },
           {
-            "word": "viewers",
-            "meaning_ja": "視聴者",
-            "example_en": "HBO owners Skydance reported that the show reached over 46.8 million viewers initially."
+            "word": "release",
+            "meaning_ja": "公開、封切り",
+            "example_en": "Official schedules confirm that the film will have its release on 31 December 2026."
           },
           {
-            "word": "star",
-            "meaning_ja": "主演する、出演する",
-            "example_en": "Dominic McLaughlin, Alastair Stout, and Arabella Stanton star as the main trio in the adaptation."
+            "word": "controversy",
+            "meaning_ja": "論争、物議",
+            "example_en": "Regulators had previously stopped preview screenings due to a controversy over comments by the costume designer."
           },
           {
-            "word": "production",
-            "meaning_ja": "制作、生産",
-            "example_en": "Producers aim to cover all seven books over a ten-year production schedule."
+            "word": "inspired",
+            "meaning_ja": "インスピレーションを受けた、着想を得た",
+            "example_en": "She stated that an outfit worn by actor Timothée Chalamet was inspired by the Dalai Lama."
           },
           {
-            "word": "criticism",
-            "meaning_ja": "批判",
-            "example_en": "Author J.K. Rowling strongly defended the actor's casting against online criticism."
+            "word": "separatist",
+            "meaning_ja": "分離主義者",
+            "example_en": "Beijing considers the exiled Tibetan leader to be a dangerous separatist."
           }
         ],
         "level": "B2",
-        "discussion_starter": "How do you feel about book adaptations that change aspects of beloved characters, and does casting ever influence your decision to watch a show?"
+        "discussion_starter": "Should film studios monitor production details more carefully when aiming for release in sensitive foreign markets?"
       },
       {
-        "title": "BBC faces probe over claims £9m cuts could breach Welsh language standards",
-        "link": "https://www.bbc.co.uk/news/articles/cxg55y535y61o?at_medium=RSS&at_campaign=rss",
+        "title": "AI allegations against award-winning Australian writer prompt magazine to remove stories",
+        "link": "https://www.bbc.co.uk/news/articles/cjy55nv46xzpo?at_medium=RSS&at_campaign=rss",
         "source": "BBC Entertainment & Arts",
-        "published": "Tue, 29 Dec 2026 11:00:35 GMT",
-        "headline_ja": "BBC、ウェールズ語放送の削減めぐり調査に直面",
+        "published": "Wed, 30 Dec 2026 07:09:20 GMT",
+        "headline_ja": "豪受賞作家にAI使用疑惑、文芸誌が作品を取り下げ",
         "en_summary": [
-          "The BBC is facing an official investigation over planned budget cuts to its Welsh medium services.",
-          "The corporation announced reductions to save nine million pounds by the 2027 to 2028 period.",
-          "Campaign group Cymdeithas yr Iaith argued that these cuts would severely impact the Welsh language.",
-          "BBC Wales maintained that it has not broken any laws amid significant financial challenges.",
-          "Broadcasting is generally excluded from standard rules, but strategic decisions may still apply.",
-          "The Welsh language commissioner will examine whether the corporation properly assessed the impact."
+          "An Australian writer named Kailum Graves is facing allegations of using artificial intelligence for his award-winning stories.",
+          "A literary journal at the University of Queensland removed his work after he declined to cooperate with an investigation.",
+          "Graves denied all claims and explained that he only used writing assistant software like Grammarly.",
+          "Following the controversy, several organizations have removed him from their prize lists or accepted his withdrawal.",
+          "He also reported online harassment to the police and temporarily stepped away from public activities.",
+          "This situation highlights growing concerns across the literary world about prize-winning works created with AI tools."
         ],
-        "ja_summary": "BBCは、ウェールズ語ラジオ放送の予算削減計画が言語基準に違反しているとして、調査を受けています。BBCは2027年度までに900万ポンドの経費削減を目指していますが、これがウェールズ語のサービス縮小につながると指摘されています。キャンペーン団体であるシムディハス・イ・ライスは、ウェールズ語コンテンツが英語に比べて希少であるため、削減による打撃がはるかに大きいと訴えました。一方、BBCウェールズ側は財政難を認めつつも、法律違反やウェールズ語軽視にはあたらないと反論しています。今後は、ウェールズ語コミッショナーの調査によって、今回の削減方針が法的な義務や言語への影響評価を正しく満たしているかどうかが判断されます。",
+        "ja_summary": "オーストラリアの文学賞受賞作家カイラム・グレイヴス氏が、投稿作品に生成AIを使用した疑惑を持たれ、文芸誌から作品を撤去される事態となっています。クイーンズランド大学の文芸誌は、同氏が内部調査への協力を拒否したため掲載を取りやめました。グレイヴス氏は疑惑を全面否定し、文章作成支援ソフトを使用しただけだと主張しています。しかし、ネット上での誹謗中傷を受けて警察へ通報し、精神的健康を守るため活動を休止しました。文壇全体でAIによる執筆疑惑が相次ぐ中、文学賞の信頼性をめぐる議論が深まっています。",
         "vocab": [
           {
+            "word": "allegations",
+            "meaning_ja": "疑惑、申し立て",
+            "example_en": "An Australian writer named Kailum Graves is facing allegations of using artificial intelligence for his award-winning stories."
+          },
+          {
             "word": "investigation",
-            "meaning_ja": "調査、捜査",
-            "example_en": "The BBC is facing an official investigation over planned budget cuts to its Welsh medium services."
+            "meaning_ja": "調査",
+            "example_en": "A literary journal at the University of Queensland removed his work after he declined to cooperate with an investigation."
           },
           {
-            "word": "cuts",
-            "meaning_ja": "削減",
-            "example_en": "The BBC is facing an official investigation over planned budget cuts to its Welsh medium services."
+            "word": "controversy",
+            "meaning_ja": "物議、騒動",
+            "example_en": "Following the controversy, several organizations have removed him from their prize lists or accepted his withdrawal."
           },
           {
-            "word": "language",
-            "meaning_ja": "言語",
-            "example_en": "Campaign group Cymdeithas yr Iaith argued that these cuts would severely impact the Welsh language."
+            "word": "harassment",
+            "meaning_ja": "嫌がらせ、誹謗中傷",
+            "example_en": "He also reported online harassment to the police and temporarily stepped away from public activities."
           },
           {
-            "word": "financial",
-            "meaning_ja": "財政上の、金融の",
-            "example_en": "BBC Wales maintained that it has not broken any laws amid significant financial challenges."
-          },
-          {
-            "word": "decisions",
-            "meaning_ja": "決定",
-            "example_en": "Broadcasting is generally excluded from standard rules, but strategic decisions may still apply."
+            "word": "highlights",
+            "meaning_ja": "浮き彫りにする、強調する",
+            "example_en": "This situation highlights growing concerns across the literary world about prize-winning works created with AI tools."
           }
         ],
         "level": "B2",
-        "discussion_starter": "What responsibilities do public broadcasters have to protect minority languages when facing severe financial pressures?"
+        "discussion_starter": "Where should literary competitions draw the line between using AI editing tools and generating creative writing?"
       }
     ]
   }
