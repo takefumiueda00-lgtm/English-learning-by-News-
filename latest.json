@@ -1,276 +1,281 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "model": "gemini-3.6-flash",
   "categories": {
     "business": [
       {
-        "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
-        "link": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Business",
-        "published": "Wed, 30 Dec 2026 16:27:31 GMT",
-        "headline_ja": "グッチ親会社トップ、上客を「搾乳」例えで非難浴び謝罪",
+        "title": "Trump signs bill banning Chinese car sales in US until at least 2042",
+        "link": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill",
+        "source": "Guardian Business",
+        "published": "Thu, 31 Dec 2026 10:27:05 GMT",
+        "headline_ja": "トランプ氏、2042年まで中国製自動車の米国販売を禁止する法案に署名",
         "en_summary": [
-          "The head of Gucci's parent company had to apologize after comments from a meeting were leaked.",
-          "He had called wealthy customers crazy and said the firm milked them like cows.",
-          "The top executive admitted his remarks were wrong and stated that he went too far.",
-          "Experts warn that offended clients might now switch to a rival luxury brand.",
-          "This scandal comes as the luxury sector faces a major business downturn.",
-          "Other leaders in the company have also recently faced criticism for making insensitive comments about customers."
+          "President Donald Trump signed a new law that bans Chinese cars in the US market until at least 2042.",
+          "US lawmakers created this law to protect local automakers and prevent security risks related to driver data.",
+          "The commerce department also gained the power to extend this ban indefinitely.",
+          "In response, China strongly criticized the move, calling it a protectionist action that harms global supply chains.",
+          "On the same day, Trump also announced a 15 percent tariff on refined copper imports.",
+          "This decision is likely to escalate trade tensions between the world's two largest economies."
         ],
-        "ja_summary": "グッチの親会社であるケリングのトップ、ルカ・デ・メオ氏が、高額消費者を「牛のように搾乳している」などと発言した映像が流出し、謝罪しました。同氏は社内会議で、年間数万ユーロを使う顧客を「狂っている」と表現していました。発言発覚後、同社の株価は一時4％下落しました。専門家は、顧客が侮辱されたと感じ、競合ブランドへ乗り換えるリスクを指摘しています。今回の不祥事は、中国市場の失速などによる高級品業界全体の業績低迷の中で発生しました。過去にも同社幹部が不適切な発言をして謝罪しており、ブランドイメージへの影響が懸念されています。",
+        "ja_summary": "トランプ米大統領は、少なくとも2042年まで中国製自動車の米国内での製造、販売、輸入を禁止する法案に署名しました。米国政府はこの規制を無期限に延長する権限も得ます。米国内の自動車産業を安価な電気自動車（EV）から保護し、データ収集による安全保障上のリスクを減らすことが目的とされています。中国側は市場原則に反する保護主義的な措置だと強く反発し、国際供給網を混乱させると批判しました。同日には精製銅への新たな関税も発表され、両国間の貿易摩擦が一段と激化することが懸念されています。",
         "vocab": [
           {
-            "word": "apologize",
-            "meaning_ja": "謝罪する",
-            "example_en": "The head of Gucci's parent company had to apologize after comments from a meeting were leaked."
+            "word": "ban",
+            "meaning_ja": "禁止、禁止令",
+            "example_en": "President Donald Trump signed a new law that bans Chinese cars in the US market until at least 2042."
           },
           {
-            "word": "executive",
-            "meaning_ja": "幹部、経営責任者",
-            "example_en": "The top executive admitted his remarks were wrong and stated that he went too far."
+            "word": "protect",
+            "meaning_ja": "保護する、守る",
+            "example_en": "US lawmakers created this law to protect local automakers and prevent security risks related to driver data."
+          },
+          {
+            "word": "risk",
+            "meaning_ja": "リスク、危険性",
+            "example_en": "US lawmakers created this law to protect local automakers and prevent security risks related to driver data."
+          },
+          {
+            "word": "criticize",
+            "meaning_ja": "批判する、非難する",
+            "example_en": "In response, China strongly criticized the move, calling it a protectionist action that harms global supply chains."
+          },
+          {
+            "word": "escalate",
+            "meaning_ja": "エスカレートさせる、激化させる",
+            "example_en": "This decision is likely to escalate trade tensions between the world's two largest economies."
+          }
+        ],
+        "level": "B2",
+        "discussion_starter": "Do you think complete bans on products from specific countries are an effective way to protect national security and local industries?"
+      },
+      {
+        "title": "Can Gucci boss stay on after ‘self-damaging’ comments about customers?",
+        "link": "https://www.theguardian.com/business/2026/dec/30/how-bad-business-will-gucci-boss-comments-be",
+        "source": "Guardian Business",
+        "published": "Wed, 30 Dec 2026 18:02:05 GMT",
+        "headline_ja": "グッチ親会社のCEO、上顧客への失言で辞任論が浮上",
+        "en_summary": [
+          "Luca de Meo, the head of Gucci's parent company Kering, faces backlash after insulting top clients.",
+          "A leaked internal video showed him referring to high-spending customers as crazies.",
+          "The controversial remarks caused Kering's stock price to drop significantly.",
+          "De Meo publicly apologized on social media, explaining that his goal was to criticize internal performance instead.",
+          "Industry experts described his statements as self-damaging and questioned if he can remain in his position.",
+          "The incident has drawn comparisons to famous past corporate public relations disasters."
+        ],
+        "ja_summary": "高級ブランド「グッチ」を傘下に持つケリングの最高経営責任者（CEO）であるルカ・デ・メオ氏が、顧客を侮辱する発言をしたことで批判に直面しています。社内ミーティングの漏洩動画で、同氏は高額消費を行う上顧客を「狂人」と呼びました。この発言を受けてケリングの株価は急落しました。デ・メオ氏はSNSで動画を公開し、顧客ではなく会社自体を批判する意図だったと謝罪しました。しかし専門家は彼の発言を「自己破壊的」と評しており、過去の企業失言問題と比較され、最高経営責任者としての続投が疑問視されています。",
+        "vocab": [
+          {
+            "word": "backlash",
+            "meaning_ja": "反発、強い批判",
+            "example_en": "Luca de Meo, the head of Gucci's parent company Kering, faces backlash after insulting top clients."
           },
           {
             "word": "remark",
-            "meaning_ja": "発言、意見",
-            "example_en": "The top executive admitted his remarks were wrong and stated that he went too far."
+            "meaning_ja": "発言、言明",
+            "example_en": "The controversial remarks caused Kering's stock price to drop significantly."
           },
           {
-            "word": "rival",
-            "meaning_ja": "競合する、ライバル",
-            "example_en": "Experts warn that offended clients might now switch to a rival luxury brand."
+            "word": "apologize",
+            "meaning_ja": "謝罪する",
+            "example_en": "De Meo publicly apologized on social media, explaining that his goal was to criticize internal performance instead."
           },
           {
-            "word": "downturn",
-            "meaning_ja": "業績不振、景気後退",
-            "example_en": "This scandal comes as the luxury sector faces a major business downturn."
+            "word": "self-damaging",
+            "meaning_ja": "自己破壊的な、自分の利益を損なう",
+            "example_en": "Industry experts described his statements as self-damaging and questioned if he can remain in his position."
+          },
+          {
+            "word": "disaster",
+            "meaning_ja": "大惨事、大失敗",
+            "example_en": "The incident has drawn comparisons to famous past corporate public relations disasters."
           }
         ],
         "level": "B2",
-        "discussion_starter": "How should luxury brands handle executive missteps to regain the trust of their high-spending customers?"
-      },
-      {
-        "title": "Google says cutting-edge AI code stolen in Christmas hack",
-        "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Business",
-        "published": "Wed, 30 Dec 2026 10:47:35 GMT",
-        "headline_ja": "グーグル、最先端AIのソースコードがクリスマスに盗難被害",
-        "en_summary": [
-          "Google reported that hackers stole source code for two advanced AI models during a Christmas cyber breach.",
-          "The attacker exploited an employee credential to access a digital testing environment.",
-          "The stolen code belonged to the Gemini 4 Hydrogen and Carbon systems, which perform autonomous tasks.",
-          "Google said it blocked the attack quickly and found no evidence of stolen customer data.",
-          "However, experts warn the stolen code could help a competitor improve its own AI technology.",
-          "Google is now working with the FBI to investigate the security vulnerability and find the attacker."
-        ],
-        "ja_summary": "グーグルは、クリスマス期間中のサイバー攻撃により、最新のAIモデル2つのソースコードが盗まれたと発表しました。攻撃者は従業員の認証情報の脆弱性を突き、テストプラットフォームへの侵入に成功しました。流出したのは、自律的なタスク処理を得意とする「Gemini 4 Hydrogen」と「Carbon」のコードです。同社は攻撃の遮断に成功し、顧客データの流出やコードの改ざんは確認されていないとしています。しかし専門家は、盗まれた技術が競合他社のAI開発に悪用される懸念を表明しています。グーグルは現在、FBIと協力して攻撃者の特定と捜査を進めています。",
-        "vocab": [
-          {
-            "word": "breach",
-            "meaning_ja": "（セキュリティの）侵害、破られ",
-            "example_en": "Google reported that hackers stole source code for two advanced AI models during a Christmas cyber breach."
-          },
-          {
-            "word": "credential",
-            "meaning_ja": "認証情報（IDやパスワードなど）",
-            "example_en": "The attacker exploited an employee credential to access a digital testing environment."
-          },
-          {
-            "word": "autonomous",
-            "meaning_ja": "自律的な、自動の",
-            "example_en": "The stolen code belonged to the Gemini 4 Hydrogen and Carbon systems, which perform autonomous tasks."
-          },
-          {
-            "word": "competitor",
-            "meaning_ja": "競合他社、ライバル",
-            "example_en": "However, experts warn the stolen code could help a competitor improve its own AI technology."
-          },
-          {
-            "word": "vulnerability",
-            "meaning_ja": "脆弱性、弱点",
-            "example_en": "Google is now working with the FBI to investigate the security vulnerability and find the attacker."
-          }
-        ],
-        "level": "B2",
-        "discussion_starter": "What measures should major technology companies take to protect their core intellectual property from sophisticated cyberattacks?"
+        "discussion_starter": "How should a company manage public relations when its top executive makes a damaging public mistake?"
       }
     ],
     "lifestyle": [
       {
-        "title": "Gucci battles PR disaster after boss says top customers ‘milked like cows’",
-        "link": "https://www.theguardian.com/business/2026/dec/30/boss-of-gucci-owner-kering-top-customers-milk-like-cows-in-leaked-video",
+        "title": "‘Big corporations suck the joy out of reading’: why book lovers are leaving Goodreads",
+        "link": "https://www.theguardian.com/books/2026/dec/31/why-book-lovers-leaving-goodreads-storygraph-fable",
         "source": "Guardian Life & Style",
-        "published": "Wed, 30 Dec 2026 17:57:32 GMT",
-        "headline_ja": "グッチCEOの過激発言が流出、株価下落で広報危機に直面",
+        "published": "Thu, 31 Dec 2026 16:15:00 GMT",
+        "headline_ja": "「大企業は読書の喜びを奪う」Goodreadsを離れる読者たちが向かう先",
         "en_summary": [
-          "The chief executive of Gucci's owner, Luca de Meo, faces a major public relations crisis after making controversial comments about top clients.",
-          "In a leaked video, he described wealthy customers who spend huge sums as crazy and said the company milks them like cows.",
-          "The insensitive remarks caused the company's share price to drop significantly on the stock market.",
-          "Earlier reports also revealed that he had blamed employees for the luxury brand's falling sales.",
-          "To limit the damage, de Meo posted an apology video online, stating that he intended to criticize the company rather than the buyers.",
-          "Despite the ongoing backlash, the controlling family continues to support him as he tries to reverse declining sales."
+          "Many readers are switching from Goodreads to alternative book-tracking apps like StoryGraph and Fable.",
+          "Goodreads is owned by Amazon and remains the largest platform, claiming over 150 million registered members.",
+          "Some users dislike Amazon's corporate dominance and want to support independent booksellers instead.",
+          "StoryGraph provides granular review features, mood tags, and charts to visualize reading habits.",
+          "Other readers stay on Goodreads because of its wider database of book identification numbers.",
+          "Still, the growth of new platforms shows that readers are actively seeking alternatives to big corporations."
         ],
-        "ja_summary": "グッチの親会社ケリングの最高経営責任者（CEO）であるルカ・デ・メオ氏が、上顧客を「狂っている」「絞り尽くす」などと表現した発言動画が流出し、深刻な広報危機に直面しています。この発言を受けてケリングの株価は下落し、同氏は以前にも不振の責任を従業員になすりつけていたことが報じられていました。デ・メオ氏はSNSで顧客ではなく自社を批判する意図だったと謝罪動画を投稿しました。業績低迷が続く中、創業家一族は現在も同氏の支援を継続する姿勢を示しています。",
+        "ja_summary": "Amazon傘下の読書記録アプリ「Goodreads」から、StoryGraphやFableといった代替アプリへと乗り換える読者が増えています。Goodreadsは1億5,000万人以上の登録者を擁する最大手ですが、大企業による市場支配や個人書店への影響を警戒するユーザーが離脱し始めています。2019年に設立されたStoryGraphは、読書の気分（ムード）指定や詳細なタグ付け、読書習慣のグラフ化などきめ細かな機能を提供しています。書籍データベースの網羅性からGoodreadsに留まる人もいますが、新しいプラットフォームの台頭は読者の多様なニーズを示しています。",
         "vocab": [
           {
-            "word": "controversial",
-            "meaning_ja": "物議を醸す、波紋を広げる",
-            "example_en": "The chief executive of Gucci's owner, Luca de Meo, faces a major public relations crisis after making controversial comments about top clients."
+            "word": "switch",
+            "meaning_ja": "乗り換える、切り替える",
+            "example_en": "Many readers are switching from Goodreads to alternative book-tracking apps like StoryGraph and Fable."
           },
           {
-            "word": "leak",
-            "meaning_ja": "情報漏洩（する）、流出（する）",
-            "example_en": "In a leaked video, he described wealthy customers who spend huge sums as crazy and said the company milks them like cows."
+            "word": "corporate",
+            "meaning_ja": "企業の、大企業の",
+            "example_en": "Some users dislike Amazon's corporate dominance and want to support independent booksellers instead."
           },
           {
-            "word": "blame",
-            "meaning_ja": "〜の責任にする、非難する",
-            "example_en": "Earlier reports also revealed that he had blamed employees for the luxury brand's falling sales."
+            "word": "feature",
+            "meaning_ja": "機能、特徴",
+            "example_en": "StoryGraph provides granular review features, mood tags, and charts to visualize reading habits."
           },
           {
-            "word": "apology",
-            "meaning_ja": "謝罪、お詫び",
-            "example_en": "To limit the damage, de Meo posted an apology video online, stating that he intended to criticize the company rather than the buyers."
+            "word": "visualize",
+            "meaning_ja": "視覚化する、可視化する",
+            "example_en": "StoryGraph provides granular review features, mood tags, and charts to visualize reading habits."
           },
           {
-            "word": "backlash",
-            "meaning_ja": "猛反発、逆風",
-            "example_en": "Despite the ongoing backlash, the controlling family continues to support him as he tries to reverse declining sales."
+            "word": "database",
+            "meaning_ja": "データベース",
+            "example_en": "Other readers stay on Goodreads because of its wider database of book identification numbers."
           }
         ],
         "level": "B2",
-        "discussion_starter": "How should luxury brand executives balance candid internal executive communication with their public brand image?"
+        "discussion_starter": "Do you prefer using independent digital tools or platforms owned by big tech corporations, and why?"
       },
       {
-        "title": "Misinformation ‘on steroids’: what health slopaganda did to us in 2026",
-        "link": "https://www.theguardian.com/wellness/2026/dec/30/health-ai-slopaganda",
+        "title": "‘I definitely get more done’: are ‘personal curriculums’ the new resolutions?",
+        "link": "https://www.theguardian.com/lifeandstyle/2027/jan/01/personal-curriculums-learning-new-year-resolutions",
         "source": "Guardian Life & Style",
-        "published": "Wed, 30 Dec 2026 17:00:26 GMT",
-        "headline_ja": "生成AIによる偽の健康情報が横行、億単位の被害が発生",
+        "published": "Thu, 31 Dec 2026 14:00:52 GMT",
+        "headline_ja": "新年の目標設定に代わる新たなトレンド「パーソナル・カリキュラム」とは？",
         "en_summary": [
-          "Artificial intelligence is accelerating the spread of misleading health and wellness advice across social media platforms.",
-          "Creators use generative tools to easily produce fake influencers, including simulated doctors and celebrities.",
-          "These artificial accounts promote unregulated supplements and extreme diets by delivering convincing sales pitches.",
-          "The fraudulent practice has already cost consumers hundreds of millions of dollars globally.",
-          "Studies show that most people struggle to identify deepfake images, leaving many users vulnerable to deception.",
-          "Experts warn that urgent measures and stronger digital literacy are needed to combat this growing threat."
+          "Adult learners are increasingly adopting personal curriculums to organize their self-directed study goals.",
+          "Unlike simple reading lists, these structured programs allow people to dive deep into various topics.",
+          "Content creators and parents are sharing their custom learning themes on platforms like TikTok and Instagram.",
+          "Themes can range from creative arts and history to learning languages or practical skills.",
+          "Learners often adjust their schedules from quarterly blocks to yearly plans to lower pressure.",
+          "Overall, this structured approach helps busy adults find time for continuous personal growth."
         ],
-        "ja_summary": "生成AIの普及に伴い、SNS上で誤った健康情報やヘルスケア詐欺が急増しています。悪質な制作者はAIを駆使して架空の医師や有名人のアバターを作成し、規制されていないサプリメントや過激なダイエット法を拡散しています。これにより世界中で多額の詐欺被害が発生しており、芸能人がディープフェイク動画に騙される事例も報告されています。研究によると多くの人が生成AIの真偽を見抜くことが難しいため、専門家はデジタルリテラシーの強化と対策の必要性を訴えています。",
+        "ja_summary": "新年の抱負に代わり、大人の間で独学の学習計画を立てる「パーソナル・カリキュラム」が注目を集めています。単なる「読みたい本リスト」とは異なり、歴史や言語習得、クリエイティブ活動など特定のテーマを掘り下げる構造化された学習法です。TikTokやInstagramを通じて人気が高まり、参加者は自分の興味に合わせて年間や季節ごとの計画を作成しています。仕事や家事に追われる大人でも、時間を作って継続的な自己研鑽に取り組む手段として活用されています。プレッシャーを減らすため、四半期単位から年間単位へと柔軟に調整する人も増えています。",
         "vocab": [
           {
-            "word": "simulated",
-            "meaning_ja": "模擬の、人工の",
-            "example_en": "Creators use generative tools to easily produce fake influencers, including simulated doctors and celebrities."
+            "word": "adopt",
+            "meaning_ja": "採用する、取り入れる",
+            "example_en": "Adult learners are increasingly adopting personal curriculums to organize their self-directed study goals."
           },
           {
-            "word": "unregulated",
-            "meaning_ja": "規制されていない、無認可の",
-            "example_en": "These artificial accounts promote unregulated supplements and extreme diets by delivering convincing sales pitches."
+            "word": "structured",
+            "meaning_ja": "構造化された、体系的な",
+            "example_en": "Unlike simple reading lists, these structured programs allow people to dive deep into various topics."
           },
           {
-            "word": "fraudulent",
-            "meaning_ja": "詐欺的な、不正な",
-            "example_en": "The fraudulent practice has already cost consumers hundreds of millions of dollars globally."
+            "word": "range",
+            "meaning_ja": "多岐にわたる、範囲が及ぶ",
+            "example_en": "Themes can range from creative arts and history to learning languages or practical skills."
           },
           {
-            "word": "vulnerable",
-            "meaning_ja": "騙されやすい、脆弱な",
-            "example_en": "Studies show that most people struggle to identify deepfake images, leaving many users vulnerable to deception."
+            "word": "adjust",
+            "meaning_ja": "調整する、変更する",
+            "example_en": "Learners often adjust their schedules from quarterly blocks to yearly plans to lower pressure."
+          },
+          {
+            "word": "pressure",
+            "meaning_ja": "プレッシャー、負担",
+            "example_en": "Learners often adjust their schedules from quarterly blocks to yearly plans to lower pressure."
           }
         ],
         "level": "B2",
-        "discussion_starter": "What responsibilities should social media platforms have in regulating AI-generated avatars promoting health products?"
+        "discussion_starter": "What topics or skills would you include if you created your own personal study curriculum for this year?"
       }
     ],
     "culture": [
       {
-        "title": "New Dune film to be released in China despite cancellation of premiere",
-        "link": "https://www.bbc.co.uk/news/articles/cvzeede52dldo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Entertainment & Arts",
-        "published": "Wed, 30 Dec 2026 12:51:21 GMT",
-        "headline_ja": "『デューン3』、プレミア中止も中国での劇場公開が決定",
+        "title": "‘Our deep soul need for intimacy gets buried by AI rubble’: Andrew Garfield on cults, daddies and doomsday",
+        "link": "https://www.theguardian.com/film/2026/dec/31/andrew-garfield-simon-rich-artificial-interview-ai-sam-altman",
+        "source": "Guardian Culture",
+        "published": "Thu, 31 Dec 2026 05:00:44 GMT",
+        "headline_ja": "AIの脅威を描く新作映画：アンドリュー・ガーフィールドがサム・アルトマン役に挑む",
         "en_summary": [
-          "The new movie Dune: Part Three will open in Chinese cinemas despite the cancellation of its premiere.",
-          "Official schedules confirm that the film will have its release on 31 December 2026.",
-          "Regulators had previously stopped preview screenings due to a controversy over comments by the costume designer.",
-          "She stated that an outfit worn by actor Timothée Chalamet was inspired by the Dalai Lama.",
-          "Beijing considers the exiled Tibetan leader to be a dangerous separatist.",
-          "China remains a key market, as the previous two films brought in millions of dollars in ticket sales."
+          "Writer Simon Rich created a movie called Artificial to warn the public about the fast growth of AI.",
+          "Before writing the film, he published articles and podcasts about AI risks, but people largely ignored them.",
+          "Actor Andrew Garfield stars in the movie as OpenAI chief Sam Altman.",
+          "The film portrays the origin and evolution of AI technology, starting from a basement computer at a university.",
+          "Garfield stated that audiences are eager to understand the powerful people behind modern AI.",
+          "The creators researched the story carefully to highlight how quickly this historical reality has unfolded."
         ],
-        "ja_summary": "映画『デューン 砂の惑星』の第3作が、プレミア試写会の中止にもかかわらず、予定通り中国で劇場公開されることになりました。公開決定に先立ち、衣装デザイナーが主役の衣装についてチベットの亡命指導者ダライ・ラマ14世に着想を得たと発言したことが問題視され、試写会が取りやめになっていました。中国政府はダライ・ラマを「分裂主義者」とみなしており、政治的過敏さから試写会が撤回された模様です。前2作が中国で数千万ドル規模の興行収入を記録した重要な市場であるため、予定通りの一般公開は関係者にとって安堵の決定となりました。",
+        "ja_summary": "劇作家のサイモン・リッチ氏は、人工知能の急速な進化と危険性を世界に警告するため、映画『Artificial』を製作しました。リッチ氏は以前にも記事やポッドキャストで警鐘を鳴らしていましたが、大きな関心を集められず映画制作に至りました。本作では、俳優のアンドリュー・ガーフィールドがOpenAIのサム・アルトマンCEO役を演じています。物語は、大学の実験室から始まったAIの誕生と、その驚異的な成長を緻密な取材に基づき描いています。ガーフィールド氏は、観客がAI業界を率いる権力者たちの実態を深く知りたがっていると語っています。",
         "vocab": [
           {
-            "word": "cancellation",
-            "meaning_ja": "中止、取り消し",
-            "example_en": "The new movie Dune: Part Three will open in Chinese cinemas despite the cancellation of its premiere."
+            "word": "warn",
+            "meaning_ja": "警告する、注意を促す",
+            "example_en": "Writer Simon Rich created a movie called Artificial to warn the public about the fast growth of AI."
           },
           {
-            "word": "release",
-            "meaning_ja": "公開、封切り",
-            "example_en": "Official schedules confirm that the film will have its release on 31 December 2026."
+            "word": "publish",
+            "meaning_ja": "発表する、出版する",
+            "example_en": "Before writing the film, he published articles and podcasts about AI risks, but people largely ignored them."
           },
           {
-            "word": "controversy",
-            "meaning_ja": "論争、物議",
-            "example_en": "Regulators had previously stopped preview screenings due to a controversy over comments by the costume designer."
+            "word": "portray",
+            "meaning_ja": "描く、描写する",
+            "example_en": "The film portrays the origin and evolution of AI technology, starting from a basement computer at a university."
           },
           {
-            "word": "inspired",
-            "meaning_ja": "インスピレーションを受けた、着想を得た",
-            "example_en": "She stated that an outfit worn by actor Timothée Chalamet was inspired by the Dalai Lama."
+            "word": "eager",
+            "meaning_ja": "熱心な、強く望んでいる",
+            "example_en": "Garfield stated that audiences are eager to understand the powerful people behind modern AI."
           },
           {
-            "word": "separatist",
-            "meaning_ja": "分離主義者",
-            "example_en": "Beijing considers the exiled Tibetan leader to be a dangerous separatist."
+            "word": "unfold",
+            "meaning_ja": "展開する、明らかになる",
+            "example_en": "The creators researched the story carefully to highlight how quickly this historical reality has unfolded."
           }
         ],
         "level": "B2",
-        "discussion_starter": "Should film studios monitor production details more carefully when aiming for release in sensitive foreign markets?"
+        "discussion_starter": "Do you think movies and entertainment are effective tools for warning the public about technological risks?"
       },
       {
-        "title": "AI allegations against award-winning Australian writer prompt magazine to remove stories",
-        "link": "https://www.bbc.co.uk/news/articles/cjy55nv46xzpo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Entertainment & Arts",
-        "published": "Wed, 30 Dec 2026 07:09:20 GMT",
-        "headline_ja": "豪受賞作家にAI使用疑惑、文芸誌が作品を取り下げ",
+        "title": "Tarot, witchcraft, a vampire ball: how occult religion took over the US",
+        "link": "https://www.theguardian.com/books/2026/dec/30/occult-magic-new-age-spirituality-culture",
+        "source": "Guardian Culture",
+        "published": "Wed, 30 Dec 2026 14:00:25 GMT",
+        "headline_ja": "全米で急拡大する「オカルト文化」：伝統的宗教からオルタナティブ精神性への移行",
         "en_summary": [
-          "An Australian writer named Kailum Graves is facing allegations of using artificial intelligence for his award-winning stories.",
-          "A literary journal at the University of Queensland removed his work after he declined to cooperate with an investigation.",
-          "Graves denied all claims and explained that he only used writing assistant software like Grammarly.",
-          "Following the controversy, several organizations have removed him from their prize lists or accepted his withdrawal.",
-          "He also reported online harassment to the police and temporarily stepped away from public activities.",
-          "This situation highlights growing concerns across the literary world about prize-winning works created with AI tools."
+          "Sociologist Christian Smith researched the strong growth of alternative spirituality across the United States.",
+          "His research shows that pagan believers now outnumber Presbyterians in the American population.",
+          "In addition, shops selling magic and occult items have become far more common than traditional Christian bookstores.",
+          "Smith investigated various unusual subcultures, including neopaganism, crystal healing, and an urban vampire scene.",
+          "He explains that people in a tech-saturated world crave mystery and personal spiritual meaning.",
+          "Unlike traditional religions, this modern occulture focuses on immediate spiritual energy rather than the afterlife."
         ],
-        "ja_summary": "オーストラリアの文学賞受賞作家カイラム・グレイヴス氏が、投稿作品に生成AIを使用した疑惑を持たれ、文芸誌から作品を撤去される事態となっています。クイーンズランド大学の文芸誌は、同氏が内部調査への協力を拒否したため掲載を取りやめました。グレイヴス氏は疑惑を全面否定し、文章作成支援ソフトを使用しただけだと主張しています。しかし、ネット上での誹謗中傷を受けて警察へ通報し、精神的健康を守るため活動を休止しました。文壇全体でAIによる執筆疑惑が相次ぐ中、文学賞の信頼性をめぐる議論が深まっています。",
+        "ja_summary": "社会学者のクリスチャン・スミス氏の研究によると、全米でオカルトやオルタナティブ精神性が急拡大しています。現在アメリカでは、ペイガン（異教徒）の数が伝統的な長老派教会（プレスビテリアン）の信奉者数を上回っています。また、魔法やオカルト商品を扱う店舗の数はキリスト教書店を大きく凌駕しています。スミス氏は、現代人がテクノロジー過多な社会の中で神秘性や個人の精神的な意味を求めていると指摘します。従来の宗教が死後の世界を重視するのに対し、新たなオカルト文化は現在の身近なエネルギーや経験を重んじる点が特徴です。",
         "vocab": [
           {
-            "word": "allegations",
-            "meaning_ja": "疑惑、申し立て",
-            "example_en": "An Australian writer named Kailum Graves is facing allegations of using artificial intelligence for his award-winning stories."
+            "word": "outnumber",
+            "meaning_ja": "〜の数を上回る",
+            "example_en": "His research shows that pagan believers now outnumber Presbyterians in the American population."
           },
           {
-            "word": "investigation",
-            "meaning_ja": "調査",
-            "example_en": "A literary journal at the University of Queensland removed his work after he declined to cooperate with an investigation."
+            "word": "common",
+            "meaning_ja": "一般的な、広く見られる",
+            "example_en": "In addition, shops selling magic and occult items have become far more common than traditional Christian bookstores."
           },
           {
-            "word": "controversy",
-            "meaning_ja": "物議、騒動",
-            "example_en": "Following the controversy, several organizations have removed him from their prize lists or accepted his withdrawal."
+            "word": "investigate",
+            "meaning_ja": "調査する、研究する",
+            "example_en": "Smith investigated various unusual subcultures, including neopaganism, crystal healing, and an urban vampire scene."
           },
           {
-            "word": "harassment",
-            "meaning_ja": "嫌がらせ、誹謗中傷",
-            "example_en": "He also reported online harassment to the police and temporarily stepped away from public activities."
+            "word": "crave",
+            "meaning_ja": "切望する、強く求める",
+            "example_en": "He explains that people in a tech-saturated world crave mystery and personal spiritual meaning."
           },
           {
-            "word": "highlights",
-            "meaning_ja": "浮き彫りにする、強調する",
-            "example_en": "This situation highlights growing concerns across the literary world about prize-winning works created with AI tools."
+            "word": "immediate",
+            "meaning_ja": "身近な、即座の",
+            "example_en": "Unlike traditional religions, this modern occulture focuses on immediate spiritual energy rather than the afterlife."
           }
         ],
         "level": "B2",
-        "discussion_starter": "Where should literary competitions draw the line between using AI editing tools and generating creative writing?"
+        "discussion_starter": "Why do you think people in modern, technology-saturated societies are becoming more drawn to non-traditional spirituality?"
       }
     ]
   }
