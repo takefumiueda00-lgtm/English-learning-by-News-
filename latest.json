@@ -1,281 +1,281 @@
 {
-  "date": "2027-01-01",
-  "model": "gemini-3.6-flash",
+  "date": "2027-01-02",
+  "model": "gemini-3.8-flash",
   "categories": {
     "business": [
       {
-        "title": "Trump signs bill banning Chinese car sales in US until at least 2042",
-        "link": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill",
-        "source": "Guardian Business",
-        "published": "Thu, 31 Dec 2026 10:27:05 GMT",
-        "headline_ja": "トランプ氏、2042年まで中国製自動車の米国販売を禁止する法案に署名",
+        "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+        "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business",
+        "published": "Fri, 01 Jan 2027 04:10:27 GMT",
+        "headline_ja": "トランプ米大統領、カナダ産自動車への関税を35％に引き上げ",
         "en_summary": [
-          "President Donald Trump signed a new law that bans Chinese cars in the US market until at least 2042.",
-          "US lawmakers created this law to protect local automakers and prevent security risks related to driver data.",
-          "The commerce department also gained the power to extend this ban indefinitely.",
-          "In response, China strongly criticized the move, calling it a protectionist action that harms global supply chains.",
-          "On the same day, Trump also announced a 15 percent tariff on refined copper imports.",
-          "This decision is likely to escalate trade tensions between the world's two largest economies."
+          "President Donald Trump signed a proclamation raising US tariffs on Canadian vehicles from 25% to 35%.",
+          "The new levy also targets core Canadian automobile parts and takes effect in one week.",
+          "Trump claimed Canada took unfair advantage of the United States, although he still expects a future deal.",
+          "Canadian Prime Minister Mark Carney condemned the decision, saying it violates existing trade agreements.",
+          "The deeply integrated North American auto sector faces severe disruption across the US, Canada, and Mexico.",
+          "Automakers like Stellantis are already pausing factory operations and shifting production to handle rising costs."
         ],
-        "ja_summary": "トランプ米大統領は、少なくとも2042年まで中国製自動車の米国内での製造、販売、輸入を禁止する法案に署名しました。米国政府はこの規制を無期限に延長する権限も得ます。米国内の自動車産業を安価な電気自動車（EV）から保護し、データ収集による安全保障上のリスクを減らすことが目的とされています。中国側は市場原則に反する保護主義的な措置だと強く反発し、国際供給網を混乱させると批判しました。同日には精製銅への新たな関税も発表され、両国間の貿易摩擦が一段と激化することが懸念されています。",
+        "ja_summary": "トランプ米大統領は、カナダ製の自動車および主要自動車部品に対する関税を25％から35％へ引き上げる大統領布告に署名しました。新関税は1週間後に発効します。トランプ氏はカナダが長年米国を不当に利用してきたと主張する一方、最終的な合意には期待を示しています。これに対しカナダのマーク・カーニー首相は協定違反だと強く批判しました。米国、カナダ、メキシコの国境を越えて深く連携する自動車産業は深刻な混乱に直面しており、ステランティスなどの自動車メーカーはコスト増に対応するため工場稼働の停止や生産拠点の移転を進めています。",
         "vocab": [
           {
-            "word": "ban",
-            "meaning_ja": "禁止、禁止令",
-            "example_en": "President Donald Trump signed a new law that bans Chinese cars in the US market until at least 2042."
+            "word": "proclamation",
+            "meaning_ja": "布告、宣言",
+            "example_en": "President Donald Trump signed a proclamation raising US tariffs on Canadian vehicles from 25% to 35%."
           },
           {
-            "word": "protect",
-            "meaning_ja": "保護する、守る",
-            "example_en": "US lawmakers created this law to protect local automakers and prevent security risks related to driver data."
+            "word": "levy",
+            "meaning_ja": "追加課税、徴税",
+            "example_en": "The new levy also targets core Canadian automobile parts and takes effect in one week."
           },
           {
-            "word": "risk",
-            "meaning_ja": "リスク、危険性",
-            "example_en": "US lawmakers created this law to protect local automakers and prevent security risks related to driver data."
+            "word": "condemn",
+            "meaning_ja": "非難する",
+            "example_en": "Canadian Prime Minister Mark Carney condemned the decision, saying it violates existing trade agreements."
           },
           {
-            "word": "criticize",
-            "meaning_ja": "批判する、非難する",
-            "example_en": "In response, China strongly criticized the move, calling it a protectionist action that harms global supply chains."
+            "word": "integrated",
+            "meaning_ja": "統合された、緊密に連携した",
+            "example_en": "The deeply integrated North American auto sector faces severe disruption across the US, Canada, and Mexico."
           },
           {
-            "word": "escalate",
-            "meaning_ja": "エスカレートさせる、激化させる",
-            "example_en": "This decision is likely to escalate trade tensions between the world's two largest economies."
+            "word": "shift",
+            "meaning_ja": "移す、移行させる",
+            "example_en": "Automakers like Stellantis are already pausing factory operations and shifting production to handle rising costs."
           }
         ],
         "level": "B2",
-        "discussion_starter": "Do you think complete bans on products from specific countries are an effective way to protect national security and local industries?"
+        "discussion_starter": "How do you think cross-border supply chains can protect themselves when unexpected tariff hikes occur?"
       },
       {
-        "title": "Can Gucci boss stay on after ‘self-damaging’ comments about customers?",
-        "link": "https://www.theguardian.com/business/2026/dec/30/how-bad-business-will-gucci-boss-comments-be",
-        "source": "Guardian Business",
-        "published": "Wed, 30 Dec 2026 18:02:05 GMT",
-        "headline_ja": "グッチ親会社のCEO、上顧客への失言で辞任論が浮上",
+        "title": "Trump signs legislation to ban Chinese cars from US market",
+        "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business",
+        "published": "Thu, 31 Dec 2026 07:20:23 GMT",
+        "headline_ja": "トランプ米大統領、中国製自動車の米市場排除と銅関税を決定",
         "en_summary": [
-          "Luca de Meo, the head of Gucci's parent company Kering, faces backlash after insulting top clients.",
-          "A leaked internal video showed him referring to high-spending customers as crazies.",
-          "The controversial remarks caused Kering's stock price to drop significantly.",
-          "De Meo publicly apologized on social media, explaining that his goal was to criticize internal performance instead.",
-          "Industry experts described his statements as self-damaging and questioned if he can remain in his position.",
-          "The incident has drawn comparisons to famous past corporate public relations disasters."
+          "President Donald Trump signed new bipartisan legislation banning Chinese motor vehicles from the US market until at least 2042.",
+          "The law also stops the import and manufacturing of related vehicle technology and heavy-duty trucks.",
+          "US lawmakers approved this measure to protect national security and local jobs from foreign competition.",
+          "In response, China firmly criticized the ban as an improper weaponization of trade and security issues.",
+          "Separately, Trump imposed a 15% tariff on refined copper imports to encourage domestic production.",
+          "These aggressive trade restrictions quickly caused global copper prices to surge on Asian futures markets."
         ],
-        "ja_summary": "高級ブランド「グッチ」を傘下に持つケリングの最高経営責任者（CEO）であるルカ・デ・メオ氏が、顧客を侮辱する発言をしたことで批判に直面しています。社内ミーティングの漏洩動画で、同氏は高額消費を行う上顧客を「狂人」と呼びました。この発言を受けてケリングの株価は急落しました。デ・メオ氏はSNSで動画を公開し、顧客ではなく会社自体を批判する意図だったと謝罪しました。しかし専門家は彼の発言を「自己破壊的」と評しており、過去の企業失言問題と比較され、最高経営責任者としての続投が疑問視されています。",
+        "ja_summary": "トランプ米大統領は、中国製自動車の米国内での販売を少なくとも2042年まで禁止する超党派法案に署名しました。この法律は関連技術や大型トラックの輸入・製造も禁止し、商務省が期間を無期限に延長することも可能です。米議員らは国家安全保障と国内雇用の保護を理由に挙げていますが、中国側は貿易問題の政治化および武器化であると猛反発しています。さらにトランプ氏は国内生産を促すため、精錬銅の輸入に15％の関税を課す布告にも署名しました。一連の強硬措置を受け、アジア市場で銅価格が急騰しています。",
         "vocab": [
           {
-            "word": "backlash",
-            "meaning_ja": "反発、強い批判",
-            "example_en": "Luca de Meo, the head of Gucci's parent company Kering, faces backlash after insulting top clients."
+            "word": "bipartisan",
+            "meaning_ja": "超党派の、2大政党による",
+            "example_en": "President Donald Trump signed new bipartisan legislation banning Chinese motor vehicles from the US market until at least 2042."
           },
           {
-            "word": "remark",
-            "meaning_ja": "発言、言明",
-            "example_en": "The controversial remarks caused Kering's stock price to drop significantly."
+            "word": "heavy-duty",
+            "meaning_ja": "大型の、耐久性の高い",
+            "example_en": "The law also stops the import and manufacturing of related vehicle technology and heavy-duty trucks."
           },
           {
-            "word": "apologize",
-            "meaning_ja": "謝罪する",
-            "example_en": "De Meo publicly apologized on social media, explaining that his goal was to criticize internal performance instead."
+            "word": "weaponization",
+            "meaning_ja": "武器化",
+            "example_en": "In response, China firmly criticized the ban as an improper weaponization of trade and security issues."
           },
           {
-            "word": "self-damaging",
-            "meaning_ja": "自己破壊的な、自分の利益を損なう",
-            "example_en": "Industry experts described his statements as self-damaging and questioned if he can remain in his position."
+            "word": "impose",
+            "meaning_ja": "（関税や規制などを）課す",
+            "example_en": "Separately, Trump imposed a 15% tariff on refined copper imports to encourage domestic production."
           },
           {
-            "word": "disaster",
-            "meaning_ja": "大惨事、大失敗",
-            "example_en": "The incident has drawn comparisons to famous past corporate public relations disasters."
+            "word": "surge",
+            "meaning_ja": "急騰する、急増する",
+            "example_en": "These aggressive trade restrictions quickly caused global copper prices to surge on Asian futures markets."
           }
         ],
         "level": "B2",
-        "discussion_starter": "How should a company manage public relations when its top executive makes a damaging public mistake?"
+        "discussion_starter": "Do you believe banning foreign smart vehicles is truly necessary for national security, or is it mostly economic protectionism?"
       }
     ],
     "lifestyle": [
       {
-        "title": "‘Big corporations suck the joy out of reading’: why book lovers are leaving Goodreads",
-        "link": "https://www.theguardian.com/books/2026/dec/31/why-book-lovers-leaving-goodreads-storygraph-fable",
+        "title": "What’s behind the rise of the ROM (ripped older man)?",
+        "link": "https://www.theguardian.com/lifeandstyle/2027/jan/01/rise-of-ripped-older-man-get-fit-later-life",
         "source": "Guardian Life & Style",
-        "published": "Thu, 31 Dec 2026 16:15:00 GMT",
-        "headline_ja": "「大企業は読書の喜びを奪う」Goodreadsを離れる読者たちが向かう先",
+        "published": "Fri, 01 Jan 2027 15:00:23 GMT",
+        "headline_ja": "筋骨隆々な中高年男性「ROM」が急増する背景とは",
         "en_summary": [
-          "Many readers are switching from Goodreads to alternative book-tracking apps like StoryGraph and Fable.",
-          "Goodreads is owned by Amazon and remains the largest platform, claiming over 150 million registered members.",
-          "Some users dislike Amazon's corporate dominance and want to support independent booksellers instead.",
-          "StoryGraph provides granular review features, mood tags, and charts to visualize reading habits.",
-          "Other readers stay on Goodreads because of its wider database of book identification numbers.",
-          "Still, the growth of new platforms shows that readers are actively seeking alternatives to big corporations."
+          "More middle-aged and older men are focusing on extreme physical fitness today.",
+          "Magazines and social media now frequently display toned public figures in their fifties and beyond.",
+          "Fitness statistics also show that older men represent the fastest-growing demographic joining local gyms.",
+          "An editor noted that readers find genuine inspiration in seeing familiar older celebrities looking strong.",
+          "A personal trainer achieved these results through resistance workouts, caloric control, and progressive overload.",
+          "This cultural trend proves that building a muscular physique is no longer restricted to younger generations."
         ],
-        "ja_summary": "Amazon傘下の読書記録アプリ「Goodreads」から、StoryGraphやFableといった代替アプリへと乗り換える読者が増えています。Goodreadsは1億5,000万人以上の登録者を擁する最大手ですが、大企業による市場支配や個人書店への影響を警戒するユーザーが離脱し始めています。2019年に設立されたStoryGraphは、読書の気分（ムード）指定や詳細なタグ付け、読書習慣のグラフ化などきめ細かな機能を提供しています。書籍データベースの網羅性からGoodreadsに留まる人もいますが、新しいプラットフォームの台頭は読者の多様なニーズを示しています。",
+        "ja_summary": "近年、引き締まった体形を目指す中高年男性「ROM（鍛え上げた年配男性）」が注目を集めています。雑誌『メンズ・ヘルス』の表紙やSNSでは、50代以上の著名人たちが鍛え抜かれた肉体を披露しており、統計上もジムを利用する層の中で中高年男性が最も急成長しています。同誌の編集長は、身近な年配男性の姿が読者に強い刺激を与えていると分析します。専属トレーナーは、適切な筋力トレーニングとカロリー制限、負荷を徐々に高める手法で成果を出しています。健康や筋力作りはもはや若者だけのものではなくなりつつあります。",
         "vocab": [
           {
-            "word": "switch",
-            "meaning_ja": "乗り換える、切り替える",
-            "example_en": "Many readers are switching from Goodreads to alternative book-tracking apps like StoryGraph and Fable."
+            "word": "fitness",
+            "meaning_ja": "健康、体力づくり",
+            "example_en": "More middle-aged and older men are focusing on extreme physical fitness today."
           },
           {
-            "word": "corporate",
-            "meaning_ja": "企業の、大企業の",
-            "example_en": "Some users dislike Amazon's corporate dominance and want to support independent booksellers instead."
+            "word": "demographic",
+            "meaning_ja": "人口統計上の層、集団",
+            "example_en": "Fitness statistics also show that older men represent the fastest-growing demographic joining local gyms."
           },
           {
-            "word": "feature",
-            "meaning_ja": "機能、特徴",
-            "example_en": "StoryGraph provides granular review features, mood tags, and charts to visualize reading habits."
+            "word": "inspiration",
+            "meaning_ja": "刺激、ひらめき、インスピレーション",
+            "example_en": "An editor noted that readers find genuine inspiration in seeing familiar older celebrities looking strong."
           },
           {
-            "word": "visualize",
-            "meaning_ja": "視覚化する、可視化する",
-            "example_en": "StoryGraph provides granular review features, mood tags, and charts to visualize reading habits."
+            "word": "progressive overload",
+            "meaning_ja": "漸進的過負荷（筋トレで負荷を徐々に高める手法）",
+            "example_en": "A personal trainer achieved these results through resistance workouts, caloric control, and progressive overload."
           },
           {
-            "word": "database",
-            "meaning_ja": "データベース",
-            "example_en": "Other readers stay on Goodreads because of its wider database of book identification numbers."
+            "word": "physique",
+            "meaning_ja": "体格、肉体美",
+            "example_en": "This cultural trend proves that building a muscular physique is no longer restricted to younger generations."
           }
         ],
         "level": "B2",
-        "discussion_starter": "Do you prefer using independent digital tools or platforms owned by big tech corporations, and why?"
+        "discussion_starter": "Why do you think an increasing number of middle-aged and older professionals are investing so much time into fitness?"
       },
       {
-        "title": "‘I definitely get more done’: are ‘personal curriculums’ the new resolutions?",
-        "link": "https://www.theguardian.com/lifeandstyle/2027/jan/01/personal-curriculums-learning-new-year-resolutions",
-        "source": "Guardian Life & Style",
-        "published": "Thu, 31 Dec 2026 14:00:52 GMT",
-        "headline_ja": "新年の目標設定に代わる新たなトレンド「パーソナル・カリキュラム」とは？",
+        "title": "'The Joy of Cooking' enters the public domain — with banter and Prohibition-era cocktails",
+        "link": "https://www.npr.org/2027/01/01/nx-s1-6095403/joy-of-cooking-irma-rombauer-jose-andres",
+        "source": "NPR Arts & Life",
+        "published": "Fri, 01 Jan 2027 07:00:00 -0500",
+        "headline_ja": "名著『料理の喜び』初版がパブリックドメインに",
         "en_summary": [
-          "Adult learners are increasingly adopting personal curriculums to organize their self-directed study goals.",
-          "Unlike simple reading lists, these structured programs allow people to dive deep into various topics.",
-          "Content creators and parents are sharing their custom learning themes on platforms like TikTok and Instagram.",
-          "Themes can range from creative arts and history to learning languages or practical skills.",
-          "Learners often adjust their schedules from quarterly blocks to yearly plans to lower pressure.",
-          "Overall, this structured approach helps busy adults find time for continuous personal growth."
+          "The original 1931 edition of the famous cookbook 'The Joy of Cooking' is entering the public domain.",
+          "Author Irma Rombauer originally self-published the collection as a widow, and it ultimately sold millions of copies.",
+          "Because its copyright is expiring, anyone can now freely adapt and share the historic text.",
+          "Beyond basic food instructions, experts highlight that the book features a conversational and humorous tone.",
+          "It also included papercut illustrations and a bold gin cocktail recipe during the era of Prohibition.",
+          "The Internet Archive has already made this influential edition accessible online for the public."
         ],
-        "ja_summary": "新年の抱負に代わり、大人の間で独学の学習計画を立てる「パーソナル・カリキュラム」が注目を集めています。単なる「読みたい本リスト」とは異なり、歴史や言語習得、クリエイティブ活動など特定のテーマを掘り下げる構造化された学習法です。TikTokやInstagramを通じて人気が高まり、参加者は自分の興味に合わせて年間や季節ごとの計画を作成しています。仕事や家事に追われる大人でも、時間を作って継続的な自己研鑽に取り組む手段として活用されています。プレッシャーを減らすため、四半期単位から年間単位へと柔軟に調整する人も増えています。",
+        "ja_summary": "1931年に自費出版された名著『料理の喜び（The Joy of Cooking）』の初版が著作権の保護期間を終え、パブリックドメインに入ります。著者のイルマ・ロンバウアーが未亡人となった後に私財を投じて出版した同書は、累計2000万部以上を売り上げ、料理本のバイブルとなりました。料理の材料や手順そのものは著作権の対象外ですが、この初版は禁酒法時代にジンカクテルを冒頭に掲載した大胆さや、親しみやすい語り口、切り絵イラストといった独自性が評価されています。ネット上で自由に閲覧可能となり、今後の二次利用が期待されます。",
         "vocab": [
           {
-            "word": "adopt",
-            "meaning_ja": "採用する、取り入れる",
-            "example_en": "Adult learners are increasingly adopting personal curriculums to organize their self-directed study goals."
+            "word": "public domain",
+            "meaning_ja": "パブリックドメイン、公有財産（著作権フリー）",
+            "example_en": "The original 1931 edition of the famous cookbook 'The Joy of Cooking' is entering the public domain."
           },
           {
-            "word": "structured",
-            "meaning_ja": "構造化された、体系的な",
-            "example_en": "Unlike simple reading lists, these structured programs allow people to dive deep into various topics."
+            "word": "self-publish",
+            "meaning_ja": "自費出版する",
+            "example_en": "Author Irma Rombauer originally self-published the collection as a widow, and it ultimately sold millions of copies."
           },
           {
-            "word": "range",
-            "meaning_ja": "多岐にわたる、範囲が及ぶ",
-            "example_en": "Themes can range from creative arts and history to learning languages or practical skills."
+            "word": "adapt",
+            "meaning_ja": "改編する、翻案する",
+            "example_en": "Because its copyright is expiring, anyone can now freely adapt and share the historic text."
           },
           {
-            "word": "adjust",
-            "meaning_ja": "調整する、変更する",
-            "example_en": "Learners often adjust their schedules from quarterly blocks to yearly plans to lower pressure."
+            "word": "conversational",
+            "meaning_ja": "会話形式の、親しみやすい",
+            "example_en": "Beyond basic food instructions, experts highlight that the book features a conversational and humorous tone."
           },
           {
-            "word": "pressure",
-            "meaning_ja": "プレッシャー、負担",
-            "example_en": "Learners often adjust their schedules from quarterly blocks to yearly plans to lower pressure."
+            "word": "accessible",
+            "meaning_ja": "利用しやすい、アクセスできる",
+            "example_en": "The Internet Archive has already made this influential edition accessible online for the public."
           }
         ],
         "level": "B2",
-        "discussion_starter": "What topics or skills would you include if you created your own personal study curriculum for this year?"
+        "discussion_starter": "How do you think the expiration of copyright on classic works can stimulate creativity and new business opportunities today?"
       }
     ],
     "culture": [
       {
-        "title": "‘Our deep soul need for intimacy gets buried by AI rubble’: Andrew Garfield on cults, daddies and doomsday",
-        "link": "https://www.theguardian.com/film/2026/dec/31/andrew-garfield-simon-rich-artificial-interview-ai-sam-altman",
+        "title": "Books to look out for in 2027 – fiction",
+        "link": "https://www.theguardian.com/books/2026/dec/31/books-to-look-out-for-in-2027-fiction",
         "source": "Guardian Culture",
-        "published": "Thu, 31 Dec 2026 05:00:44 GMT",
-        "headline_ja": "AIの脅威を描く新作映画：アンドリュー・ガーフィールドがサム・アルトマン役に挑む",
+        "published": "Thu, 31 Dec 2026 09:00:47 GMT",
+        "headline_ja": "2027年の注目海外小説：カズオ・イシグロや村上春樹ら著名作家の新作が登場へ",
         "en_summary": [
-          "Writer Simon Rich created a movie called Artificial to warn the public about the fast growth of AI.",
-          "Before writing the film, he published articles and podcasts about AI risks, but people largely ignored them.",
-          "Actor Andrew Garfield stars in the movie as OpenAI chief Sam Altman.",
-          "The film portrays the origin and evolution of AI technology, starting from a basement computer at a university.",
-          "Garfield stated that audiences are eager to understand the powerful people behind modern AI.",
-          "The creators researched the story carefully to highlight how quickly this historical reality has unfolded."
+          "Several celebrated authors are preparing to release major new novels in 2027.",
+          "Donald Antrim will publish his first novel in over twenty-five years at the start of the year.",
+          "Kazuo Ishiguro offers a prewar spy comedy, while Percival Everett examines art and racism during the First World War.",
+          "Other prominent writers, such as Haruki Murakami and Margaret Atwood, will also deliver anticipated works.",
+          "These upcoming books explore diverse themes ranging from personal family struggles to wartime experiences.",
+          "Readers worldwide are eager to see how these acclaimed writers develop their creative stories."
         ],
-        "ja_summary": "劇作家のサイモン・リッチ氏は、人工知能の急速な進化と危険性を世界に警告するため、映画『Artificial』を製作しました。リッチ氏は以前にも記事やポッドキャストで警鐘を鳴らしていましたが、大きな関心を集められず映画制作に至りました。本作では、俳優のアンドリュー・ガーフィールドがOpenAIのサム・アルトマンCEO役を演じています。物語は、大学の実験室から始まったAIの誕生と、その驚異的な成長を緻密な取材に基づき描いています。ガーフィールド氏は、観客がAI業界を率いる権力者たちの実態を深く知りたがっていると語っています。",
+        "ja_summary": "2027年には世界的な人気作家たちによる新作小説が次々と刊行される予定です。年初にはドナルド・アントリムが25年以上ぶりとなる長編を発表し、カズオ・イシグロは戦前を舞台にしたスパイ・コメディを世に送り出します。また、パーシヴァル・エヴェレットは第一次世界大戦期を背景に芸術と人種問題を掘り下げた物語を執筆しました。さらに村上春樹やマーガレット・アトウッドといった著名な著者陣の最新作も控えています。個人の家族関係から戦争の現実に至るまで多様なテーマが扱われており、世界中の読者から大きな期待が寄せられています。",
         "vocab": [
           {
-            "word": "warn",
-            "meaning_ja": "警告する、注意を促す",
-            "example_en": "Writer Simon Rich created a movie called Artificial to warn the public about the fast growth of AI."
+            "word": "celebrated",
+            "meaning_ja": "著名な、高名な",
+            "example_en": "Several celebrated authors are preparing to release major new novels in 2027."
           },
           {
-            "word": "publish",
-            "meaning_ja": "発表する、出版する",
-            "example_en": "Before writing the film, he published articles and podcasts about AI risks, but people largely ignored them."
+            "word": "prominent",
+            "meaning_ja": "傑出した、著名な",
+            "example_en": "Other prominent writers, such as Haruki Murakami and Margaret Atwood, will also deliver anticipated works."
           },
           {
-            "word": "portray",
-            "meaning_ja": "描く、描写する",
-            "example_en": "The film portrays the origin and evolution of AI technology, starting from a basement computer at a university."
+            "word": "anticipated",
+            "meaning_ja": "待ち望まれた、期待された",
+            "example_en": "Other prominent writers, such as Haruki Murakami and Margaret Atwood, will also deliver anticipated works."
           },
           {
-            "word": "eager",
-            "meaning_ja": "熱心な、強く望んでいる",
-            "example_en": "Garfield stated that audiences are eager to understand the powerful people behind modern AI."
+            "word": "diverse",
+            "meaning_ja": "多様な",
+            "example_en": "These upcoming books explore diverse themes ranging from personal family struggles to wartime experiences."
           },
           {
-            "word": "unfold",
-            "meaning_ja": "展開する、明らかになる",
-            "example_en": "The creators researched the story carefully to highlight how quickly this historical reality has unfolded."
+            "word": "acclaimed",
+            "meaning_ja": "高く評価されている、絶賛された",
+            "example_en": "Readers worldwide are eager to see how these acclaimed writers develop their creative stories."
           }
         ],
         "level": "B2",
-        "discussion_starter": "Do you think movies and entertainment are effective tools for warning the public about technological risks?"
+        "discussion_starter": "Which upcoming novel or author mentioned here are you most interested in reading, and why?"
       },
       {
-        "title": "Tarot, witchcraft, a vampire ball: how occult religion took over the US",
-        "link": "https://www.theguardian.com/books/2026/dec/30/occult-magic-new-age-spirituality-culture",
-        "source": "Guardian Culture",
-        "published": "Wed, 30 Dec 2026 14:00:25 GMT",
-        "headline_ja": "全米で急拡大する「オカルト文化」：伝統的宗教からオルタナティブ精神性への移行",
+        "title": "Actor sues over Grand Theft Auto 6 character's resemblance to him",
+        "link": "https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Entertainment & Arts",
+        "published": "Thu, 31 Dec 2026 17:09:13 GMT",
+        "headline_ja": "『GTA6』のキャラが自身に酷似と主張、俳優がゲーム会社を提訴",
         "en_summary": [
-          "Sociologist Christian Smith researched the strong growth of alternative spirituality across the United States.",
-          "His research shows that pagan believers now outnumber Presbyterians in the American population.",
-          "In addition, shops selling magic and occult items have become far more common than traditional Christian bookstores.",
-          "Smith investigated various unusual subcultures, including neopaganism, crystal healing, and an urban vampire scene.",
-          "He explains that people in a tech-saturated world crave mystery and personal spiritual meaning.",
-          "Unlike traditional religions, this modern occulture focuses on immediate spiritual energy rather than the afterlife."
+          "Actor George Anthony Richardson has filed a lawsuit against the creators of Grand Theft Auto 6.",
+          "He claims that the character Boobie Ike strongly resembles his physical appearance and facial features.",
+          "Richardson previously participated in motion capture and voice recording for the massive video game.",
+          "However, the game studio insists that his likeness was never used and credits another actor for the role.",
+          "Richardson is seeking financial damages, arguing that the uncredited use harmed his commercial interests.",
+          "The legal dispute comes after the game achieved record-breaking sales of 3.8 billion dollars on its first day."
         ],
-        "ja_summary": "社会学者のクリスチャン・スミス氏の研究によると、全米でオカルトやオルタナティブ精神性が急拡大しています。現在アメリカでは、ペイガン（異教徒）の数が伝統的な長老派教会（プレスビテリアン）の信奉者数を上回っています。また、魔法やオカルト商品を扱う店舗の数はキリスト教書店を大きく凌駕しています。スミス氏は、現代人がテクノロジー過多な社会の中で神秘性や個人の精神的な意味を求めていると指摘します。従来の宗教が死後の世界を重視するのに対し、新たなオカルト文化は現在の身近なエネルギーや経験を重んじる点が特徴です。",
+        "ja_summary": "俳優のジョージ・アンソニー・リチャードソン氏が、『グランド・セフト・オート6』の制作会社を相手取って訴訟を起こしました。同氏は、作中のキャラクター「ブービー・アイク」の外見や特徴が自身に酷似していると主張しています。リチャードソン氏は同作のモーションキャプチャーや音声収録に参加していましたが、制作側は彼の肖像は一切使用していないと反論し、別俳優を演者としてクレジットしています。リチャードソン氏は商業的利益や機会が損なわれたとして損害賠償を求めています。なお、本作は初日だけで38億ドルの売上を記録しています。",
         "vocab": [
           {
-            "word": "outnumber",
-            "meaning_ja": "〜の数を上回る",
-            "example_en": "His research shows that pagan believers now outnumber Presbyterians in the American population."
+            "word": "lawsuit",
+            "meaning_ja": "訴訟",
+            "example_en": "Actor George Anthony Richardson has filed a lawsuit against the creators of Grand Theft Auto 6."
           },
           {
-            "word": "common",
-            "meaning_ja": "一般的な、広く見られる",
-            "example_en": "In addition, shops selling magic and occult items have become far more common than traditional Christian bookstores."
+            "word": "resemble",
+            "meaning_ja": "〜に似ている",
+            "example_en": "He claims that the character Boobie Ike strongly resembles his physical appearance and facial features."
           },
           {
-            "word": "investigate",
-            "meaning_ja": "調査する、研究する",
-            "example_en": "Smith investigated various unusual subcultures, including neopaganism, crystal healing, and an urban vampire scene."
+            "word": "likeness",
+            "meaning_ja": "肖像、似姿",
+            "example_en": "However, the game studio insists that his likeness was never used and credits another actor for the role."
           },
           {
-            "word": "crave",
-            "meaning_ja": "切望する、強く求める",
-            "example_en": "He explains that people in a tech-saturated world crave mystery and personal spiritual meaning."
+            "word": "damages",
+            "meaning_ja": "損害賠償（金）",
+            "example_en": "Richardson is seeking financial damages, arguing that the uncredited use harmed his commercial interests."
           },
           {
-            "word": "immediate",
-            "meaning_ja": "身近な、即座の",
-            "example_en": "Unlike traditional religions, this modern occulture focuses on immediate spiritual energy rather than the afterlife."
+            "word": "dispute",
+            "meaning_ja": "紛争、論争",
+            "example_en": "The legal dispute comes after the game achieved record-breaking sales of 3.8 billion dollars on its first day."
           }
         ],
         "level": "B2",
-        "discussion_starter": "Why do you think people in modern, technology-saturated societies are becoming more drawn to non-traditional spirituality?"
+        "discussion_starter": "How do you think companies and performers should handle digital likeness rights as 3D scanning technology becomes more advanced?"
       }
     ]
   }
